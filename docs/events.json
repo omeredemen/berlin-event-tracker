@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T23:27+01:00",
+ "updated": "2026-12-06T12:58+01:00",
  "window": {
-  "from": "2026-12-05",
-  "to": "2027-01-04"
+  "from": "2026-12-06",
+  "to": "2027-01-05"
  },
  "sources": {
   "calendar": {
@@ -14,8 +14,9 @@
    "count": 35
   },
   "kulturdaten": {
-   "ok": true,
-   "count": 2717
+   "ok": false,
+   "count": 2332,
+   "error": "502 Server Error: Bad Gateway for url: https://api-v2.kulturdaten.berlin/api/events?startDate=2026-12-06&endDate=2027-01-05&page=1&pageSize=500"
   },
   "ticketmaster": {
    "ok": true,
@@ -23,11 +24,11 @@
   },
   "resident_advisor": {
    "ok": true,
-   "count": 507
+   "count": 436
   },
   "eventbrite": {
    "ok": false,
-   "count": 143,
+   "count": 119,
    "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.de/d/germany--berlin/free--events/?page=1"
   }
  },
@@ -51,2006 +52,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Chelonis R. Jones, MCR-T",
-   "going": 27,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2593913"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2592622",
-   "source": "resident_advisor",
-   "title": "F*ck the Internet Design Market Winter 26",
-   "start": "2026-12-04T16:00",
-   "end": "2026-12-05T20:00",
-   "allDay": false,
-   "venue": "Glogauair",
-   "address": "",
-   "url": "https://ra.co/events/2592622",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 121
-  },
-  {
-   "id": "resident_advisor:2597015",
-   "source": "resident_advisor",
-   "title": "HOA HOA HOA RAVE (Berlin)",
-   "start": "2026-12-04T18:00",
-   "end": "2026-12-05T22:00",
-   "allDay": false,
-   "venue": "Maaya",
-   "address": "",
-   "url": "https://ra.co/events/2597015",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 6
-  },
-  {
-   "id": "eventbrite:2005018317762",
-   "source": "eventbrite",
-   "title": "Vivero Coffee & Sound 3. Birthday Bash",
-   "start": "2026-12-04T19:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Hauptstraße 130, Berlin, Germany",
-   "address": "Hauptstraße 130, 10827",
-   "url": "https://www.eventbrite.com/e/vivero-coffee-sound-3-birthday-bash-tickets-2005018317762",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198227924%2F1955471507513%2F1%2Foriginal.20261118-093112?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.505&fp-y=0.099&s=916beb0baddd669289de441c1b8d5758",
-   "categories": [
-    "social",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "We’re excited to announce our THIRD Birthday Party. Another Swoonworthy afterwork event :)"
-  },
-  {
-   "id": "eventbrite:2002115366958",
-   "source": "eventbrite",
-   "title": "Berlin Nightlife Tour with 3 Bars, Shots & Club Entry",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-05T01:00",
-   "allDay": false,
-   "venue": "Social Night Out Meeting Point Berlin – World Clock (Weltzeituhr)",
-   "address": "Alexanderplatz, right at the World Clock, 10178",
-   "url": "https://www.eventbrite.de/e/berlin-nightlife-tour-with-3-bars-shots-club-entry-tickets-2002115366958",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195737135%2F3014815455122%2F1%2Foriginal.20261013-225331?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=808aaf6150b1482a529dac8b4ed7649f",
-   "categories": [
-    "social"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Making friends in Berlin? Welcome shot at the meeting point, 3 bars, 1 club, shots at every stop and club entry included."
-  },
-  {
-   "id": "eventbrite:2001834227061",
-   "source": "eventbrite",
-   "title": "Berlin Social Night Out – Nightlife Tour, 3 Bars, Shots und Clubeintritt inklusive",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-05T01:00",
-   "allDay": false,
-   "venue": "Treffpunkt Social Night Out Berlin – Weltzeituhr",
-   "address": "Alexanderplatz, direkt an der Weltzeituhr, 10178",
-   "url": "https://www.eventbrite.de/e/berlin-social-night-out-nightlife-tour-3-bars-shots-und-clubeintritt-inklusive-tickets-2001834227061",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195736932%2F3014815455122%2F1%2Foriginal.20261013-225028?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=92115adc21248b2f8e1b8156d09fb380",
-   "categories": [
-    "social"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Neue Leute kennenlernen in Berlin: Welcome-Shot am Treffpunkt, 3 Bars, 1 Club, Shots an jeder Station, Club-Eintritt inklusive."
-  },
-  {
-   "id": "eventbrite:1981813879663",
-   "source": "eventbrite",
-   "title": "Club Room Party Berlin",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-05T04:00",
-   "allDay": false,
-   "venue": "Paradise Club Berlin",
-   "address": "Bismarckstraße 90, 10627",
-   "url": "https://www.eventbrite.de/e/club-room-party-berlin-tickets-1981813879663",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176009960%2F211360316553%2F1%2Foriginal.20260127-234423?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=167f7bd565292ed60c167ce4a426dea4",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Deine Party an jedem Freitag 2026 für alle Gäste ab 16 Jahren ist zurück in Berlin, noch größer, noch lauter, noch wilder!"
-  },
-  {
-   "id": "resident_advisor:2598415",
-   "source": "resident_advisor",
-   "title": "Petrified Phoenix Showcase",
-   "start": "2026-12-04T21:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Zur Klappe",
-   "address": "",
-   "url": "https://ra.co/events/2598415",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: diladï, Martin Ka, shot by stanley, Stefan Muchte, vom Feisten, Wanda Wild",
-   "going": 20
-  },
-  {
-   "id": "eventbrite:1995969769310",
-   "source": "eventbrite",
-   "title": "Afro & Black Music Party",
-   "start": "2026-12-04T22:00",
-   "end": "2026-12-05T07:00",
-   "allDay": false,
-   "venue": "Surprise Club & Disco Berlin",
-   "address": "Potsdamer Straße 84, 10785",
-   "url": "https://www.eventbrite.de/e/afro-black-music-party-tickets-1995969769310",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189886289%2F1113765008943%2F1%2Foriginal.20260729-155850?crop=focalpoint&fit=crop&w=286&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=651c55aa4b79983400d7f804ae7f8fd1",
-   "categories": [
-    "social",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Afro & Black Music Party in Surprise Club Every Friday"
-  },
-  {
-   "id": "eventbrite:1999489627300",
-   "source": "eventbrite",
-   "title": "Latino Fest (Berlin) Party!",
-   "start": "2026-12-04T23:00",
-   "end": "2026-12-05T05:00",
-   "allDay": false,
-   "venue": "Maaya Berlin",
-   "address": "Revaler Straße 99, 10245",
-   "url": "https://www.eventbrite.com/e/latino-fest-berlin-party-tickets-1999489627300",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192461265%2F310761683311%2F1%2Foriginal.20260902-113836?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fce33b6a5b8f48c57109f6ecae599629",
-   "categories": [
-    "social",
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "BERLIN, we’re BACK! Latino Fest returns to the city for its unforgettable event!",
-   "alsoOn": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/latino-fest-berlin-party-tickets-1999489627300"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2595296",
-   "source": "resident_advisor",
-   "title": "Klubnacht + Afterhour",
-   "start": "2026-12-04T23:59",
-   "end": "2026-12-05T23:59",
-   "allDay": false,
-   "venue": "Golden Gate",
-   "address": "",
-   "url": "https://ra.co/events/2595296",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Murphy, Joël Ruck, Esteban De Haro, beccs, Anton Jonathan, Kevin Domanski",
-   "going": 19
-  },
-  {
-   "id": "eventbrite:2002720228114",
-   "source": "eventbrite",
-   "title": "The Early Days • Throwback Indie Party • Lido • Berlin",
-   "start": "2026-12-04T23:59",
-   "end": "2026-12-05T04:00",
-   "allDay": false,
-   "venue": "Lido",
-   "address": "Cuvrystraße 7, 10997",
-   "url": "https://www.eventbrite.de/e/the-early-days-throwback-indie-party-lido-berlin-tickets-2002720228114",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185689192%2F1755796095713%2F1%2Foriginal.20260529-102827?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dd49ea706023a9adae8c61dbc50730d7",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Berlin's Biggest Throwback Indie Party w/ All The Hits & Gems"
-  },
-  {
-   "id": "kulturdaten:E_645SCS58YYS4",
-   "source": "kulturdaten",
-   "title": "Ausstellung „Wohnen in Berlin“",
-   "start": "2026-12-05T00:00",
-   "end": "2026-12-05T00:00",
-   "allDay": true,
-   "venue": "Bibliothek am Wasserturm",
-   "address": "Prenzlauer Allee 227-228, 10405 Berlin",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die aktuelle Open-Air-Ausstellung der *Berliner Landeszentrale für politische Bildung* mit dem Titel »Wohnen in Berlin« ist einem der unbestreitbar ganz großen Themen der Bundeshauptstadt gewidmet. Auf 16 großformatigen Tafeln wird das Thema breit aufgefächert: * Wohnen ist für…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_N9C7J68LCTT9",
-   "source": "kulturdaten",
-   "title": "Hochzeiten aus den Familienalben",
-   "start": "2026-12-05T00:00",
-   "end": "2026-12-05T00:00",
-   "allDay": true,
-   "venue": "Stadtteilzentrum Kaulsdorf",
-   "address": "Brodauer Straße 27-29, 12621",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hochzeiten aus den Familienalben Eine Nachbarschaft sammelt Erinnerungen Im Stadtteilzentrum Kaulsdorf entsteht eine Ausstellung, die private Erinnerungen sichtbar machen und die Geschichte des Stadtteils lebendig werden lassen soll. Unter dem geplanten Titel „Hochzeiten aus…",
-   "area": "Marzahn-Hellersdorf"
-  },
-  {
-   "id": "kulturdaten:E_XACH65P6JLTD",
-   "source": "kulturdaten",
-   "title": "Wanderausstellung „Neu-Hohenschönhausen im Miniaturformat“",
-   "start": "2026-12-05T00:00",
-   "end": "2026-12-05T00:00",
-   "allDay": true,
-   "venue": "Jugendamt Berlin-Lichtenberg",
-   "address": "Große-Leege-Str. 103, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ab sofort können Interessierte Neu-Hohenschönhausen im Miniaturformat besichtigen. Gemeinsam mit Ehrenamtlichen und Familien aus Neu-Hohenschönhausen hat die Artki KunstKita gGmbH die Großsiedlung mit Klemmbausteinen im Maßstab 1:1250 nachgebaut. Anlass für den Bau des Modells…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_F3ZJX2NP5JBG",
-   "source": "kulturdaten",
-   "title": "„Vielfalt sichtbar machen“: Ausstellung über Frauen und queere Personen im Ehrenamt",
-   "start": "2026-12-05T08:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Rathaus Treptow",
-   "address": "Neue Krugallee 4, 12435",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Sieben Roll-ups mit neun persönlichen Porträts zeigen Perspektiven auf ehrenamtliches Engagement in Treptow-Köpenick Ehrenamt ist vielfältig. Menschen engagieren sich aus unterschiedlichen Motiven, bringen verschiedene Erfahrungen mit und gestalten auf ganz eigene Weise das…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_K7DKJYJWHR6Y",
-   "source": "kulturdaten",
-   "title": "Fit im Alter",
-   "start": "2026-12-05T08:30",
-   "end": "2026-12-05T09:45",
-   "allDay": false,
-   "venue": "Stadtteilzentrum Pestalozzi-Treff",
-   "address": "Pestalozzistraße 1 A, 12623",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Gymnastikkurs für Frauen und Männer. „Fit im Alter“ ist gelenkschonende Ganzkörpergymnastik zur Mobilisierung, Ausdauerförderung und Kräftigung des gesamten Körpers. Immer freitags in der Zeit von 8.30 - 9.30 Uhr und 10.00 - 11.00 Uhr Neu ab 20.03.2024 Mittwoch von 9 -10 Uhr…",
-   "area": "Marzahn-Hellersdorf"
-  },
-  {
-   "id": "resident_advisor:2598071",
-   "source": "resident_advisor",
-   "title": "Day Rave Afterhour",
-   "start": "2026-12-05T09:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Prisma",
-   "address": "",
-   "url": "https://ra.co/events/2598071",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Mia Bergmann, zygonaut",
-   "going": 4
-  },
-  {
-   "id": "kulturdaten:E_Y4TYW5GHJB7P",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"Denkmalpflege. MehrWert als du denkst\"",
-   "start": "2026-12-05T09:30",
-   "end": "2026-12-05T17:30",
-   "allDay": false,
-   "venue": "Volkshochschule Tempelhof-Schöneberg",
-   "address": "Barbarossaplatz 5, 10781",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "In der Ausstellung “Denkmalpflege. MehrWert als du denkst” zeigt das Landesdenkmalamt Berlin, welchen MehrWert für die Berliner Stadtgesellschaft denkmalgeschützte Bauten, Objekte und Gärten haben. Die ausgewählten Beispiele sollen Impulse geben, eigene Werte in Denkmalen zu…",
-   "area": "Charlottenburg-Wilmersdorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "eventbrite:2003702962499",
-   "source": "eventbrite",
-   "title": "Our Futures Festival",
-   "start": "2026-12-05T09:30",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "bUm - Raum für die engagierte Zivilgesellschaft (betterplace Umspannwerk GmbH)",
-   "address": "Paul-Lincke-Ufer 21, 10999",
-   "url": "https://www.eventbrite.de/e/our-futures-festival-tickets-2003702962499",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197755994%2F333527427755%2F1%2Foriginal.20261111-104027?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.909&fp-y=0.504&s=2b8fd47ee6705d337c61212e9be2c7b3",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "It’s time to imagine, develop and experience what collective futures, interconnected futures, peaceful futures might look like."
-  },
-  {
-   "id": "eventbrite:1390944365039",
-   "source": "eventbrite",
-   "title": "Founders Running Club :: Berlin ‍♀️‍♂️",
-   "start": "2026-12-05T09:45",
-   "end": "2026-12-05T12:30",
-   "allDay": false,
-   "venue": "Fit Cake Concept",
-   "address": "Forum an der Museumsinsel 6, 10117",
-   "url": "https://www.eventbrite.com/e/founders-running-club-berlin-tickets-1390944365039",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1077996263%2F282972716739%2F1%2Foriginal.20250721-163717?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488636363636&fp-y=0.860534124629&s=462a20c85079e4891811b85380e62dde",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Global community and weekly events for founders, investors, tech-/creative ppl and startup enthusiasts with 20000+ members, across 24 cities"
-  },
-  {
-   "id": "kulturdaten:E_N1L9D5BWTE29",
-   "source": "kulturdaten",
-   "title": "5 neue Ausstellungen .................................... im ZAK - Zentrum für Aktuelle Kunst -",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "19.09.2026 bis 03.01.2027 . *Eröffnung Freitag, 18.09. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführungen: Dr. Ralf Hartmann - Künstlerischer Leiter ZAK Prof. Stefan Koppelkamm und Sophia Pompéry - Kuratoren Mart-Stam-Gesellschaft Ngoi…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_XY2E3JW3LJP9",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T19:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"",
-   "address": "Hauptstraße 40, 10827",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im November und Dezember ist ein Teil der Ausstellung vom Malwettbewerb \"Mobile Kinder - so wünsche ich mir meine Stadt\" bei uns in der Bibliothek zu sehen. Der Malwettbewerb wurden vom BUND veranstaltet und in der Jury saß auch eine Delegation des Kinder- und Jugendparlaments…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_KC7X2FZW74HH",
-   "source": "kulturdaten",
-   "title": "Ausstellung Furore",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Bärenzwinger",
-   "address": "Im Köllnischen Park, 10179",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_MW1MDEN6LTM1",
-   "source": "kulturdaten",
-   "title": "Ausstellung: \"Wir Marzahner - Eine fotografische Liebeserklärung\" von Asger Hunov",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T14:00",
-   "allDay": false,
-   "venue": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek",
-   "address": "Marzahner Promenade 52-54, 12679",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Für das Buch hat der Fotograf Asger Hunov über 50 Marzahnerinnen und Marzahner interviewt und porträtiert. So entsteht ein positives und lebendiges Bild des oft verkannten Bezirks. In außergewöhnlichen Fotos und kurzen Texten berichtet das Buch über verschiedenste Menschen und…",
-   "area": "Marzahn-Hellersdorf"
-  },
-  {
-   "id": "kulturdaten:E_ZWJ9QBL328BZ",
-   "source": "kulturdaten",
-   "title": "Ausstellungseröffnung „Frauenarbeit – Frauenalltag – Frauenrechte“, ein Ausstellungsprojekt mit Zeitzeuginnen aus Brandenburg",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T19:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"",
-   "address": "Hauptstraße 40, 10827",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Wir laden herzlich zur Eröffnung der neuen Ausstellung \"Frauenarbeit - Frauenalltag - Frauenrechte\" in der Bibliothek Schöneberg ein. Die Wanderausstellung des Deutschen Gewerkschaftsbundes (DGB) / Frauen im DGB soll zum Erfahrungsaustausch anregen und lädt zum Dialog zwischen…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_L3GGTM8YN637",
-   "source": "kulturdaten",
-   "title": "Citadel Spandau - five museums 365 days open",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social",
-    "music",
-    "nightlife",
-    "talks",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_N72KW2LF7839",
-   "source": "kulturdaten",
-   "title": "DENKMAL UM. georgia Krawiec",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_4GXD4GZHQ2D9",
-   "source": "kulturdaten",
-   "title": "Digital-Zebra",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Schöneberg \"Theodor-Heuss-Bücherei\"",
-   "address": "Hauptstraße 40, 10827",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ob Arzttermin, Behördenvorgang, einrichten einer E-Mail-Adresse oder auch die digitale Eintrittskarte, wir zeigen Ihnen wie es geht! Kommen Sie und fragen uns, bringen Sie Ihr Gerät mit oder schauen Sie mit uns in unsere Computer.",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_C3SCZJJ6F1BS",
-   "source": "kulturdaten",
-   "title": "DISSOLUTIONS—Julius Pristauz",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Kunst Raum Mitte",
-   "address": "Auguststraße 21, 10117",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Ausstellung von Julius Pristauz verbindet körperliche und räumliche Erfahrung mit konkreten gesellschaftlichen Realitäten. Sie soll die Besuchenden dazu anregen, sich mit den spürbaren sowie unsichtbaren Dynamiken und Kräften, die sie umgeben, auseinanderzusetzen. Wind wird…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_WNWJ414B4H9K",
-   "source": "kulturdaten",
-   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_C79DRSEGD7AW",
-   "source": "kulturdaten",
-   "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
-   "address": "Prenzlauer Allee 227/228, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Seit 25 Jahren bewahrt, erforscht und ver­mittelt das Museum Pankow die Geschichte(n) eines Bezirks, der so viel­fältig ist wie seine Orts­teile. Die Jubi­läums­aus­stellung lädt Sie dazu ein, auf Ent­deckungs­reise zu gehen – zu Projekten, Erinnerungen und Ko­operationen,…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_4Q6FM6RRTA9Y",
-   "source": "kulturdaten",
-   "title": "Giacometti. Figur. Raum",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Gutshaus Steglitz",
-   "address": "Schloßstr. 48, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_AQLSHKPFGJTT",
-   "source": "kulturdaten",
-   "title": "Half Life Chornobyl - Volker Kreidler",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_KKCN6PRBS4J8",
-   "source": "kulturdaten",
-   "title": "Isaac Chong Wai & Käthe Kollwitz – Die Mütter",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Schwartzsche Villa",
-   "address": "Grunewaldstraße 55, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
-  },
-  {
-   "id": "kulturdaten:E_HZ94LMPZ5NLL",
-   "source": "kulturdaten",
-   "title": "Künstlerisches Forschungsprojekt Sediment",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Bärenzwinger",
-   "address": "Im Köllnischen Park, 10179",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Um einen vertiefenden Blick auf das Jahresthema Heimsuchungen/Hauntings zu richten ist der Künstler Qusay Awad eingeladen ein künstlerisches Forschungsprojekt umzusetzen. Ziel des Projekts ist es im Hinblick auf das kommende Jubiläumsjahr 2027, die zehnjährige…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_NYKKW5PKSNFF",
-   "source": "kulturdaten",
-   "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
-   "address": "Prenzlauer Allee 227/228, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Sonderausstellung vom 10.09.2026 bis 28.03.2027* Was bleibt von einem Ort, wenn die Zeit über ihn hinweggeht? Und was verschwindet? In Kooperation mit dem Museum Pankow entwickelt der Fotograf Michael Wesely eine neue Werk­schau seiner Serie »Doubleday«, die sich der…",
-   "area": "Pankow",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    },
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_5R66RDZ5Y6ZL",
-   "source": "kulturdaten",
-   "title": "Play Dungeons & Dragons at the Library",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T14:00",
-   "allDay": false,
-   "venue": "Bibliothek am Luisenbad",
-   "address": "Badstraße 39, 13357",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Play Dungeons & Dragons at the Library. Legendary adventures await. Beginner friendly. Sign up for the game and email Ali at malikhan4@gmail.com.",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_CNZ22QX5CKK2",
-   "source": "kulturdaten",
-   "title": "ReUp Studios",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T13:30",
-   "allDay": false,
-   "venue": "Schiller-Bibliothek",
-   "address": "Müllerstraße 149, 13353",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Herzlich willkommen in den ReUp Studios! Hier könnt ihr unter Anleitung die Geräte unseres Makerspaces nutzen. Ihr könnt den Lasercutter ausprobieren, den 3D-Drucker benutzen oder mit der Textilpresse eure Kleidung bedrucken. Wir stellen kostenlos Material für den 3D-Drucker…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_TSGRZLAK85ME",
-   "source": "kulturdaten",
-   "title": "Schiller Adventskalender",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T19:30",
-   "allDay": false,
-   "venue": "Schiller-Bibliothek",
-   "address": "Müllerstraße 149, 13353",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Der Schiller-Adventskalender ist wieder da! Pssst … hast Du unseren kleinen Weihnachtswichtel schon entdeckt? Schau ganz genau hin: Vielleicht versteckt er sich um die Ecke, im Regal, zwischen den Büchern oder hinter dem Vorhang. Jeden Tag hat sich unser Wichtel ein neues…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_4YAEQEYTBNWJ",
-   "source": "kulturdaten",
-   "title": "Schinkels Bauakademie: Alles noch da?!",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "PETRI Berlin",
-   "address": "Kleine Gertraudenstraße 8, 10178",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Das PETRI Berlin widmet sich erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische Repliken als materielle…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_GT3LMQM2M559",
-   "source": "kulturdaten",
-   "title": "Vitalii Shupliak - THRESHOLDS",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Gotisches Haus",
-   "address": "Breite Str. 32, 13597",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "nightlife",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "29. 10. - 23. 12. 2026 . *Eröffnung Mittwoch 28. 10. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführung: Dr. Jens-Ole Rey - Künstlerischer Leiter Gotisches Haus . Was geschieht an einer Schwelle – zwischen Innen und Außen, Sichtbarem und…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_97Y5SR46X6FC",
-   "source": "kulturdaten",
-   "title": "Von Häusern und Menschen. Wohnen im Wandel",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
-   "address": "Prenzlauer Allee 227/228, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Wohnen im Wandel in Prenzlauer Berg* Seit der Friedlichen Revolution 1989 hat sich der Prenzlauer Berg grundlegend verändert. Der Ortsteil steht exemplarisch für viele Entwicklungen und Klischees: Freiräume und Opposition, Kunst und Kreativität, Arbeiterbezirk und…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_H7TESA4PGPMY",
-   "source": "kulturdaten",
-   "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Ausstellung lädt dazu ein, Erinnerung als etwas Persönliches und zugleich Gemeinschaftliches zu entdecken. Am historischen Ort des ehemaligen NS-Zwangsarbeitslagers gibt die Ausstellung Einblicke in die Geschichte des Geländes und die Entwicklung zum heutigen…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_MCLS2T61YLTA",
-   "source": "kulturdaten",
-   "title": "ZUM WOHL? Der Spandauer Marineverein 1890 e. V. und der Kolonialismus",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_Y62WMC24TSLG",
-   "source": "kulturdaten",
-   "title": "»Pankow als Motiv« – Max Skladanowsky – Filmpionier und Fotograf",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Pankow, Standort Heynstraße",
-   "address": "Heynstraße 8, 13187",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "In einer Wieder­aufnahme zeigt das Museum Pankow die Aus­stellung „Pankow als Motiv. Max Skladanowsky – Film­pionier und Fotograf“, die dem weniger bekannten foto­grafischen Werk des berühmten Kino­pioniers gewidmet ist. Die Präsen­tation orientiert sich an der Aus­stellung,…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_6HDM1ABHP2CD",
-   "source": "kulturdaten",
-   "title": "„Was?! Haus- und Waldbesetzungen in Spandau?!“",
-   "start": "2026-12-05T10:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "20.11.2026 – 06.02.2028 Nicht nur in Kreuzberg – auch im eher kleinbürgerlich geprägten Spandau formierte sich in den 1970er und 1980er Jahren eine lebendige Protest{ST}bewegung. Bürger:innen, Jugendliche und Aktivist:innen wehrten sich gegen Umweltzerstörung, umstrittene…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_G5RM9CJFSQ7L",
-   "source": "kulturdaten",
-   "title": "Kreativ trifft digital für Kinder",
-   "start": "2026-12-05T10:30",
-   "end": "2026-12-05T13:30",
-   "allDay": false,
-   "venue": "Schiller-Bibliothek",
-   "address": "Müllerstraße 149, 13353",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im Makerspace hast du samstags die Gelegenheit, die Airbrush-Technik auszuprobieren. Du kannst mit Farben, Schablonen und spannenden Effekten experimentieren und dein eigenes Motiv gestalten. Komm vorbei und erschaffe dein eigenes Kunstwerk!",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_Z3WWJA72DCEE",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel der KLavierklasse",
-   "start": "2026-12-05T10:30",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Gemeindesaal der Johann-Sebastian Bach Gemeinde",
-   "address": "Lzernserstr. 10-12, 12205",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Leitung: Ralf-Torsten Zichner",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_1SEBWESTX49S",
-   "source": "kulturdaten",
-   "title": "Vorlesen mit Safak Sengül",
-   "start": "2026-12-05T10:30",
-   "end": "2026-12-05T11:30",
-   "allDay": false,
-   "venue": "Bruno-Lösche- Bibliothek",
-   "address": "Perleberger Str. 33, 10559",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hier wird Kindern vorgelesen!",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_JFTG38CA9F8C",
-   "source": "kulturdaten",
-   "title": "Workshop: Kreativ trifft digital für Kinder – 3D-Modelle basteln",
-   "start": "2026-12-05T10:30",
-   "end": "2026-12-05T13:30",
-   "allDay": false,
-   "venue": "Schiller-Bibliothek",
-   "address": "Müllerstraße 149, 13353",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Wir zeigen dir, wie du aus einem 3D-Modell ein echtes Objekt machst! Du entwirfst dein Modell am Computer und verwandelst es anschließend in eine flache Vorlage. Diese wird ausgedruckt, ausgeschnitten, gefaltet und zusammengebaut. So entstehen Schritt für Schritt ganz…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_78APKQWPH5WG",
-   "source": "kulturdaten",
-   "title": "\"Klingel bei Anna\" - Ausstellung 100 Jahre queeres Leben in Lichtenberg",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Lichtenberg im Stadthaus",
-   "address": "Türrschmidtstr. 24, 10317",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Erstmals widmet sich eine umfassende Ausstellung der Geschichte und Gegenwart queeren Lebens im Bezirk. Sie macht bislang wenig bekannte Biografien, Orte und Lebenswelten sichtbar. Lichtenberg wird bislang nur selten mit queeren Lebenswelten in Verbindung gebracht. Während…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_DNNQK66WCXNH",
-   "source": "kulturdaten",
-   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T12:30",
-   "allDay": false,
-   "venue": "Zoo Berlin",
-   "address": "Hardenbergplatz 8, 10787",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Wer ist bestens für eisige Temperaturen gewappnet? Und wer zählt zu den größten Frostbeulen im Zoo? Begleiten Sie einen Guide auf einem stimmungsvollen Spaziergang durch den winterlichen Zoo zur Weihnachtszeit und erfahren Sie, wie unterschiedlich Tiere mit Kälte umgehen. Von…",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "kulturdaten:E_NRX4DET11CEG",
-   "source": "kulturdaten",
-   "title": "Advents-& Weihnachtstouren im Tierpark Berlin",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T12:30",
-   "allDay": false,
-   "venue": "Tierpark Berlin",
-   "address": "Am Tierpark 125, 10319",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Es weihnachtet im Tierpark Berlin! Wer ist bestens für eisige Temperaturen gewappnet? Und wer zählt zu den größten Frostbeulen im Tierpark? Begleiten Sie einen Guide auf einem stimmungsvollen Spaziergang durch den winterlichen Tierpark zur Weihnachtszeit und erfahren Sie, wie…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_3J9W6QGC1S2Z",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"A Screen of Trees\" im Mies van der Rohe Haus",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Mies van der Rohe Haus",
-   "address": "Oberseestraße 60, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Anlässlich der diesjährigen Berlin Art Week wird die Ausstellung „A Screen of Trees“ (zu deutsch „Ein Vorhang aus Bäumen“) des US-amerikanischen Künstlers Matt Browning im Mies van der Rohe Haus eröffnet. In seinen Arbeiten greift Matt Browning, der 1984 geboren ist und derzeit…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_GGJKCTQ2FDAK",
-   "source": "kulturdaten",
-   "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Museum Lichtenberg im Stadthaus",
-   "address": "Türrschmidtstr. 24, 10317",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
-   "area": "Lichtenberg",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_JLCJNGCN1FQM",
-   "source": "kulturdaten",
-   "title": "Ausstellung Matt Browning: A Screen of Trees",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Mies van der Rohe Haus",
-   "address": "Oberseestraße 60, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "In den USA haben sich traditionelle Techniken der Holzverarbeitung häufig in historischen Phasen wirtschaftlicher Unsicherheit entwickelt, geprägt von freiwillig und unfreiwillig arbeitslosen Handwerker:innen. Matt Browning (*1984, lebt und arbeitet in New York) greift formale…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_BAHEWMQMFNE7",
-   "source": "kulturdaten",
-   "title": "Basteln zu Weihnachten",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Stadtteilbibliothek Karow",
-   "address": "Achillesstraße 77, 13125",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "In gemütlicher Atmosphäre gestalten wir kreative Weihnachtsdekorationen. Mit verschiedenen Materialien, einfachen Techniken und viel Fantasie entstehen wunderschöne Unikate. Gemeinsam stimmen wir uns kreativ auf die Weihnachtszeit ein! Vorkenntnisse sind nicht erforderlich –…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_FB6DJ6ZTE5PP",
-   "source": "kulturdaten",
-   "title": "Eröffnung Wunschbaum-Aktion",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T13:00",
-   "allDay": false,
-   "venue": "Kurt-Tucholsky-Bibliothek",
-   "address": "Esmarchstraße 18, 10407",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Mit einem kleinen Konzert leiten wir unsere jährliche Wunschbaum-Aktion ein. Schnappt euch einen der Sterne und erfüllt einem Kind einen Wunsch. Die Aktion geht bis zum 10.12.2026.",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_GP8JZZ1R7EQA",
-   "source": "kulturdaten",
-   "title": "FamilienSamstag | Schattenbühne Scuraluna : Das Bäumchen",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Egon-Erwin-Kisch-Bibliothek",
-   "address": "Frankfurter Allee 149, 10365",
-   "url": "",
-   "image": "",
-   "categories": [
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Großvater steckt ein Bäumchen und möchte es am Heiligabend ins Haus holen, doch das Mäuschen hat eine bessere Idee. Ein stimmungsvolles Schattenspiel mit weihnachtlicher Geschichte von Maik Zöllner. Mit kostenfreiem Bastelangebot für die Kleinsten. Eintritt 1€. Freikarten für…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_2YE2R37Y1F1W",
-   "source": "kulturdaten",
-   "title": "Nähmaschinen Workshop",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T13:00",
-   "allDay": false,
-   "venue": "Heinrich-Böll-Bibliothek",
-   "address": "Greifswalder Straße 87, 10409",
-   "url": "",
-   "image": "",
-   "categories": [
-    "stage",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Unter Anleitung einer erfahren Näherin lernen Kinder ab 10 Jahren eine Nähmaschine zu bedienen. Jeden Monat wird ein anderes Motiv genäht. Keine Vorkenntnisse nötig. Der Workshop ist kostenlos, alle Materialien werden gestellt. *Anmeldung*:…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_PY7H4Y8YHE8Y",
-   "source": "kulturdaten",
-   "title": "Schach AG in der Bezirkszentralbibliothek Tempelhof",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T13:00",
-   "allDay": false,
-   "venue": "Bezirkszentralbibliothek im Eva-Maria-Buch-Haus",
-   "address": "Götzstr. 8-12, 12099",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Schach. Ein Spiel, das Generationen vereint. In der Bezirkszentralbibliothek kann jeden 2. Samstag von 11-13 Uhr Schach gespielt werden. Unsere Schach AG ist offen für alle, die neugierig auf das strategische Brettspiel sind oder nach neuen Spielpartner:innen suchen. Ob…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_DWEFCGSK32AR",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspie der Klavierklasse",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Leo-Borchard-Musikschule",
-   "address": "Martin-Buber-Str. 21, 14163",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "leitung: Tatjana Klatt",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_YP2KFHD8QMKH",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel der Kontrabassklasse",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Rudolf-Steiner-Schule",
-   "address": "Auf dem Grat 3, 14195",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "leitung: Noriko Okamoto",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_TTM91HXDR91A",
-   "source": "kulturdaten",
-   "title": "Spandau Christmas market",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Spandauer Altstadt",
-   "address": "",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Spandau Christmas market – Christmas is at home here Christmas is at home here. In Advent, the old town of Spandau is once again pervaded by the scent of roasted almonds, grilled bratwurst and delicious mulled wine. Children's eyes light up when they see colorful cotton candy…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_ZY4RAHWKF4JH",
-   "source": "kulturdaten",
-   "title": "Vorhang auf für tolle Geschichten! | Kamishibai-Vorlesetheater",
-   "start": "2026-12-05T11:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Egon-Erwin-Kisch-Bibliothek",
-   "address": "Frankfurter Allee 149, 10365",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Alle zwei Wochen lädt der Förderkreis der Lichtenberger Bibliotheken e. V. kleine Zuhörende zu einem besonderen Vorleseerlebnis ein: dem Kamishibai Vorlesetheater! Beim Kamishibai werden liebevoll illustrierte Bilder in einem kleinen Bühnenrahmen gezeigt und passend dazu…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_AJXYLDCGMH3L",
-   "source": "kulturdaten",
-   "title": "Keloğlan und die verzauberte Schüssel // Keloğlan ve Sihirli Çanak",
-   "start": "2026-12-05T11:30",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Wilhelm Liebknecht / Namik Kemal",
-   "address": "Adalbertstraße 2, 10999",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hakan Dağıstanlı sizleri Mittelpunktbibliothek’teki resimli kitap sinemasına davet ediyor! Bu kez Türk masal geleneğinin sevilen hikâyelerinden „Keloğlan ve Sihirli Çanak“ anlatılıyor. Keloğlan, gizemli ve sihirli bir çanağın etrafında gelişen heyecan dolu bir maceraya…",
-   "area": "Friedrichshain-Kreuzberg"
-  },
-  {
-   "id": "kulturdaten:E_7ZYX6GPN4J6B",
-   "source": "kulturdaten",
-   "title": "SamstagsSingen",
-   "start": "2026-12-05T11:30",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Kurt-Tucholsky-Bibliothek",
-   "address": "Esmarchstraße 18, 10407",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Eine musikalische Entdeckungsreise für kleine Kinder und ihre Familien.* Gemeinsam singen, klatschen, tanzen, lauschen und Musik entdecken! Unsere Musikerinnen laden Kinder und ihre Familien zu einer abwechslungsreichen halben Stunde voller Lieder, Klänge und musikalischer…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_9KALTJJ8Y1W3",
-   "source": "kulturdaten",
-   "title": "Auch der Duft einer Rose … Brigitte und Heinz Handschick – Malerei und Papierarbeiten aus dem Nachlass",
-   "start": "2026-12-05T12:00",
-   "end": "2026-12-05T20:00",
-   "allDay": false,
-   "venue": "Galerie Parterre",
-   "address": "Danziger Straße 101, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ausstellung vom 30.10.2026 bis 17.01.2027 Öffnungszeiten: Dienstag bis Sonntag, 12.00 – 20.00 Uhr Eine Kooperation des Vereins Berliner Kabinett und der Galerie Parterre Mit der Annahme des Erbes von Heinz und Brigitte Handchick 2021 hat sich der Berliner Kabinett e. V.…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_NA8DAJRAJQF9",
-   "source": "kulturdaten",
-   "title": "Courage: Schwestern im Geiste",
-   "start": "2026-12-05T12:00",
-   "end": "2026-12-05T20:00",
-   "allDay": false,
-   "venue": "Prater Galerie",
-   "address": "Kastanienallee 7-9, 10435",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ausstellung vom 04.09.2026 bis 03.01.2027 Mit Werken von Yevgenia Belorusets, Christa Jeitner, Magdalena Jetelová, Lesia Pcholka, Luise Schröder, Gundula Schulze Eldowy, Natalia Vatsadze, Eva Vent Kuratiert von Katharina von Hagenow, Lena Prents und Susanne Weiß Eröffnung:…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_FLQXRHL7N7Y2",
-   "source": "kulturdaten",
-   "title": "Pokemon Tausch Samstag",
-   "start": "2026-12-05T12:30",
-   "end": "2026-12-05T14:30",
-   "allDay": false,
-   "venue": "Stadtteilbibliothek Buch",
-   "address": "Wiltbergstraße 19, 13125",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Egal, ob ihr Karten tauscht oder Pokémon Go spielt: Tauscht euch aus!",
-   "area": "Pankow"
-  },
-  {
-   "id": "resident_advisor:2587210",
-   "source": "resident_advisor",
-   "title": "Hello, this is a Test",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Ikii",
-   "address": "",
-   "url": "https://ra.co/events/2587210",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: KLUBMATI, SENRO, skyquake",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2587077",
-   "source": "resident_advisor",
-   "title": "JKs Open-Air Gegen Kälte",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Jonny Knüppel",
-   "address": "",
-   "url": "https://ra.co/events/2587077",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Black Mirror Park, Johanna Elias, loufo, Mareike Bautz, Moog Conspiracy, die Rote Dora",
-   "going": 37
-  },
-  {
-   "id": "kulturdaten:E_8DBH5SKSHZ59",
-   "source": "kulturdaten",
-   "title": "Kunst-Advent Friedrichshagen 2026",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Offenes Atelier",
-   "address": "Bölschestr 87/88, 12587",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Am zweiten Adventswochenende (5. und 6. Dezember) öffnen 29 Friedrichshagener Künstlerinnen und Künstler an 17 Orten jeweils von 13 bis 18 Uhr wieder ihre Türen und präsentieren neueste Arbeiten, kleine wie große Werke und Überraschendes. Eingeladen wird in vorweihnachtlicher…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "eventbrite:2004230242608",
-   "source": "eventbrite",
-   "title": "MUSIC PRODUCTION WORKSHOP: Sound Design In Ableton",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T19:00",
-   "allDay": false,
-   "venue": "Ableton AG",
-   "address": "Schönhauser Allee 6/7, 10119",
-   "url": "https://www.eventbrite.de/e/music-production-workshop-sound-design-in-ableton-tickets-2004230242608",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197131340%2F261989815445%2F1%2Foriginal.20261102-234648?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50d8f964910f3f2d5044c694614babb8",
-   "categories": [
-    "music",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "A music production workshop focused on sound design for anyone who has already created their first beats and wants to dive deeper."
-  },
-  {
-   "id": "kulturdaten:E_ZNRQX5FJ57SG",
-   "source": "kulturdaten",
-   "title": "Mut Muskel Workshop mit Radikale Töchter",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek",
-   "address": "Marzahner Promenade 52-54, 12679",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks",
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Welt braucht neue radikale Ideen und Maßnahmen, wenn sie ihre Herausforderungen und Probleme lösen will. Vor allem aber braucht sie eins: Mehr Mut! Deswegen trainieren wir in unseren Workshops gemeinsam unseren Mutmuskel. Wir vermitteln Ansätze der Aktionskunst und des…",
-   "area": "Marzahn-Hellersdorf"
-  },
-  {
-   "id": "kulturdaten:E_NS1F4J82RYJH",
-   "source": "kulturdaten",
-   "title": "Persischer Literaturkreis",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T16:00",
-   "allDay": false,
-   "venue": "Humboldt-Bibliothek Tegel",
-   "address": "Karolinenstraße 19, 13507",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Samstags, 14-tägig, 13.00 – 16.00 Uhr",
-   "area": "Reinickendorf"
-  },
-  {
-   "id": "kulturdaten:E_NWHSMTBKWF5Z",
-   "source": "kulturdaten",
-   "title": "Schachgruppe",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Humboldt-Bibliothek Tegel",
-   "address": "Karolinenstraße 19, 13507",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "für Interessierte jeden Alters!",
-   "area": "Reinickendorf"
-  },
-  {
-   "id": "kulturdaten:E_P86K8WF56Z1A",
-   "source": "kulturdaten",
-   "title": "ScienceLab - Forschen und Experimentieren in der Bibliothek Tempelhof",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Bezirkszentralbibliothek im Eva-Maria-Buch-Haus",
-   "address": "Götzstr. 8-12, 12099",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Weltall und Erde 19.10.2026 von 15:00 –17:00 Uhr Endlose Weiten im Universum: Woher kommen die Sterne und wie viele sind es? Warum leuchten Sterne? Warum ist es im Winter auf der Erde kalt? Wir bauen ein Modell unseres Lieblingsplaneten für Zuhause. Für Kinder von 6 bis 10…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_H5EGJ586ABYS",
-   "source": "kulturdaten",
-   "title": "Sonderausstellung Elfenbein in Tempelhof. Spuren kolonialer Ausbeutung im Franckepark",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Tempelhof Museum",
-   "address": "Alt-Mariendorf 43, 12107",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Auf dem Gelände des heutigen Franckeparks betrieb der Kaufmann Theodor Francke im 19. Jahrhundert eine Elfenbeinbleiche. Importiertes Elfenbein aus kolonialen Handelsnetzen wurde hier gebleicht und etwa zu Klaviertastaturen weiterverarbeitet. Die Francke GmbH war zudem am…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_EZ38WDD9RRFJ",
-   "source": "kulturdaten",
-   "title": "Tüftel-Samstag für Familien - Thema: Lego WeDo",
-   "start": "2026-12-05T13:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Humboldt-Bibliothek Tegel",
-   "address": "Karolinenstraße 19, 13507",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Baue einen eigenen Roboter zusammen und schicke ihn auf eine Teststrecke! Im Makerspace der Humboldt-Bibliothek lernst du den kreativen Umgang mit Technik. Wir basteln mit Elektronik, programmieren Roboter, drehen unsere eigenen Trickfilme mit Stop Motion, gestalten mit dem…",
-   "area": "Reinickendorf"
-  },
-  {
-   "id": "kulturdaten:E_PPNHS3LXRJNF",
-   "source": "kulturdaten",
-   "title": "52. Alt-Rixdorfer Weihnachtsmarkt",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T21:00",
-   "allDay": false,
-   "venue": "Richardplatz",
-   "address": "Richardplatz, 12055",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "art",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Jedes Jahr am zweiten Adventswochenende findet der traditionelle Alt-Rixdorfer Weihnachtsmarkt rund um den Neuköllner Richardplatz statt. An den über 200 Verkaufsständen bieten mehr als 130 ausschließlich gemeinnützige Verbände, Gruppen und Vereine selbstgemachte Dinge, schönes…",
-   "area": "Neukölln"
-  },
-  {
-   "id": "kulturdaten:E_ZD9X7F6REGE3",
-   "source": "kulturdaten",
-   "title": "Ausstellungseröffnung: Helmut Frelke | Holzmanifestationen",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Kulturhaus Spandau | Galerie",
-   "address": "Mauerstr. 6, 13597",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Tafelbilder aus der Maserung edler Hölze Eröffnung mit musikalischer Begleitung Es sprechen: Dr. Carola Brückner, Bezirksstadträtin für Kultur und Maria Weber, Leitung Galerie Kulturhaus Die Ausstellung zeigt ausgewählte Tafelbilder des Spandauer Künstlers Helmut Frelke (*1951,…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_41T7LDSW2X2M",
-   "source": "kulturdaten",
-   "title": "ErzählZeit I Kamishibai",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
-   "address": "Prerower Platz 2, 13051",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Große Bilder, spannende Geschichten und jede Menge Fantasie: Beim Kamishibai, einem traditionellen japanischen Erzähltheater, werden Geschichten lebendig! Der Förderkreis der Lichtenberger Bibliotheken e.V. lädt immer am ersten Samstag im Monat Kinder und Familien zum Zuhören,…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_94MW9BTQ2SZL",
-   "source": "kulturdaten",
-   "title": "Martin Colden: »Notate« – 15. Egmont-Schaefer-Preis für Zeichnung 2026",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T20:00",
-   "allDay": false,
-   "venue": "Galerie Pankow",
-   "address": "Breite Straße 8, 13187",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Ausstellung vom 18. November 2026 bis 24. Januar 2027* In Kooperation mit dem Berliner Kabinett e.V. Der Egmont-Schaefer-Preis für Zeichnung wird alle zwei Jahre vom Berliner Kabinett e.V. zur Förderung innovativer Zeichenkunst vergeben. Er ist benannt nach dem Berliner…",
-   "area": "Pankow"
-  },
-  {
-   "id": "eventbrite:1994232657562",
-   "source": "eventbrite",
-   "title": "NATURALEZA GRÁFICA | GRAFISCHE NATUR",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Instituto Cervantes Berlin - Das spanische Kulturinstitut",
-   "address": "Rosenstraße 18, 10178",
-   "url": "https://www.eventbrite.es/e/naturaleza-grafica-grafische-natur-tickets-1994232657562",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191853001%2F151898919126%2F1%2Foriginal.20260825-141331?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=50ba03e0f470010c1500156a67e502bc",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "BIBLIOLAB - Workshop für Kinder"
-  },
-  {
-   "id": "eventbrite:2002121864392",
-   "source": "eventbrite",
-   "title": "Saturday Creative Coffee & Board Games at a&o Berlin Friedrichshain",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T15:30",
-   "allDay": false,
-   "venue": "a&o Hostel Berlin Friedrichshain",
-   "address": "Boxhagener Straße 73, 10245",
-   "url": "https://www.eventbrite.de/e/saturday-creative-coffee-board-games-at-ao-berlin-friedrichshain-tickets-2002121864392",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189216203%2F1694663623073%2F1%2Foriginal.20260720-141821?w=400&auto=format%2Ccompress&q=75&sharp=10&s=61d1d873da4791108850271b548dbba5",
-   "categories": [
-    "social"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Unwind after the week with great coffee, board games, creative activities, and relaxed conversations."
-  },
-  {
-   "id": "kulturdaten:E_CA7D6NPGBPMF",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel der Ukulelenklasse",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Leo-Borchard-Musikschule",
-   "address": "Martin-Buber-Str. 21, 14163",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Leitung: Petra Malberg",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_1999ZKKXGPEB",
-   "source": "kulturdaten",
-   "title": "Tischtennis",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Bezirkszentralbibliothek im Eva-Maria-Buch-Haus",
-   "address": "Götzstr. 8-12, 12099",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Treffpunkt an der Tischtennisplatte vor der Bibliothek Tempelhof. Kooperationspartner: Stadtbewegung e.V.",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_KGTQ8WYEJJ9H",
-   "source": "kulturdaten",
-   "title": "Yoga für alle im Stehen und im Sitzen",
-   "start": "2026-12-05T14:00",
-   "end": "2026-12-05T15:00",
-   "allDay": false,
-   "venue": "Anton-Saefkow-Bibliothek",
-   "address": "Anton-Saefkow-Platz 14, 10369",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Möchten Sie die Vorteile von Yoga erleben, ohne eine Matte ausrollen zu müssen? Dann sind Sie hier genau richtig. Für alle Fähigkeiten, auch für Anfänger:innen und Senior:innen geeignet. Sabine Klein ist seit 2012 Yogalehrerin. Ziel der Yogapraxis besteht für sie darin, gesund…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_JMH93DPEJDDG",
-   "source": "kulturdaten",
-   "title": "I WRITE – Schreibclub/Writing Club",
-   "start": "2026-12-05T14:30",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Heinrich-Schulz- Bibliothek",
-   "address": "Otto-Suhr-Allee 98, 10585",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Schreibclub jeden zweiten Samstag ab dem 3.5.2025 in der Heinrich-Schulz-Bibliothek von 14:30 – 17:00 Uhr. Anmeldung über Meetup: https://www.meetup.com/i-write/ More Info in German I WRITE ist ein entspannter, gemütlicher Schreibclub für alle, die einfach auftauchen und…",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "kulturdaten:E_LQBSK18QEM3X",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel der Saxophonklassen",
-   "start": "2026-12-05T14:30",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Leo-Borchard-Musikschule",
-   "address": "Martin-Buber-Str. 21, 14163",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Leitung: Christian Schilf und Irina Yudaeva",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "eventbrite:2004488088833",
-   "source": "eventbrite",
-   "title": "Berlin Türkçe Networking & Mini Workshop | Fikir & Network #2",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "CISpace – Coworking & Weinbar",
-   "address": "Bugenhagenstraße 9, 10551",
-   "url": "https://www.eventbrite.de/e/berlin-turkce-networking-mini-workshop-fikir-network-2-tickets-2004488088833",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198308592%2F275800340106%2F1%2Foriginal.20261119-100528?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.174&fp-y=0.162&s=d0eb909a8b62054699d46f9d7e4012a8",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Berlin'de Türkçe networking! Profesyoneller, girişimciler ve freelancerlarla tanış, mini workshop'a katıl, yeni iş bağlantıları kur."
-  },
-  {
-   "id": "kulturdaten:E_GGX459J2W9Y1",
-   "source": "kulturdaten",
-   "title": "Freiheit von Sybille Hein: Eine musikalische Lesung für Familien",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Heinrich-Böll-Bibliothek",
-   "address": "Greifswalder Straße 87, 10409",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Freiheit... ist eine Wundertüte* *Doch was steckt drin? Und wer darf sie öffnen?* *\"Freiheit ist ein großes Wort! Wie soll man das bloß Kindern eklären? Die Buchkünstlerin Sybille Hein, löst die Aufgabe mit Bravour - und einem Mix aus Slapstick und Philosophie.\"* ZEIT. Katrin…",
-   "area": "Pankow"
-  },
-  {
-   "id": "eventbrite:1980981145934",
-   "source": "eventbrite",
-   "title": "Kreatives Schreiben in der ufaFabrik Tempelhof",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Nachbarschafts- und Selbsthilfezentrum ufaFabrik e.V.",
-   "address": "Viktoriastraße 13, 12105",
-   "url": "https://www.eventbrite.de/e/kreatives-schreiben-in-der-ufafabrik-tempelhof-tickets-1980981145934",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175319815%2F2989321311647%2F1%2Foriginal.20260120-095627?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C80%2C1280%2C640&s=64951f6b2334b4b70157c6727ee6d90a",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Kreative Schreibwerkstatt in entspannter Atmosphäre. Kreative Impulse, konstruktives Feedback, inspirierende Gruppe."
-  },
-  {
-   "id": "kulturdaten:E_NANGTSHGB4M9",
-   "source": "kulturdaten",
-   "title": "Mitsingkonzert für Groß und Klein: Weihnachtslieder mit dem Paulsen Chor",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Eberhard-Alexander-Burgh-Bibliothek",
-   "address": "Rüdesheimer Str. 14, 14197",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Gemeinsam mit dem Paulsen Chor singen wir Weihnachtslieder für Groß und Klein und in verschiedenen Sprachen. Kommt vorbei und singt mit! für Alle kostenfrei und ohne Anmeldung",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "kulturdaten:E_DYQSSNCF9FK4",
-   "source": "kulturdaten",
-   "title": "TEXTil - Tragbare Geschichten",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T18:00",
-   "allDay": false,
-   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
-   "address": "Prerower Platz 2, 13051",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Bring ein Lieblingszitat, Gedicht oder einen eigenen Text mit und gestalte damit Kleidung oder textile Patches. Vorkenntnisse braucht es keine, ohne Altersbeschränkung. ein Workshop mit der make-a-thek Berlin kostenfrei, ohne Anmeldung",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_ZR57CS9DH42J",
-   "source": "kulturdaten",
-   "title": "Upcycling I Kleine Taschen",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T17:00",
-   "allDay": false,
-   "venue": "Bodo-Uhse-Bibliothek",
-   "address": "Erich-Kurz-Str. 9, 10319",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im Workshop lernt ihr, wie aus bunten und bedruckten Seiten tolle Notizbücher gebunden werden. Dafür nutzen wir unterschiedliche, vor dem Müll gerettete Materialien und alte Bücher. Denn bunte und bedruckte Seiten regen die Kreativität viel mehr an als weiße Seiten. Ein…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_7RKT8NXN2YPE",
-   "source": "kulturdaten",
-   "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-   "start": "2026-12-05T15:00",
-   "end": "2026-12-05T19:00",
-   "allDay": false,
-   "venue": "Galerie Rathaus Johannisthal",
-   "address": "Sterndamm 102, 12487",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Der CCB Fotoclub Berlin Treptow lädt zur Vernissage der Jahresausstellung ein. Am Freitag, dem 13. November 2026, um 18:30 Uhr – in der Galerie im Rathaus Johannisthal. Die Fotografien der Clubmitglieder eröffnen vielfältige Perspektiven auf den Alltag, besondere Genussmomente…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_FSCE1PHGG1QY",
-   "source": "kulturdaten",
-   "title": "52. Rathauskonzert mit dem Kammerorchester Weißensee",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Rathaus Weißensee",
-   "address": "Berliner Allee 252, 13088",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Kammerorchester Weißensee spielt unter Leitung von Tilo Schmalenberg.rt”~",
-   "area": "Pankow",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_TDHHYPF2SH27",
-   "source": "kulturdaten",
-   "title": "Busch in Berlin: Co-Habitate",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-05T20:00",
-   "allDay": false,
-   "venue": "Pforte",
-   "address": "Danziger Straße 101, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "h3. Ausstellung vom 05.12.2026 bis 30.01.2027 Das IAK befindet sich in einem Betongebäude mitten im Querumer Forst. Studentische Projekte fragen danach, wie im Institut Räume entstehen können, die nicht aus­schließlich aus menschlicher Perspektive gedacht sind und die somit…",
-   "area": "Pankow"
+   "going": 27
   },
   {
    "id": "resident_advisor:2581626",
@@ -2070,52 +72,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 95,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2581626"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2598553",
-   "source": "resident_advisor",
-   "title": "Giasai Collective at Block01 Berlin",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-06T04:00",
-   "allDay": false,
-   "venue": "Block1",
-   "address": "",
-   "url": "https://ra.co/events/2598553",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Chica Paula, Sandra (BR), Suburbial",
-   "going": 6
-  },
-  {
-   "id": "kulturdaten:E_FME2RZ7JL8D9",
-   "source": "kulturdaten",
-   "title": "Musikschulkonzert",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Humboldt-Bibliothek Tegel",
-   "address": "Karolinenstraße 19, 13507",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "weitere Informationen folgen",
-   "area": "Reinickendorf"
+   "going": 95
   },
   {
    "id": "resident_advisor:2581705",
@@ -2135,618 +92,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 19,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2581705"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2552136",
-   "source": "resident_advisor",
-   "title": "Renate Klubnacht & Daytime with FEUCHT X WITH US, HIR & Quatsch",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "Renate",
-   "address": "",
-   "url": "https://ra.co/events/2552136",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: CHRANDY, Doctora Amor, Mars O10C, Julie Desire, Amphia, Khloe",
-   "going": 337
-  },
-  {
-   "id": "resident_advisor:2569701",
-   "source": "resident_advisor",
-   "title": "SÜMA - AFTERGLOW (DAYTIME PARTY)",
-   "start": "2026-12-05T16:00",
-   "end": "2026-12-05T22:00",
-   "allDay": false,
-   "venue": "Crack Bellmer",
-   "address": "",
-   "url": "https://ra.co/events/2569701",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ Fiona, DJ Keyframe, Orcus",
-   "going": 14
-  },
-  {
-   "id": "resident_advisor:2596576",
-   "source": "resident_advisor",
-   "title": "2 Late 2 Soon",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T21:30",
-   "allDay": false,
-   "venue": "Catalyst",
-   "address": "",
-   "url": "https://ra.co/events/2596576",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 2
-  },
-  {
-   "id": "kulturdaten:E_YZX97HRB3H8Q",
-   "source": "kulturdaten",
-   "title": "Adventskonzert – Flitzebögen & Wilmersdorfer Streichhölzer",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Kirchsaal des Evangelischen Campuses Daniel",
-   "address": "Brandenburgische Str. 51, 10707",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Flitzebögen – Leitung: Till Münkler, Samuel Santana Wilmersdorfer Streichhölzer – Leitung: Till Münkler, Eva Sommer (Orchesterschule, Ensemble)",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "kulturdaten:E_BRQ6RT6DH1P7",
-   "source": "kulturdaten",
-   "title": "Konzert im Advent",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "St.-Annen Kirche, Gemeindesaal",
-   "address": "Königin-Luise-Str. 55, 14195",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Weihnachtliche Chormusik - Oboe und Orgel Werke von Schütz, Vivaldi, J.S. Bach, Leontovich u.a. Zehlendorfer Kammerchor Peter Michel, Oboe Thomas Müller, Orgel Gisela Maria Massoth, Leitung",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_WHAR91SKEWEN",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel der Bläserklassen",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Leo-Borchard-Musikschule",
-   "address": "Martin-Buber-Str. 21, 14163",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Leitung: Annette Schubert",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "kulturdaten:E_NZHN24KST7SG",
-   "source": "kulturdaten",
-   "title": "Schüler:innenvorspiel Plus der Klavierklasse",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Haus der Musik",
-   "address": "Grabertstr. 4, 12169",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "leitung: Gitanjali Ram-Clarke",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "resident_advisor:2592508",
-   "source": "resident_advisor",
-   "title": "The Avalanches & Sofia Kourtesis - NO BAD DJS",
-   "start": "2026-12-05T17:00",
-   "end": "2026-12-05T22:00",
-   "allDay": false,
-   "venue": "Haus der Visionäre",
-   "address": "",
-   "url": "https://ra.co/events/2592508",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: The Avalanches, Sofia Kourtesis",
-   "going": 27
-  },
-  {
-   "id": "kulturdaten:E_AMFQTZYC6DBY",
-   "source": "kulturdaten",
-   "title": "Dschungel-Abend im Tierpark Berlin",
-   "start": "2026-12-05T17:30",
-   "end": "2026-12-05T19:00",
-   "allDay": false,
-   "venue": "Tierpark Berlin",
-   "address": "Am Tierpark 125, 10319",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Neu: Nachts im Regenwald! Nach und nach verschwinden die vertrauten Lichter und Konturen lösen sich auf. Nur noch die Taschenlampe weist den Weg. Es raschelt am Wegesrand. Völlig ungewohnte Geräusche ertönen. Ganz besondere Dschungelbewohner trauen sich plötzlich aus ihrem…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "resident_advisor:2519908",
-   "source": "resident_advisor",
-   "title": "D A Z A & Freunde",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Minimal Bar",
-   "address": "",
-   "url": "https://ra.co/events/2519908",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DAZA, Daniel Jaramillo",
-   "going": 18
-  },
-  {
-   "id": "kulturdaten:E_XWWKZEWH8B16",
-   "source": "kulturdaten",
-   "title": "Filmdokumental über Afrochilenische Kultur",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Bibliothek am Wasserturm",
-   "address": "Prenzlauer Allee 227-228, 10405 Berlin",
-   "url": "",
-   "image": "",
-   "categories": [
-    "stage",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im Rahmen des Projektes: “*Wie wir sehen: Dekoloniale Filmreihe*” Dieser Dokumentarfilm zeichnet den *Kampf der afrochilenischen Gemeinschaften* nach, ihre Geschichte sichtbar zu machen und sich gegen die Unsichtbarmachung durch den chilenischen Staat zu behaupten. Durch…",
-   "area": "Pankow"
-  },
-  {
-   "id": "resident_advisor:2595217",
-   "source": "resident_advisor",
-   "title": "FIRE & WATER NIGHT: Cocreativerse × Oriental Nights",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Sensorium",
-   "address": "",
-   "url": "https://ra.co/events/2595217",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 88
-  },
-  {
-   "id": "resident_advisor:2585035",
-   "source": "resident_advisor",
-   "title": "Passing Signals",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-05T23:59",
-   "allDay": false,
-   "venue": "Ikii",
-   "address": "",
-   "url": "https://ra.co/events/2585035",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Andrea Ida, Der Opium Queen, The Burrell Connection, Typhoon Lady",
-   "going": 14
-  },
-  {
-   "id": "resident_advisor:2586970",
-   "source": "resident_advisor",
-   "title": "SUMPFKRÜGE x Klunkerkranich w. JaMoll, KBLZ, LEI, Messy Sassy, Willifee + more",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-06T03:00",
-   "allDay": false,
-   "venue": "Klunkerkranich",
-   "address": "",
-   "url": "https://ra.co/events/2586970",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: LEI",
-   "going": 5
-  },
-  {
-   "id": "resident_advisor:2588931",
-   "source": "resident_advisor",
-   "title": "Witnessing Sound",
-   "start": "2026-12-05T18:00",
-   "end": "2026-12-05T21:00",
-   "allDay": false,
-   "venue": "Rosegarden",
-   "address": "",
-   "url": "https://ra.co/events/2588931",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Saige Sounds, JAXX TMS",
-   "going": 80
-  },
-  {
-   "id": "eventbrite:1998550491319",
-   "source": "eventbrite",
-   "title": "Weekend Monkeys Comedy | EARLY SHOW 18:30 UHR | Stand Up im Mad Monkey Room",
-   "start": "2026-12-05T18:30",
-   "end": "2026-12-05T19:30",
-   "allDay": false,
-   "venue": "Mad Monkey Room",
-   "address": "Danziger Str. 1, 10435",
-   "url": "https://www.eventbrite.de/e/weekend-monkeys-comedy-early-show-1830-uhr-stand-up-im-mad-monkey-room-tickets-1998550491319",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1151767503%2F425226827517%2F1%2Foriginal.20251013-131628?w=400&auto=format%2Ccompress&q=75&sharp=10&s=d51e16e6b6e62c48a12a58a840e7c201",
-   "categories": [
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Freut euch auf eine tolle Comedyshow im Wohnzimmer des Mad Monkey Room!"
-  },
-  {
-   "id": "eventbrite:2004450542531",
-   "source": "eventbrite",
-   "title": "2026 Bibim Korean Art Concert (Korean traditional dance & music, K-pop)",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T20:30",
-   "allDay": false,
-   "venue": "Musical Theater Society Berlin",
-   "address": "Müllerstraße 151, 13353",
-   "url": "https://www.eventbrite.de/e/2026-bibim-korean-art-concert-korean-traditional-dance-music-k-pop-tickets-2004450542531",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197388189%2F242387811237%2F1%2Foriginal.20261105-224042?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.977&fp-y=0.153&s=3a553de6877740224259633459d77584",
-   "categories": [
-    "art",
-    "music",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Get ready for an epic night of Korean culture with traditional dance, music, and K-pop performances at the 2026 Bibim Korean Art Concert!"
-  },
-  {
-   "id": "eventbrite:1991658434993",
-   "source": "eventbrite",
-   "title": "Cor Lumina Christmas Concert (5th Dec)",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T20:30",
-   "allDay": false,
-   "venue": "Reformation Church",
-   "address": "Beusselstraße 35, 10553",
-   "url": "https://www.eventbrite.co.uk/e/cor-lumina-christmas-concert-5th-dec-tickets-1991658434993",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196711805%2F348216232641%2F1%2Foriginal.20261027-191719?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.493&fp-y=0.094&s=15403edd844e9c85e2702be43deafec8",
-   "categories": [
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "An enchanting evening of Christmas magic, rich harmonies, captivating choral soundscapes and music that moves us"
-  },
-  {
-   "id": "resident_advisor:2579577",
-   "source": "resident_advisor",
-   "title": "EVLAY & YUNNI: EPIDERMIS RELEASE PARTY",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Studio dB",
-   "address": "",
-   "url": "https://ra.co/events/2579577",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Tomas Crow, AGUSTIN BARBEI, SIVINSKI, TINKERHELL",
-   "going": 11
-  },
-  {
-   "id": "kulturdaten:E_QAM6SYPG4LQ7",
-   "source": "kulturdaten",
-   "title": "Fabrice Richter-Reichhelm & SinfonieOrchester Tempelhof unplugged",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T21:00",
-   "allDay": false,
-   "venue": "Gotischer Saal in der Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Pop meets Classic - The Candlelight Concert Nach den erfolgreichen „Pop meets Classic“ Open-Air-Konzerten lädt Fabrice Richter-Reichhelm nun gemeinsam mit den Streichern des SinfonieOrchester Tempelhof (SOT) zu einem außergewöhnlichen Candlelight Concert in den stimmungsvollen…",
-   "area": "Spandau"
-  },
-  {
-   "id": "eventbrite:1147066389449",
-   "source": "eventbrite",
-   "title": "Saturday Knight Fever — StrangerChess",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T22:00",
-   "allDay": false,
-   "venue": "Luzii Café & Deli",
-   "address": "Rosa-Luxemburg-Straße 13, 10178",
-   "url": "https://www.eventbrite.de/e/saturday-knight-fever-strangerchess-tickets-1147066389449",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F721467499%2F602676720163%2F1%2Foriginal.20240317-143623?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C360%2C1440%2C720&s=f26088be658321dda9d5e9d0375adb72",
-   "categories": [
-    "social"
-   ],
-   "free": null,
-   "price": "",
-   "description": "A daily chess meetup at the heart of Berlin welcoming all experience levels."
-  },
-  {
-   "id": "resident_advisor:2520147",
-   "source": "resident_advisor",
-   "title": "THE UNKNOWN (𝘍𝘙𝘌𝘌 𝘌𝘕𝘛𝘙𝘠 𝘜𝘕𝘛𝘐𝘓 22:00 ⟶ 𝘛𝘏𝘙𝘌𝘌 𝘍𝘓𝘖𝘖𝘙𝘚)",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Süss War Gestern",
-   "address": "",
-   "url": "https://ra.co/events/2520147",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Nikklaas, Lobo (DE), Tommes K. Brandt, DJ Fresh Garlic, Julien Josh, Emilion Dollar Baby",
-   "going": 44
-  },
-  {
-   "id": "eventbrite:1998419392198",
-   "source": "eventbrite",
-   "title": "USU&SWAMP: 30,000 Monkies + Borders Down + 100,000TonnenKruppstahl + Fuchur",
-   "start": "2026-12-05T19:00",
-   "end": "2026-12-05T23:30",
-   "allDay": false,
-   "venue": "Neue Zukunft",
-   "address": "Alt-Stralau 68, 10245",
-   "url": "https://www.eventbrite.de/e/ususwamp-30000-monkies-borders-down-100000tonnenkruppstahl-fuchur-tickets-1998419392198",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191416310%2F1323844221103%2F1%2Foriginal.20260819-114321?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=db4f8a9d4a63277f6cb6f9c256a8975a",
-   "categories": [
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Belgian champagne metal roughnecks 30,000 Monkies return with new album to Berlin!"
-  },
-  {
-   "id": "eventbrite:1997557201362",
-   "source": "eventbrite",
-   "title": "ECSTATIC DANCE ★ CACAO★ TEA & SNACKS ( DJ Aarun) + Cacao Ceremony",
-   "start": "2026-12-05T19:30",
-   "end": "2026-12-05T23:00",
-   "allDay": false,
-   "venue": "La Caminada Tanzstudio",
-   "address": "Böckhstraße 21, 10967",
-   "url": "https://www.eventbrite.de/e/ecstatic-dance-cacao-tea-snacks-dj-aarun-cacao-ceremony-tickets-1997557201362",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F998616703%2F2605168798681%2F1%2Foriginal.20250402-055912?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C42%2C750%2C375&s=e3fa13bf005101c39c16219afb2ab68a",
-   "categories": [
-    "social",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Step into a world of rhythm and magic—each event brings a new DJ, a fresh vibe, and a space to let your spirit move through ecstatic dance."
-  },
-  {
-   "id": "eventbrite:1995133552162",
-   "source": "eventbrite",
-   "title": "LET’S GET FAMOUS - Berlin’s Most Intimate Bar-Top Cabaret Night",
-   "start": "2026-12-05T19:30",
-   "end": "2026-12-05T22:30",
-   "allDay": false,
-   "venue": "Famous Liquor Store",
-   "address": "Nestorstraße 7, 10709",
-   "url": "https://www.eventbrite.de/e/lets-get-famous-berlins-most-intimate-bar-top-cabaret-night-tickets-1995133552162",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191879870%2F2984223596694%2F1%2Foriginal.20260825-185306?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=21055ddd0bcad689de7d3bfd47d29172",
-   "categories": [
-    "art",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Berlin’s only bar-top cabaret: burlesque, aerial acts & showgirl glamour in an intimate, immersive night performed right in front of you"
-  },
-  {
-   "id": "kulturdaten:E_CQHG8ZG85T1J",
-   "source": "kulturdaten",
-   "title": "Musical: SONGS FOR A NEW WORLD",
-   "start": "2026-12-05T19:30",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Fichtenberg-Oberschule",
-   "address": "Rothenburgstr. 18, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "stage",
-    "social",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Leo-Borchard-Musikschule präsentiert mit ihrer neu gegründeten Musical Company Jason Robert Browns Erfolgsstück SONGS FOR A NEW WORLD, einen Song-Zyklus aus dem Jahr 1995, in dem jedes Musikstück eine eigene Geschichte erzählt. Es geht um Momente des Aufbruchs, um…",
-   "area": "Steglitz-Zehlendorf"
-  },
-  {
-   "id": "resident_advisor:2592762",
-   "source": "resident_advisor",
-   "title": "African Acid Is The Future 12th Anniversary",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "90mil",
-   "address": "",
-   "url": "https://ra.co/events/2592762",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Nkisi, Dauwd, Maryisonacid, DJSOULSEEK, Leone Knight, Alada",
-   "going": 56
-  },
-  {
-   "id": "resident_advisor:2600578",
-   "source": "resident_advisor",
-   "title": "alizé.e plays at migas",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-05T23:59",
-   "allDay": false,
-   "venue": "migas, a listening bar",
-   "address": "",
-   "url": "https://ra.co/events/2600578",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: alizé.e",
-   "going": 1
-  },
-  {
-   "id": "eventbrite:2004920579424",
-   "source": "eventbrite",
-   "title": "ART CITY JAZZ",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-05T22:00",
-   "allDay": false,
-   "venue": "Art.City.People. - CreativeSpace&CraftCoffee",
-   "address": "Oranienburger Str. 32, 10117, 10117",
-   "url": "https://www.eventbrite.com/e/art-city-jazz-tickets-2004920579424",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198778927%2F2818507438231%2F1%2Foriginal.20261127-105014?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df3bc41810bc3ed46d3e015947efd754",
-   "categories": [
-    "music",
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Live jazz every Saturday at 20:00 at Art City People, tucked away in the Heckmann-Höfe courtyard in Berlin-Mitte."
-  },
-  {
-   "id": "kulturdaten:E_ZPSDP7B9EGX5",
-   "source": "kulturdaten",
-   "title": "Aufführung Die ImproTanten",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Kolleg Schöneberg",
-   "address": "Nürnberger Straße 63, 10787",
-   "url": "",
-   "image": "",
-   "categories": [
-    "stage",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die VHS lädt zur Abschlusspräsentation des Kurses „Improtheater: für Frauen mit Musik“ ein. Die Kursteilnehmenden präsentieren mit musikalischer Unterstützung von Roland Lutz am Piano spontane Improvisationen – das Publikum wird aktiv einbezogen. Bitte reservieren Sie vorab…",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "resident_advisor:2574873",
-   "source": "resident_advisor",
-   "title": "Beate Invites /// F*CD",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Beate Uwe",
-   "address": "",
-   "url": "https://ra.co/events/2574873",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Rave d‘Amor, housekatze, Pilar Jordan, Frau Hofmann, Südstern, myzelia",
-   "going": 18
+   "going": 19
   },
   {
    "id": "eventbrite:2002284370452",
@@ -2768,142 +114,6 @@
    "description": "Get ready for wild holiday fun at BERLIN FREAK BURLESQUE CIRCUS Xmess – crazy acts, cheeky vibes, all live!"
   },
   {
-   "id": "resident_advisor:2589184",
-   "source": "resident_advisor",
-   "title": "LaPuta Records: The one who stole Christmas",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-06T04:00",
-   "allDay": false,
-   "venue": "Bredouille",
-   "address": "",
-   "url": "https://ra.co/events/2589184",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Baroma, Sean Gonzalez, Culo Sucio",
-   "going": 2
-  },
-  {
-   "id": "kulturdaten:E_ZHCT51HKY47A",
-   "source": "kulturdaten",
-   "title": "Wahrheit wird kalt serviert",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Theater unterm Dach (Interimsspielstätte)",
-   "address": "Schönfließer Straße 7, 10439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "stage",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "von \"ISO3591(Link zur Theaterkollektiv)\":https://www.iso3591.com/ in Kooperation mit \"mafianeindanke e. V.(Link zu mafianeindanke e. V.)\":https://mafianeindanke.de/de/ Eine abstruse Kochshow entfaltet sich zu einem Kalei­dos­kop der frappierend vielseitigen Wirkungs­­bereiche…",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_BFD1FZDMQ7YE",
-   "source": "kulturdaten",
-   "title": "Weihnachtsstimmen auf dem Villazauber",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-05T00:00",
-   "allDay": false,
-   "venue": "Schwartzsche Villa",
-   "address": "Grunewaldstraße 55, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Überall klingeln und bimmeln Glöckchen und läuten die Weihnachtszeit ein. Auch in der Schwartzschen Villa zum Villazauber. Jonny Götze umarmt mit seinen Liedern die Seele. Zusammen mit Natascha Gutschmidt und Britta Nothnagel singen sie eigene und traditionelle Lieder. Fröhlich…"
-  },
-  {
-   "id": "resident_advisor:2586490",
-   "source": "resident_advisor",
-   "title": "𝗪𝗨𝗡𝗗𝗘𝗥 𝟬𝟬𝟭 - 18 DJs, 9 Collectives - 𝗙𝗥𝗘𝗘 𝗘𝗡𝗧𝗥𝗬*",
-   "start": "2026-12-05T20:00",
-   "end": "2026-12-06T09:00",
-   "allDay": false,
-   "venue": "119",
-   "address": "",
-   "url": "https://ra.co/events/2586490",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Angioma, MarsattacX, Distant Lifeforms, Lifka, Lucinee, Dj handbag",
-   "going": 638
-  },
-  {
-   "id": "resident_advisor:2600538",
-   "source": "resident_advisor",
-   "title": "Gavsborg - Hybrid/Vinyl",
-   "start": "2026-12-05T20:30",
-   "end": "2026-12-05T23:00",
-   "allDay": false,
-   "venue": "Pastiche",
-   "address": "",
-   "url": "https://ra.co/events/2600538",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Gavsborg",
-   "going": 1
-  },
-  {
-   "id": "eventbrite:2004431247820",
-   "source": "eventbrite",
-   "title": "Meanwhile in Berlin..",
-   "start": "2026-12-05T20:45",
-   "end": "2026-12-05T22:45",
-   "allDay": false,
-   "venue": "The Wall Comedy",
-   "address": "Grünberger Straße 84, 10245",
-   "url": "https://www.eventbrite.com/e/meanwhile-in-berlin-tickets-2004431247820",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192351060%2F1943582795023%2F1%2Foriginal.20260901-103006?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.439&fp-y=0.357&s=f8bf78657d437545dec02af716e3e5a0",
-   "categories": [
-    "art",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "A stand up comedy showcase - some of the best comedians Berlin has to offer in a traditional comedy club"
-  },
-  {
-   "id": "resident_advisor:2594491",
-   "source": "resident_advisor",
-   "title": "Bial HClap",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T02:00",
-   "allDay": false,
-   "venue": "Eschschloraque",
-   "address": "",
-   "url": "https://ra.co/events/2594491",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Bial HClap"
-  },
-  {
    "id": "eventbrite:2003207953915",
    "source": "eventbrite",
    "title": "DJ Night at Electric Social",
@@ -2921,46 +131,6 @@
    "free": null,
    "price": "",
    "description": "Saturday Night Club at Electric Social! Join us for our DJ Night, featuring the hottest tracks all night long and true Berlin club vibe."
-  },
-  {
-   "id": "resident_advisor:2592822",
-   "source": "resident_advisor",
-   "title": "Emma Pea's 'barbeatcue' with Phat Beat b2b JnrJ",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T04:00",
-   "allDay": false,
-   "venue": "Emma Pea",
-   "address": "",
-   "url": "https://ra.co/events/2592822",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Phat Beat",
-   "going": 1
-  },
-  {
-   "id": "resident_advisor:2558299",
-   "source": "resident_advisor",
-   "title": "Käptens Club Party - Disco pur",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Hafenbar Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2558299",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 1
   },
   {
    "id": "eventbrite:2003564350908",
@@ -2982,145 +152,6 @@
    "description": "Ma Baker Party im Silverwings Club ✪ Disco RNB House ✪ 1970s - 2020s Dance Classics - Early Bird 13,-€ (bis Sa. 15h) Abendkasse 15,-€"
   },
   {
-   "id": "resident_advisor:2595864",
-   "source": "resident_advisor",
-   "title": "PEPPERMINT LOUNGE",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T03:00",
-   "allDay": false,
-   "venue": "Zum Böhmischen Dorf",
-   "address": "",
-   "url": "https://ra.co/events/2595864",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Robot Girl",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2586342",
-   "source": "resident_advisor",
-   "title": "Perception",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T00:00",
-   "allDay": false,
-   "venue": "CLINKER",
-   "address": "",
-   "url": "https://ra.co/events/2586342",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Jelena",
-   "going": 19
-  },
-  {
-   "id": "resident_advisor:2592438",
-   "source": "resident_advisor",
-   "title": "Rocky Peaches + Migati + Cool in the Pool (DJ-Set)",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T03:00",
-   "allDay": false,
-   "venue": "Madame Claude",
-   "address": "",
-   "url": "https://ra.co/events/2592438",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Migati",
-   "going": 1
-  },
-  {
-   "id": "resident_advisor:2599897",
-   "source": "resident_advisor",
-   "title": "Saturday Session: Denis Faneites",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T01:00",
-   "allDay": false,
-   "venue": "Unkompress",
-   "address": "",
-   "url": "https://ra.co/events/2599897",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": ""
-  },
-  {
-   "id": "resident_advisor:2592099",
-   "source": "resident_advisor",
-   "title": "Tausend House: Superlover",
-   "start": "2026-12-05T21:00",
-   "end": "2026-12-06T03:00",
-   "allDay": false,
-   "venue": "Tausend",
-   "address": "",
-   "url": "https://ra.co/events/2592099",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Superlover",
-   "going": 25
-  },
-  {
-   "id": "resident_advisor:2587807",
-   "source": "resident_advisor",
-   "title": "24K Kink",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Insomnia",
-   "address": "",
-   "url": "https://ra.co/events/2587807",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: IZA (2), Saint Popsy, MixB",
-   "going": 84
-  },
-  {
-   "id": "resident_advisor:2564801",
-   "source": "resident_advisor",
-   "title": "ALA BØRA: ICING ON THE CAKE",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Crack Bellmer",
-   "address": "",
-   "url": "https://ra.co/events/2564801",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Anaté, Kiti Arsa, Lilly & Kazan, Nedelcut, SAXØNWAX",
-   "going": 50
-  },
-  {
    "id": "eventbrite:2003350449122",
    "source": "eventbrite",
    "title": "BERLIN x Old School Vibes",
@@ -3137,324 +168,6 @@
    "free": null,
    "price": "",
    "description": "++ Old School Vibes - Only Hip Hop & RnB // 90s & 2000s ++ BERLIN - WE ARE BACK!"
-  },
-  {
-   "id": "resident_advisor:2541958",
-   "source": "resident_advisor",
-   "title": "C115 presents DjRUM [DJ Kicks]",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "C115",
-   "address": "",
-   "url": "https://ra.co/events/2541958",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DjRUM, Stenny, DJ Durbin, Juniper, Tempestfeather",
-   "going": 1227
-  },
-  {
-   "id": "resident_advisor:2581736",
-   "source": "resident_advisor",
-   "title": "Diff. Same 1st Edition",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T04:00",
-   "allDay": false,
-   "venue": "Promenaden Eck",
-   "address": "",
-   "url": "https://ra.co/events/2581736",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Eddeep, MARWELL, AMAN (TU)",
-   "going": 16
-  },
-  {
-   "id": "resident_advisor:2594636",
-   "source": "resident_advisor",
-   "title": "Discoteca (Live Salsa & DJ's)",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "YAAM Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2594636",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ TOTAL, oscargvz",
-   "going": 27
-  },
-  {
-   "id": "resident_advisor:2537019",
-   "source": "resident_advisor",
-   "title": "Don Diablo",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Ritter Butzke",
-   "address": "",
-   "url": "https://ra.co/events/2537019",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Don Diablo, LOVRA, Annie O",
-   "going": 72
-  },
-  {
-   "id": "eventbrite:1983716662939",
-   "source": "eventbrite",
-   "title": "Game Night Berlin – Drinks, Laughs & Fun Challenges",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-05T23:00",
-   "allDay": false,
-   "venue": "Simon-Dach-Straße 32",
-   "address": "Simon-Dach-Straße 32, 10245",
-   "url": "https://www.eventbrite.de/e/game-night-berlin-drinks-laughs-fun-challenges-tickets-1983716662939",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1158540173%2F2602480138891%2F1%2Foriginal.20251021-135506?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=330554537fae8f43a261e81d87ab9cbb",
-   "categories": [
-    "social",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Berlin’s funniest night out! Play silly games, win free drinks & meet awesome people in a laid-back, party atmosphere."
-  },
-  {
-   "id": "resident_advisor:2563041",
-   "source": "resident_advisor",
-   "title": "Katernacht with Lea Lisa, Monty Luke, Mike Shannon, Sabine Hoffmann + more",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T10:00",
-   "allDay": false,
-   "venue": "Kater",
-   "address": "",
-   "url": "https://ra.co/events/2563041",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Mike Shannon, Monty Luke, Sabine Hoffmann, Balthazar Martinez, Lea Lisa, Manolo. (DE)",
-   "going": 167
-  },
-  {
-   "id": "resident_advisor:2595948",
-   "source": "resident_advisor",
-   "title": "Keyhole: Yung Prado B2B Kean Farrar, Ojos de miel",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Studio 1111",
-   "address": "",
-   "url": "https://ra.co/events/2595948",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Yung Prado, Kean Farrar, Ojos de miel",
-   "going": 16
-  },
-  {
-   "id": "resident_advisor:2579259",
-   "source": "resident_advisor",
-   "title": "Klub Verboten x BERLIN",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "ROSA",
-   "address": "",
-   "url": "https://ra.co/events/2579259",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 142
-  },
-  {
-   "id": "resident_advisor:2525552",
-   "source": "resident_advisor",
-   "title": "Michael Canitrot",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Ritter Butzke",
-   "address": "",
-   "url": "https://ra.co/events/2525552",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Michael Canitrot, Prismode, Vlad Yaki, NDNA",
-   "going": 33
-  },
-  {
-   "id": "resident_advisor:2582445",
-   "source": "resident_advisor",
-   "title": "Moon Techno Saturday",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Soda Club",
-   "address": "",
-   "url": "https://ra.co/events/2582445",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": ""
-  },
-  {
-   "id": "resident_advisor:2561552",
-   "source": "resident_advisor",
-   "title": "Moritz Biebl invites x CiaoCiao",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "AMT",
-   "address": "",
-   "url": "https://ra.co/events/2561552",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Moritz Biebl, Madame Charlie, BAHAA AL DEEN, Mython, Karim Alkhayat, Diva International",
-   "going": 235
-  },
-  {
-   "id": "resident_advisor:2578020",
-   "source": "resident_advisor",
-   "title": "PROPAGANDA",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Weekend",
-   "address": "",
-   "url": "https://ra.co/events/2578020",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 6
-  },
-  {
-   "id": "resident_advisor:2597191",
-   "source": "resident_advisor",
-   "title": "RAGE & Alexis Vogel",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Georgia Bar",
-   "address": "",
-   "url": "https://ra.co/events/2597191",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Alexis Vogel",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2541588",
-   "source": "resident_advisor",
-   "title": "REACH HOUSE",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Paloma",
-   "address": "",
-   "url": "https://ra.co/events/2541588",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ LoveCatt, Doreen",
-   "going": 17
-  },
-  {
-   "id": "resident_advisor:2516629",
-   "source": "resident_advisor",
-   "title": "Small Great House 'Season Closing 2026' with Nat Wendell b2b Mike Starr",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T10:00",
-   "allDay": false,
-   "venue": "OXI",
-   "address": "",
-   "url": "https://ra.co/events/2516629",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Nat Wendell, Mike Starr, Nephews, Luca Olivotto, Quadrakey, MADAM",
-   "going": 530
-  },
-  {
-   "id": "resident_advisor:2559937",
-   "source": "resident_advisor",
-   "title": "SUPERSONIC",
-   "start": "2026-12-05T22:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Fitzroy",
-   "address": "",
-   "url": "https://ra.co/events/2559937",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Vasile, POLSCHI (2), Vic (FR), Eline (BE), Carmelina, BFAM (2)",
-   "going": 94
   },
   {
    "id": "eventbrite:1998454532303",
@@ -3476,464 +189,6 @@
    "description": "Every month, a different trauma."
   },
   {
-   "id": "resident_advisor:2582407",
-   "source": "resident_advisor",
-   "title": "Maximum Pleasure",
-   "start": "2026-12-05T22:30",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Sameheads",
-   "address": "",
-   "url": "https://ra.co/events/2582407",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ Subaru, Tam Tam",
-   "going": 14
-  },
-  {
-   "id": "resident_advisor:2599238",
-   "source": "resident_advisor",
-   "title": "room service: Pauli B",
-   "start": "2026-12-05T22:30",
-   "end": "2026-12-06T02:00",
-   "allDay": false,
-   "venue": "YSY",
-   "address": "",
-   "url": "https://ra.co/events/2599238",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Pauli B",
-   "going": 11
-  },
-  {
-   "id": "resident_advisor:2588403",
-   "source": "resident_advisor",
-   "title": "9th Floor pres. Metamorphosis: Flor Coto, Mati Amoretti, Selin, No Silver Bullet",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Bulbul Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2588403",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Flor Coto, Mati Amoretti, Selin (DE), No Silver Bullet",
-   "going": 32
-  },
-  {
-   "id": "resident_advisor:2319957",
-   "source": "resident_advisor",
-   "title": "Apps WRAP Test event",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "TBA",
-   "address": "",
-   "url": "https://ra.co/events/2319957",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Jimpong",
-   "going": 61
-  },
-  {
-   "id": "resident_advisor:2555347",
-   "source": "resident_advisor",
-   "title": "Elektorni",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Paloma",
-   "address": "",
-   "url": "https://ra.co/events/2555347",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Juhani Oivo, Sub Basics, Witch Trials",
-   "going": 63
-  },
-  {
-   "id": "resident_advisor:2173769",
-   "source": "resident_advisor",
-   "title": "F90",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "Lokschuppen Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2173769",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Part Time Killer, DJ Tallboy, MRGNSTRN, snoritz, KLING&KLANG, BTFL",
-   "going": 796
-  },
-  {
-   "id": "resident_advisor:2584533",
-   "source": "resident_advisor",
-   "title": "Goanautika Nicolaus Special /w. Hatikwa, Djingis Khan, Daniel Boon, Basstronauten",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "M-BIA",
-   "address": "",
-   "url": "https://ra.co/events/2584533",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: LORD of Psychedelics (2), Daniel Boon, Basstronauten, MØNØCRME",
-   "going": 96
-  },
-  {
-   "id": "resident_advisor:2579071",
-   "source": "resident_advisor",
-   "title": "Groove District",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "Humboldthain Club",
-   "address": "",
-   "url": "https://ra.co/events/2579071",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Philip Bogdan, Sweet G, Juulz, LUV.DELUXE",
-   "going": 110
-  },
-  {
-   "id": "resident_advisor:2541997",
-   "source": "resident_advisor",
-   "title": "HIVE pres. IGDA B2B Niotech ALL NIGHT LONG",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "DSTRKT Club Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2541997",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: IGDA, Niotech",
-   "going": 990
-  },
-  {
-   "id": "resident_advisor:2595923",
-   "source": "resident_advisor",
-   "title": "HOLE",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T11:00",
-   "allDay": false,
-   "venue": "Der Weiße Hase",
-   "address": "",
-   "url": "https://ra.co/events/2595923",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Mathias Birnbaum, Tom Marten, NIKO INCRAVALLE, BioTec -official-, Der Eggert",
-   "going": 21
-  },
-  {
-   "id": "resident_advisor:2573694",
-   "source": "resident_advisor",
-   "title": "INDEPENDENT TANZMUSIK by DJ Calle & Töff",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Dunckerclub",
-   "address": "",
-   "url": "https://ra.co/events/2573694",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": ""
-  },
-  {
-   "id": "resident_advisor:2582922",
-   "source": "resident_advisor",
-   "title": "Infected x Torque with Senchai (AUT), Rootcreek, Upzet, Roxy, Tantrax (ESP), Ānna Meā, Mavidius",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Void Club",
-   "address": "",
-   "url": "https://ra.co/events/2582922",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Upzet, Tantrax, Modulatos, Mavidius",
-   "going": 31
-  },
-  {
-   "id": "resident_advisor:2598417",
-   "source": "resident_advisor",
-   "title": "Klappnacht",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Zur Klappe",
-   "address": "",
-   "url": "https://ra.co/events/2598417",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Anna Schreit, Elli Altenberger, Shimanski",
-   "going": 11
-  },
-  {
-   "id": "resident_advisor:2598274",
-   "source": "resident_advisor",
-   "title": "kleine klubnacht",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T09:00",
-   "allDay": false,
-   "venue": "TBA - TBA",
-   "address": "",
-   "url": "https://ra.co/events/2598274",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Calcium Channel, ego|n auflösung, nixmoon",
-   "going": 12
-  },
-  {
-   "id": "resident_advisor:2593997",
-   "source": "resident_advisor",
-   "title": "Letzte Welle #6",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Acud Macht NEU",
-   "address": "",
-   "url": "https://ra.co/events/2593997",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Pris V, Testbild",
-   "going": 3
-  },
-  {
-   "id": "resident_advisor:2543424",
-   "source": "resident_advisor",
-   "title": "MACHINE LEARNING x FFS w/ Hermeth, Phasmid",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "BABY01",
-   "address": "",
-   "url": "https://ra.co/events/2543424",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Hermeth, Phasmid, Acidic Juice, anna andersrum, DATA RYDER, De:Vir",
-   "going": 287
-  },
-  {
-   "id": "resident_advisor:2598571",
-   "source": "resident_advisor",
-   "title": "NFR LIVE STREAMs TICKETS",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T06:00",
-   "allDay": false,
-   "venue": "Volkspark Hasenheide",
-   "address": "",
-   "url": "https://ra.co/events/2598571",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": ""
-  },
-  {
-   "id": "resident_advisor:2578118",
-   "source": "resident_advisor",
-   "title": "Pager Records",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T09:00",
-   "allDay": false,
-   "venue": "Hoppetosse",
-   "address": "",
-   "url": "https://ra.co/events/2578118",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Tom Ries, Klix (DE), Thilini, Rayya, Markus Sommer",
-   "going": 18
-  },
-  {
-   "id": "resident_advisor:2375001",
-   "source": "resident_advisor",
-   "title": "Polyamor",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "OST",
-   "address": "",
-   "url": "https://ra.co/events/2375001",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Diffrent, Antonym, Bitschu Batschu, Cleopard2000, VIVI909, SATYS FYRE",
-   "going": 1012
-  },
-  {
-   "id": "resident_advisor:2445031",
-   "source": "resident_advisor",
-   "title": "REINKARNATION w./ DICE, Kamäleon, Pavello Promillo & Giorgio Inkasso, Limoncello, Benito",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "://about blank",
-   "address": "",
-   "url": "https://ra.co/events/2445031",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DICE, Kamäleon, Blame the Booker, Limoncello, Pavelo Promillo, BENITO (DE)",
-   "going": 563
-  },
-  {
-   "id": "resident_advisor:2584938",
-   "source": "resident_advisor",
-   "title": "THE MINE with Koloah LIVE, Cleo AD LIVE, Bop, Jan Loup, DUKU",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T07:00",
-   "allDay": false,
-   "venue": "Panke",
-   "address": "",
-   "url": "https://ra.co/events/2584938",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Koloah, Cleo AD, Bop, Jan Loup, DUKU",
-   "going": 33
-  },
-  {
-   "id": "resident_advisor:2572474",
-   "source": "resident_advisor",
-   "title": "Tresor Klubnacht",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T12:00",
-   "allDay": false,
-   "venue": "Tresor / Globus",
-   "address": "",
-   "url": "https://ra.co/events/2572474",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Charlton, Cressida, Laura van Hal, Sunil Sharpe, Eric Cloutier, XDB",
-   "going": 257
-  },
-  {
-   "id": "resident_advisor:2595913",
-   "source": "resident_advisor",
-   "title": "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦",
-   "start": "2026-12-05T23:00",
-   "end": "2026-12-06T10:00",
-   "allDay": false,
-   "venue": "ÆDEN",
-   "address": "",
-   "url": "https://ra.co/events/2595913",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Fran Lezaun, Makeen, Martin Long (DE), Maris Shilton",
-   "going": 663
-  },
-  {
    "id": "eventbrite:1990090431051",
    "source": "eventbrite",
    "title": "Dancing With Myself | 80s Party • Lido Berlin • Sa, 05.12.26",
@@ -3953,26 +208,6 @@
    "description": "80s Party + Pop Hits, 70s Disco, NDW"
   },
   {
-   "id": "resident_advisor:2559324",
-   "source": "resident_advisor",
-   "title": "Harmony Label Night",
-   "start": "2026-12-05T23:59",
-   "end": "2026-12-06T08:00",
-   "allDay": false,
-   "venue": "OHM",
-   "address": "",
-   "url": "https://ra.co/events/2559324",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Ayū (1), BB. angel, Blu:sh, Georgia Bird, Mary Lake, Hylke",
-   "going": 157
-  },
-  {
    "id": "resident_advisor:2574678",
    "source": "resident_advisor",
    "title": "Klubnacht",
@@ -3990,93 +225,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ MARIA., DJ Rush, Fadi Mohem, Kr!z, Kyle Geiger, Ogazón",
-   "going": 284,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2574678"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2548784",
-   "source": "resident_advisor",
-   "title": "Miss Dreamz presents: FERAL with BØX, Rawmantique and Tanga",
-   "start": "2026-12-05T23:59",
-   "end": "2026-12-06T10:00",
-   "allDay": false,
-   "venue": "KREUZWERK",
-   "address": "",
-   "url": "https://ra.co/events/2548784",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: ALP (DE), Mama Yha Yha, Aunty Nora, CLEO, Huamaniser, Lixi",
-   "going": 406
-  },
-  {
-   "id": "resident_advisor:2595298",
-   "source": "resident_advisor",
-   "title": "Nightshade Family",
-   "start": "2026-12-05T23:59",
-   "end": "2026-12-06T15:00",
-   "allDay": false,
-   "venue": "Golden Gate",
-   "address": "",
-   "url": "https://ra.co/events/2595298",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Ashton Swinton, Lena Brumby, Nils Ohrmann",
-   "going": 9
-  },
-  {
-   "id": "resident_advisor:2586042",
-   "source": "resident_advisor",
-   "title": "Sahra PARTY ٣٢: Arabic Nostalgia Night",
-   "start": "2026-12-05T23:59",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Badehaus Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2586042",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Hanoosh",
-   "going": 168
-  },
-  {
-   "id": "resident_advisor:2565755",
-   "source": "resident_advisor",
-   "title": "Thaylo X Urban Spree [MELODIC HOUSE & TECHNO]",
-   "start": "2026-12-05T23:59",
-   "end": "2026-12-06T05:00",
-   "allDay": false,
-   "venue": "Urban Spree",
-   "address": "",
-   "url": "https://ra.co/events/2565755",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Darin Epsilon, Thaylo, Gareden",
-   "going": 74
+   "going": 291
   },
   {
    "id": "resident_advisor:2572994",
@@ -4096,13 +245,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AYLIN IDAH, François X, Gareth Wild, Anabel Arroyo, Kerrie, Loktibrada",
-   "going": 588,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2572994"
-    }
-   ]
+   "going": 823
   },
   {
    "id": "kulturdaten:E_EE75MNH5W5C2",
@@ -4179,7 +322,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Daora",
-   "going": 3
+   "going": 4
   },
   {
    "id": "kulturdaten:E_6ADY1EY6PNSD",
@@ -4264,7 +407,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by The Rolling Mile",
-   "going": 58
+   "going": 59
   },
   {
    "id": "kulturdaten:E_2QQ14FMWMBBN",
@@ -5161,7 +1304,7 @@
    "source": "resident_advisor",
    "title": "://glühweingarten x groovity music market",
    "start": "2026-12-06T14:00",
-   "end": "2026-12-07T22:00",
+   "end": "2026-12-07T00:00",
    "allDay": false,
    "venue": "://about blank",
    "address": "",
@@ -5174,13 +1317,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mia Bergmann, RYBA, evah, Andrew Xas, Solyr, MAIROS",
-   "going": 33,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2584080"
-    }
-   ]
+   "going": 33
   },
   {
    "id": "kulturdaten:E_49BHGEK33BBB",
@@ -5259,7 +1396,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dalga, Juan Neira, Soliad",
-   "going": 36
+   "going": 37
   },
   {
    "id": "resident_advisor:2593682",
@@ -5279,7 +1416,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 10
+   "going": 11
   },
   {
    "id": "kulturdaten:E_GR7CJ8TS41C9",
@@ -5319,7 +1456,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vlada, Vaahzer, Vladimir Ivkovic, Significant Other",
-   "going": 74,
+   "going": 77,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -5345,7 +1482,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: CCL",
-   "going": 229
+   "going": 234
   },
   {
    "id": "kulturdaten:E_HHXQ3A4CP1XZ",
@@ -5518,7 +1655,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: miszo, Olsvangèr",
-   "going": 12
+   "going": 13
   },
   {
    "id": "kulturdaten:E_PLC2D4ED6XDT",
@@ -5549,7 +1686,7 @@
    "start": "2026-12-06T15:00",
    "end": "2026-12-06T23:59",
    "allDay": false,
-   "venue": "Roderich",
+   "venue": "TBA",
    "address": "",
    "url": "https://ra.co/events/2584240",
    "image": "",
@@ -5559,7 +1696,7 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Aslan Venom, Dokia, Erico Falcone, Mezkalito",
+   "description": "Line-up: Erico Falcone",
    "going": 12
   },
   {
@@ -5722,7 +1859,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: fka.m4a, Orik",
-   "going": 163
+   "going": 172
   },
   {
    "id": "resident_advisor:2601177",
@@ -5742,7 +1879,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Amed Nheiro, Yass",
-   "going": 2
+   "going": 1
   },
   {
    "id": "resident_advisor:2585540",
@@ -5762,7 +1899,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: mi-el, Hanaby, Kikelomo, Amowia, LIL RISK",
-   "going": 46
+   "going": 49
   },
   {
    "id": "kulturdaten:E_EF5XEXLH2RQ5",
@@ -5820,7 +1957,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Shredder, fiber.optyik",
-   "going": 3
+   "going": 5
   },
   {
    "id": "resident_advisor:2519914",
@@ -6056,7 +2193,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Johannes Wohlgeschaffen, Bexi, e.leptic",
-   "going": 215
+   "going": 280
   },
   {
    "id": "eventbrite:1979392573471",
@@ -6094,7 +2231,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 16
+   "going": 29
   },
   {
    "id": "resident_advisor:2590577",
@@ -6114,7 +2251,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Fugist, Viktor Kampf",
-   "going": 203
+   "going": 213
   },
   {
    "id": "kulturdaten:E_13ACECSW8NQZ",
@@ -7704,7 +3841,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 86
+   "going": 88
   },
   {
    "id": "kulturdaten:E_PHXN9RFMAYPG",
@@ -8475,7 +4612,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 33
+   "going": 34
   },
   {
    "id": "kulturdaten:E_LJBAAAWK3D12",
@@ -8675,7 +4812,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2597082",
@@ -8695,7 +4832,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2561834",
@@ -8715,7 +4852,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Diego Montiel, Xminder, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 18
+   "going": 20
   },
   {
    "id": "resident_advisor:2588440",
@@ -8735,7 +4872,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stanislav Tolkachev, BLACK ANTHEM RESTORE, Gloria Rose, Howler (UK)",
-   "going": 124
+   "going": 157
   },
   {
    "id": "kulturdaten:E_AG3NXJWA2T55",
@@ -11086,7 +7223,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJoy, ChéRebel, Lars Löffler, krawallin",
-   "going": 5
+   "going": 6
   },
   {
    "id": "eventbrite:2000005245528",
@@ -11220,7 +7357,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Berlin Product Designer Meetup",
-   "going": 100
+   "going": 99
   },
   {
    "id": "luma:evt-jNjM5tdArXZkymB",
@@ -11239,7 +7376,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 54
+   "going": 57
   },
   {
    "id": "luma:evt-UhlH2qN9gGWtC5k",
@@ -11480,7 +7617,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bours?, BLACK ANTHEM RESTORE, Lukr Range, turmanuma",
-   "going": 235
+   "going": 341
   },
   {
    "id": "kulturdaten:E_JG9LF695MRGX",
@@ -14085,7 +10222,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Westfa",
-   "going": 28
+   "going": 29
   },
   {
    "id": "eventbrite:2002999736130",
@@ -14221,7 +10358,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 25
+   "going": 26
   },
   {
    "id": "luma:evt-fE590x57g2QwY2A",
@@ -14499,7 +10636,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Felix Reichelt, PyjamaMama, Bombata, DJ Jordan",
-   "going": 18
+   "going": 21
   },
   {
    "id": "resident_advisor:2496001",
@@ -14519,7 +10656,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 5euroGoldi, Lorenzo Mancino, ISHAPE, VIVUS, Nina Kuhlmann",
-   "going": 33
+   "going": 34
   },
   {
    "id": "resident_advisor:2518136",
@@ -14539,7 +10676,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Grippe, J.A.S, Bloodkedelic, Timoka, Røsenwasser, Julka (2)",
-   "going": 358
+   "going": 361
   },
   {
    "id": "resident_advisor:2572486",
@@ -14579,7 +10716,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 4
+   "going": 5
   },
   {
    "id": "kulturdaten:E_FH5B5L9XNXLX",
@@ -16972,7 +13109,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Notion Berlin",
-   "going": 288
+   "going": 290
   },
   {
    "id": "kulturdaten:E_WAH3QN5TC28D",
@@ -17131,7 +13268,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Garo",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2528177",
@@ -17760,7 +13897,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: charli/e",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2512572",
@@ -17800,7 +13937,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: K Wata",
-   "going": 3
+   "going": 5
   },
   {
    "id": "resident_advisor:2597421",
@@ -17820,7 +13957,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Kiss, Benua, H7 (3), Blck-Swan, ezet",
-   "going": 9
+   "going": 11
   },
   {
    "id": "resident_advisor:2595914",
@@ -17920,7 +14057,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Oli XL, MRWIZE, 0neo, Softmatter, Source01, Warlord®",
-   "going": 67
+   "going": 69
   },
   {
    "id": "resident_advisor:2598798",
@@ -18005,7 +14142,7 @@
   {
    "id": "resident_advisor:2596248",
    "source": "resident_advisor",
-   "title": "PSYCHO Collage (3er Edition)",
+   "title": "PSYCHO College 3rd",
    "start": "2026-12-10T22:00",
    "end": "2026-12-11T06:00",
    "allDay": false,
@@ -18040,7 +14177,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ SKIN, fumi (DE), James Newmarch, LOLSNAKE, Voicedrone",
-   "going": 104
+   "going": 108
   },
   {
    "id": "resident_advisor:2573323",
@@ -18060,7 +14197,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: TMS (Dj), Khyodo",
-   "going": 61
+   "going": 64
   },
   {
    "id": "resident_advisor:2538747",
@@ -20290,7 +16427,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Memum",
-   "going": 26
+   "going": 28
   },
   {
    "id": "resident_advisor:2595681",
@@ -20332,7 +16469,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 19
+   "going": 20
   },
   {
    "id": "resident_advisor:2552141",
@@ -20352,7 +16489,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aslan Venom, Gebrüder Luftdruck, Lady Gaby, Perpetua Band, Mezkalito, Spiralmountains",
-   "going": 60
+   "going": 61
   },
   {
    "id": "kulturdaten:E_LPB1JT8X61JY",
@@ -20677,7 +16814,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Farce, Juno030, DJ Luiser, S00dy, Sherryaeri, Slaymira",
-   "going": 6
+   "going": 7
   },
   {
    "id": "kulturdaten:E_JWABAHNLJD7J",
@@ -20834,7 +16971,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 14
+   "going": 16
   },
   {
    "id": "resident_advisor:2594965",
@@ -21031,7 +17168,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 31
+   "going": 34
   },
   {
    "id": "resident_advisor:2594898",
@@ -21071,7 +17208,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Valeria Litvakov, Porschelane",
-   "going": 68
+   "going": 77
   },
   {
    "id": "resident_advisor:2573341",
@@ -21091,7 +17228,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Baby Kallax, DJ SWISHERMAN, KIM SWIM, Aimé You, Maxim Covelo, Carl Bergé",
-   "going": 196
+   "going": 199
   },
   {
    "id": "resident_advisor:2586227",
@@ -21131,7 +17268,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Justin Prince",
-   "going": 108
+   "going": 114
   },
   {
    "id": "resident_advisor:2600560",
@@ -21171,7 +17308,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2594094",
@@ -21191,7 +17328,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: MUKKIMIAU, Max Joni",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2589176",
@@ -21250,7 +17387,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 52
+   "going": 54
   },
   {
    "id": "resident_advisor:2581477",
@@ -21330,7 +17467,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Amo (IT), WAN.1, Deltapeak, djbounty3000, PHLOXO, Shanda",
-   "going": 223,
+   "going": 226,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -21357,7 +17494,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mara Menace, Katnada, Schönfeld (2), X-S (DE)",
-   "going": 54
+   "going": 55
   },
   {
    "id": "resident_advisor:2588457",
@@ -21397,7 +17534,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ALAN JOE, Danny Roach, Lucas Abadi",
-   "going": 55
+   "going": 56
   },
   {
    "id": "resident_advisor:2565147",
@@ -21417,7 +17554,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Talla 2XLC, Marc van Linden, GHOST DE, Bonq, Rob Robsen, Lale Hepborn",
-   "going": 66
+   "going": 68
   },
   {
    "id": "resident_advisor:2578046",
@@ -21437,7 +17574,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Choronzon, OAKE, Rangelova, Regis, Samuel Kerridge, Statiqbloom",
-   "going": 128
+   "going": 129
   },
   {
    "id": "resident_advisor:2593548",
@@ -21457,7 +17594,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carl Luis, Giouann",
-   "going": 19
+   "going": 20
   },
   {
    "id": "resident_advisor:2578174",
@@ -21477,7 +17614,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: BAUGRUPPE90",
-   "going": 406
+   "going": 409
   },
   {
    "id": "resident_advisor:2580319",
@@ -21497,7 +17634,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 9LALEY, brvder jakob, Candice Blonde, CCKY, Cobb Douglas, DiskoJochen",
-   "going": 74
+   "going": 77
   },
   {
    "id": "resident_advisor:2216627",
@@ -21517,7 +17654,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 3LEEZA, KARISH, EZA (DE), Lezza, Milia Stella, WAN.1",
-   "going": 290
+   "going": 291
   },
   {
    "id": "resident_advisor:2595022",
@@ -21537,7 +17674,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carotin, Levt, Megaira, Mika Hohlbaum, SPEEDBOYS",
-   "going": 25
+   "going": 26
   },
   {
    "id": "resident_advisor:2528468",
@@ -21557,7 +17694,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Pipe, DJ Fett Burger, jiyun kim, Bauen, Gabs Leyton, Damian.Thorn",
-   "going": 157
+   "going": 158
   },
   {
    "id": "resident_advisor:2595109",
@@ -21637,7 +17774,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ SET (Uk)",
-   "going": 8
+   "going": 9
   },
   {
    "id": "resident_advisor:2583241",
@@ -21657,7 +17794,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dea (6), Free Zing, Gabriel Rai, Oliver Moon, Penelope (2)",
-   "going": 55
+   "going": 56
   },
   {
    "id": "resident_advisor:2572495",
@@ -21677,7 +17814,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bailey Ibbs, Elisa Bee, JKS, Mosai, Briain, Impérieux",
-   "going": 122
+   "going": 124
   },
   {
    "id": "resident_advisor:2598080",
@@ -21717,7 +17854,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Corios, romp about, Ali Rajat",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2552154",
@@ -23062,7 +19199,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 192
+   "going": 193
   },
   {
    "id": "eventbrite:2004188469664",
@@ -23694,7 +19831,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Coke Pereira, Amy Dabbs, Fabio Santos, Luis Ripa, ARMANDO, IKIIR",
-   "going": 76
+   "going": 77
   },
   {
    "id": "eventbrite:1996223285584",
@@ -24209,7 +20346,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by pulpo Bar",
-   "going": 79
+   "going": 80
   },
   {
    "id": "resident_advisor:2558089",
@@ -24249,7 +20386,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aio, Baba The Knife, Annett Gapstream, Bonnie Ford, DONT BLINK, Pauli Pocket",
-   "going": 629,
+   "going": 643,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -24449,7 +20586,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Queer Running Club Berlin",
-   "going": 92
+   "going": 93
   },
   {
    "id": "resident_advisor:2579699",
@@ -24785,7 +20922,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DotDash, CLAVD, Bconscious, Gforty, Guido Iacovitti",
-   "going": 7
+   "going": 8
   },
   {
    "id": "resident_advisor:2559959",
@@ -24805,7 +20942,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Marc Eisenberg, MIRALEO, LANA:YEN, Maltesar, agls, Aslan Venom",
-   "going": 125
+   "going": 127
   },
   {
    "id": "resident_advisor:2601406",
@@ -25004,7 +21141,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Thielking, JUWLZ, Trash Bandit, ClubSubbe, Amorelie, Dj Andi",
-   "going": 103
+   "going": 105
   },
   {
    "id": "resident_advisor:2422854",
@@ -25085,7 +21222,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: lokik, DJ STRAIGHT GIRL, Antonia XM",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2592400",
@@ -25145,7 +21282,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AbuGlitsch",
-   "going": 141
+   "going": 146
   },
   {
    "id": "resident_advisor:2581119",
@@ -25165,7 +21302,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: SHOKI287, MYSS KETA, Iguana (2), Bamela Paywatch, HARRIS (DE), Ojos de miel",
-   "going": 131
+   "going": 139
   },
   {
    "id": "resident_advisor:2559313",
@@ -25205,7 +21342,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alex Tomb, Blazej Malinowski, Claudio PRC, CONCEPTUAL, Leo Cologna, Ly Sas",
-   "going": 42
+   "going": 45
   },
   {
    "id": "resident_advisor:2600863",
@@ -25225,7 +21362,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: bod [包家巷], Warlord®, Source01, Oleg Deluxe, daki*",
-   "going": 28
+   "going": 37
   },
   {
    "id": "resident_advisor:2530889",
@@ -25245,7 +21382,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Angel Negrin, Solvados, Jasmin Giovanazzi, DEN!SE, Martxas, STASIC",
-   "going": 118
+   "going": 121
   },
   {
    "id": "resident_advisor:2587543",
@@ -25265,7 +21402,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: elfie, Aimé You, Atom Crash, DJ ritalino, HugoXL",
-   "going": 78
+   "going": 79
   },
   {
    "id": "resident_advisor:2496506",
@@ -25285,7 +21422,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mary Yuzovskaya, Kaspiann, vp allowed, Andy Pi",
-   "going": 321
+   "going": 324
   },
   {
    "id": "resident_advisor:2479726",
@@ -25325,7 +21462,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Valeria (DE), Grenouillette, Lealaetitia",
-   "going": 22
+   "going": 24
   },
   {
    "id": "resident_advisor:2500055",
@@ -25345,7 +21482,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Astrid Gnosis, Technokool, Kamafaka, Barebone, Viscerale, Dj Cvntface",
-   "going": 341
+   "going": 345
   },
   {
    "id": "resident_advisor:2589071",
@@ -25445,7 +21582,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Tommy Vicari Jnr, nmadria, Kahru, Blame Anthony, Rozin",
-   "going": 8
+   "going": 9
   },
   {
    "id": "resident_advisor:2571896",
@@ -25505,7 +21642,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aedis, Lemarie, Shaven",
-   "going": 23
+   "going": 24
   },
   {
    "id": "resident_advisor:2332837",
@@ -25525,7 +21662,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: FEROTONINO, Cobb Douglas, Felinae, QUINCE (2), H1pnos1s, kichererbsenstampf",
-   "going": 345
+   "going": 351
   },
   {
    "id": "resident_advisor:2572501",
@@ -25545,7 +21682,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: MAEDON, Richie Culver, Psyk, ORBE, SORAYA*, Clé",
-   "going": 79
+   "going": 80
   },
   {
    "id": "eventbrite:2003933648487",
@@ -25583,7 +21720,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: KANIKA, HAUSBRAND, JUWLZ, Elias Nuit (2)",
-   "going": 156
+   "going": 164
   },
   {
    "id": "resident_advisor:2574679",
@@ -25603,7 +21740,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Blawan, Akua, Andy Martin, Cecilia Tosh, Christian AB, Decoder",
-   "going": 287,
+   "going": 290,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -25669,7 +21806,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carly Zeng, Cryptofauna, Jan Loup, Mama Snake, Mohajer, olesia",
-   "going": 91
+   "going": 93
   },
   {
    "id": "resident_advisor:2561186",
@@ -25689,7 +21826,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Chontane, HUJUS, DJ ANGEL (fr), Kaiser (K S R), Laure Croft, Matrixxman",
-   "going": 341,
+   "going": 346,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -26729,7 +22866,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Theo Parrish, Palms Trax, Stella Zekri, Natalie Robinson",
-   "going": 660
+   "going": 664
   },
   {
    "id": "kulturdaten:E_1BLRWQ2862D9",
@@ -26805,7 +22942,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Juan Neira, Skipson, Mila (4), Marco Bellacozza (2)",
-   "going": 45
+   "going": 46
   },
   {
    "id": "luma:evt-0D0wESzjz4vPQJ6",
@@ -26826,7 +22963,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 69,
+   "going": 70,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -26852,7 +22989,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vornelinks",
-   "going": 30
+   "going": 31
   },
   {
    "id": "kulturdaten:E_PT24NCM98T57",
@@ -26932,7 +23069,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: CLEO, Miss T Delight, Butch2Bitch, Mafille, Kiar Oscuro, Or_ion",
-   "going": 10
+   "going": 13
   },
   {
    "id": "resident_advisor:2593588",
@@ -26972,7 +23109,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2580594",
@@ -27033,7 +23170,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Sweedee, Chili con Sosa, KINTEL, Barmbold, Gonnella, LVLC",
-   "going": 105
+   "going": 108
   },
   {
    "id": "kulturdaten:E_QK65YRGLQJ7A",
@@ -27190,7 +23327,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alva Noto, ASIA (DE), Detroit In Effect, DJ Fart in the Club, DJ Stingray 313, Dream Sequence",
-   "going": 430
+   "going": 439
   },
   {
    "id": "kulturdaten:E_9X6KTB9QENS4",
@@ -27483,7 +23620,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Tvísker, Ed Noodle, Mark Mywords, Iorie",
-   "going": 21
+   "going": 22
   },
   {
    "id": "eventbrite:2004112146379",
@@ -27638,7 +23775,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 116
+   "going": 117
   },
   {
    "id": "kulturdaten:E_SB87YNE4PXLE",
@@ -27696,7 +23833,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: rines",
-   "going": 23
+   "going": 25
   },
   {
    "id": "eventbrite:2004005204513",
@@ -29953,7 +26090,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Peachlyfe, Lucia Lu, Projekt Gestalten, Jynki",
-   "going": 81
+   "going": 82
   },
   {
    "id": "kulturdaten:E_78NDFXBELQ5A",
@@ -32179,7 +28316,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hazy Pockets, Terrible",
-   "going": 7
+   "going": 8
   },
   {
    "id": "kulturdaten:E_642XNA28S1SJ",
@@ -32519,7 +28656,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 6
+   "going": 7
   },
   {
    "id": "eventbrite:2002813619450",
@@ -32558,7 +28695,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Paulina Panik",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2600563",
@@ -32578,7 +28715,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bobbi",
-   "going": 1
+   "going": 2
   },
   {
    "id": "luma:evt-GkcGLFRIdIJk3tm",
@@ -32655,7 +28792,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Tom Marten, DarK LiZZ",
-   "going": 28
+   "going": 29
   },
   {
    "id": "resident_advisor:2588482",
@@ -32675,7 +28812,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hyperaktivist, fr. JPLA, Angioma, Schiela",
-   "going": 105
+   "going": 120
   },
   {
    "id": "kulturdaten:E_SLWRCND4E965",
@@ -34901,7 +31038,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Sync Night",
-   "going": 27
+   "going": 28
   },
   {
    "id": "kulturdaten:E_8PXS7FH9RARX",
@@ -35018,7 +31155,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 168
+   "going": 171
   },
   {
    "id": "kulturdaten:E_FBHY73L8N7J6",
@@ -35458,7 +31595,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Voice Mitte",
-   "going": 30
+   "going": 35
   },
   {
    "id": "resident_advisor:2596154",
@@ -35575,7 +31712,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bee Lincoln, Viktor Kampf, nixmoon, b.e.n.m, jaynetics, Noxumi",
-   "going": 342
+   "going": 344
   },
   {
    "id": "resident_advisor:2572514",
@@ -35615,7 +31752,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "kulturdaten:E_LKP3TTYR7HJ6",
@@ -38148,7 +34285,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Cosia",
-   "going": 13
+   "going": 25
   },
   {
    "id": "eventbrite:1975278686725",
@@ -38227,7 +34364,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Cotumo",
-   "going": 86
+   "going": 88
   },
   {
    "id": "eventbrite:2002981041213",
@@ -38405,7 +34542,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Arekipe, Hovercat, Sammy B - deviate, SONKO, Wednem, Dub Isotope",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2592414",
@@ -38484,7 +34621,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Luxifera, gammmarayy"
+   "description": "Line-up: Luxifera, gammmarayy",
+   "going": 1
   },
   {
    "id": "resident_advisor:2574702",
@@ -38642,7 +34780,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Ari Denaro, Marvel Gold, DAV3"
+   "description": "Line-up: Ari Denaro, Marvel Gold, DAV3",
+   "going": 1
   },
   {
    "id": "resident_advisor:2595304",
@@ -38662,6 +34801,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Isaac Elejalde",
+   "going": 1,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -41227,7 +37367,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: August Kind, DJ Dings, Tim Rausch, NSLZ, Julia Wulf, EZA (DE)",
-   "going": 65
+   "going": 69
   },
   {
    "id": "resident_advisor:2582427",
@@ -41446,7 +37586,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Boys Noize, Brutalismus 3000, KAVARI, MCR-T, TSVI, DJ AYA",
-   "going": 848
+   "going": 853
   },
   {
    "id": "resident_advisor:2582442",
@@ -41565,7 +37705,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bollmann, BØĘRY, GWELD, Laviena, Rebekah, Vendex",
-   "going": 367
+   "going": 371
   },
   {
    "id": "resident_advisor:2545193",
@@ -41605,7 +37745,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ganz oder gar nicht, justUS, Katzengold, Lueking, Mona Moore, Stan Starry",
-   "going": 14
+   "going": 15
   },
   {
    "id": "resident_advisor:2572698",
@@ -41683,7 +37823,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Anna Hoeber, Theo Slickers, Mathias Birnbaum, Honschu Lee, LIZZEE, Upzet",
-   "going": 112
+   "going": 117
   },
   {
    "id": "resident_advisor:2573544",
@@ -41802,7 +37942,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ben Derris, Nina Kuhlmann, e.leptic, Nadia Bel Air, Rheindaaa, DJ PLUS PLUS",
-   "going": 119
+   "going": 120
   },
   {
    "id": "resident_advisor:2597702",
@@ -41822,7 +37962,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ALICA RØUGH",
-   "going": 22
+   "going": 23
   },
   {
    "id": "resident_advisor:2582486",
@@ -41842,7 +37982,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: dj sweet6teen, DJ Eivissa, FRÆNZ:, Franziska Berns, KENZA, Lara Fein",
-   "going": 173
+   "going": 176
   },
   {
    "id": "resident_advisor:2592866",
@@ -41862,7 +38002,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ JUANSOHN, BROMAN-C, SULTXN, Ankit, sapskt, babypangi",
-   "going": 139
+   "going": 152
   },
   {
    "id": "resident_advisor:2572996",
@@ -41882,7 +38022,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Serafina, Conntex, DJ Hyperdrive, L-AUX, zwilling.",
-   "going": 432
+   "going": 434
   },
   {
    "id": "resident_advisor:2595036",
@@ -41902,7 +38042,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vera, Manfredas, Adi (CO), Felipe Valenzuela, Baldo",
-   "going": 25
+   "going": 26
   },
   {
    "id": "resident_advisor:2598345",
@@ -41922,7 +38062,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Sika Akis, Nat SuPrise, Kalimanda, Bianka Banks, PyjamaMama, Christian Grade",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2572522",
@@ -42169,7 +38309,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by AYOP | At Your Own Pace",
-   "going": 56
+   "going": 60
   },
   {
    "id": "kulturdaten:E_8S7AZR8BPNAC",
@@ -42827,7 +38967,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Luka Staem, Sanaz, Maï-Linh",
-   "going": 7
+   "going": 8
   },
   {
    "id": "kulturdaten:E_4Y11HX2DDK81",
@@ -43480,7 +39620,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jennifer Touch, Panthera Krause, Peter Invasion, Christine Benz, Karl Kobs, Joe Davies",
-   "going": 64
+   "going": 65
   },
   {
    "id": "kulturdaten:E_J6X7KB72L717",
@@ -43938,7 +40078,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: e.leptic, Sober At The Disco, langstrympf, MIMI404, TIZIANO",
-   "going": 201
+   "going": 202
   },
   {
    "id": "resident_advisor:2532006",
@@ -43999,7 +40139,13 @@
    "free": null,
    "price": "",
    "description": "Line-up: Annyrock, ENNIO, KONZ, Tino Machauer, ALKARLINE, MATHILDA (2)",
-   "going": 121
+   "going": 123,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2575580"
+    }
+   ]
   },
   {
    "id": "resident_advisor:2598671",
@@ -44079,7 +40225,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Nico Adomako, Hanaby, Esengo",
-   "going": 19
+   "going": 20
   },
   {
    "id": "resident_advisor:2357570",
@@ -44119,7 +40265,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AS90, Barbad, BOYCA, Buday, David Asko, Mar/us",
-   "going": 236
+   "going": 237
   },
   {
    "id": "resident_advisor:2589978",
@@ -44199,7 +40345,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Sina XX, Anahita Shamsaei, saHHar, Salma, Meriem S, Nora Moon",
-   "going": 55
+   "going": 56
   },
   {
    "id": "resident_advisor:2578144",
@@ -44239,7 +40385,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Main Phase, DJ Fuckoff, Janis Zielinski, Speckman, PAU (6), Perra Inmunda",
-   "going": 252
+   "going": 256
   },
   {
    "id": "resident_advisor:2595030",
@@ -44319,7 +40465,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: KLING&KLANG, DJ Henk, Mareike Bautz, Charleen Herzig, bbymeister, Blossmbae",
-   "going": 204
+   "going": 205
   },
   {
    "id": "resident_advisor:2583119",
@@ -44339,7 +40485,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Noise Not War, TANJA MIJU, Death of Mars, SIKXTO, DTEXX, Illuminati_Techno",
-   "going": 137
+   "going": 142
   },
   {
    "id": "resident_advisor:2579396",
@@ -44379,7 +40525,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ANDATA, Cobb Douglas, doppeltes lottchen, EZA (DE), GM1 (IT), Lola Cerise",
-   "going": 296
+   "going": 301
   },
   {
    "id": "resident_advisor:2576545",
@@ -44439,7 +40585,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Julian Fijma, Ninetree, Aimé You",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2598370",
@@ -44459,7 +40605,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Shorty, Oliver Ton, Bisk, Maschine, Kies_, Andy M",
-   "going": 4
+   "going": 5
   },
   {
    "id": "eventbrite:2003937099810",
@@ -44498,7 +40644,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Two Dots (FR), Amo (IT), Dollushka, XIMA, DJ Gianni, Slaymira",
-   "going": 123
+   "going": 125
   },
   {
    "id": "resident_advisor:2579857",
@@ -44578,7 +40724,13 @@
    "free": null,
    "price": "",
    "description": "Line-up: Cirkle, Elvin, Eoin DJ, Fafi Abdel Nour, Idu Berg, Mython",
-   "going": 630
+   "going": 631,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2509264"
+    }
+   ]
   },
   {
    "id": "resident_advisor:2574680",
@@ -44598,11 +40750,15 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ben Klock, DJ Red, Dustin Zahn, Inox Traxx, Jesse G, Nastia Reigel",
-   "going": 249,
+   "going": 253,
    "alsoOn": [
     {
      "source": "resident_advisor",
      "url": "https://ra.co/events/2595306"
+    },
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2574680"
     }
    ]
   },
@@ -44643,6 +40799,26 @@
    "price": "",
    "description": "Ab sofort können Interessierte Neu-Hohenschönhausen im Miniaturformat besichtigen. Gemeinsam mit Ehrenamtlichen und Familien aus Neu-Hohenschönhausen hat die Artki KunstKita gGmbH die Großsiedlung mit Klemmbausteinen im Maßstab 1:1250 nachgebaut. Anlass für den Bau des Modells…",
    "area": "Lichtenberg"
+  },
+  {
+   "id": "resident_advisor:2600424",
+   "source": "resident_advisor",
+   "title": "Nachspiel",
+   "start": "2026-12-20T08:00",
+   "end": "2026-12-20T18:00",
+   "allDay": false,
+   "venue": "KitKatClub",
+   "address": "",
+   "url": "https://ra.co/events/2600424",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: MARCEL db",
+   "going": 2
   },
   {
    "id": "kulturdaten:E_RTRF7JYENH66",
@@ -45307,6 +41483,26 @@
    "area": "Pankow"
   },
   {
+   "id": "resident_advisor:2591535",
+   "source": "resident_advisor",
+   "title": "UNCANNY RHYTHMS",
+   "start": "2026-12-20T12:00",
+   "end": "2026-12-20T23:00",
+   "allDay": false,
+   "venue": "Pas Berlin",
+   "address": "",
+   "url": "https://ra.co/events/2591535",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Kvanchi, BEQA, Idit Frenkel",
+   "going": 5
+  },
+  {
    "id": "kulturdaten:E_NATZDZ5CGAZL",
    "source": "kulturdaten",
    "title": "Vitalii Shupliak - THRESHOLDS",
@@ -45365,6 +41561,26 @@
    "price": "",
    "description": "Auf dem Gelände des heutigen Franckeparks betrieb der Kaufmann Theodor Francke im 19. Jahrhundert eine Elfenbeinbleiche. Importiertes Elfenbein aus kolonialen Handelsnetzen wurde hier gebleicht und etwa zu Klaviertastaturen weiterverarbeitet. Die Francke GmbH war zudem am…",
    "area": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "resident_advisor:2584092",
+   "source": "resident_advisor",
+   "title": "://glühweingarten x chouchou & friends",
+   "start": "2026-12-20T14:00",
+   "end": "2026-12-20T22:00",
+   "allDay": false,
+   "venue": "://about blank",
+   "address": "",
+   "url": "https://ra.co/events/2584092",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: crjstallin",
+   "going": 12
   },
   {
    "id": "kulturdaten:E_M273L99FQ748",
@@ -45504,6 +41720,26 @@
    "area": "Treptow-Köpenick"
   },
   {
+   "id": "resident_advisor:2581558",
+   "source": "resident_advisor",
+   "title": "Beate Barfuß /// Heimlich Knüller, Feliks, Mandarin Moon, ANNAWAFFEL, Farn",
+   "start": "2026-12-20T15:00",
+   "end": "2026-12-21T04:00",
+   "allDay": false,
+   "venue": "Beate Uwe",
+   "address": "",
+   "url": "https://ra.co/events/2581558",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Feliks, ANNAWAFFEL, Heimlich Knüller, Farn",
+   "going": 19
+  },
+  {
    "id": "luma:evt-ebF3gJuGjHZNmbc",
    "source": "luma",
    "title": "Christmas Movie Screening with LAP Coffee",
@@ -45608,6 +41844,66 @@
    "area": "Steglitz-Zehlendorf"
   },
   {
+   "id": "resident_advisor:2590839",
+   "source": "resident_advisor",
+   "title": "Klubkneipe x Sunset Grooves",
+   "start": "2026-12-20T18:00",
+   "end": "2026-12-21T02:00",
+   "allDay": false,
+   "venue": "Prisma",
+   "address": "",
+   "url": "https://ra.co/events/2590839",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: NAIR (IN)",
+   "going": 2
+  },
+  {
+   "id": "resident_advisor:2550153",
+   "source": "resident_advisor",
+   "title": "Lazy.Sunday with Hypnoize",
+   "start": "2026-12-20T18:00",
+   "end": "2026-12-21T03:00",
+   "allDay": false,
+   "venue": "Minimal Bar",
+   "address": "",
+   "url": "https://ra.co/events/2550153",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "",
+   "going": 11
+  },
+  {
+   "id": "resident_advisor:2594803",
+   "source": "resident_advisor",
+   "title": "BALLHAUS: Drei Haselnüsse für Hosenadler w/ Franco Winter & Kuba",
+   "start": "2026-12-20T19:00",
+   "end": "2026-12-21T03:00",
+   "allDay": false,
+   "venue": "Ballhaus Berlin",
+   "address": "",
+   "url": "https://ra.co/events/2594803",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Hosenadler",
+   "going": 23
+  },
+  {
    "id": "kulturdaten:E_82XWF5J2AT2C",
    "source": "kulturdaten",
    "title": "DER EDDI 2025",
@@ -45647,6 +41943,27 @@
    "description": "Berlin’s premier drag king, quing and creature show hosted by Buba Sababa"
   },
   {
+   "id": "resident_advisor:2582262",
+   "source": "resident_advisor",
+   "title": "Musicality",
+   "start": "2026-12-20T19:00",
+   "end": "2026-12-20T23:30",
+   "allDay": false,
+   "venue": "Chausseestrasse 131",
+   "address": "",
+   "url": "https://ra.co/events/2582262",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music",
+    "stage"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Yuri Umemoto, Afonso Arrepia Ferreira, e03 (1), masking girlfriend",
+   "going": 7
+  },
+  {
    "id": "kulturdaten:E_CSRAFK4BJ8J1",
    "source": "kulturdaten",
    "title": "Was! Schon wieder Winter! – Das Konzert",
@@ -45684,6 +42001,46 @@
    "price": "",
    "description": "Schauspiel, Saxophon, Sound, Gesang: Astrid Kohlhoff Schauspiel, Klarinette, Sound, Gesang: Lutz Wessel Komposition, Viola da Gamba, Sound, Gesang: Alexander Ernst Text, Konzept, Regie, Szenografie: Silvio Beck Träume sind frei, flüchtig und voller Überraschungen. Sie zeugen…",
    "area": "Pankow"
+  },
+  {
+   "id": "resident_advisor:2600567",
+   "source": "resident_advisor",
+   "title": "Elena Colombi - Hybrid Live",
+   "start": "2026-12-20T20:30",
+   "end": "2026-12-20T23:00",
+   "allDay": false,
+   "venue": "Pastiche",
+   "address": "",
+   "url": "https://ra.co/events/2600567",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Elena Colombi",
+   "going": 1
+  },
+  {
+   "id": "resident_advisor:2496797",
+   "source": "resident_advisor",
+   "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+   "start": "2026-12-20T21:00",
+   "end": "2026-12-21T05:00",
+   "allDay": false,
+   "venue": "Lokschuppen Berlin",
+   "address": "",
+   "url": "https://ra.co/events/2496797",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: guru'w, INTENSA",
+   "going": 29
   },
   {
    "id": "kulturdaten:E_N9M6QYYY414N",
