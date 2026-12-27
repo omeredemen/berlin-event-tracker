@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T20:26+01:00",
+ "updated": "2026-12-27T01:52+01:00",
  "window": {
-  "from": "2026-12-26",
-  "to": "2027-01-25"
+  "from": "2026-12-27",
+  "to": "2027-01-26"
  },
  "sources": {
   "calendar": {
@@ -15,7 +15,7 @@
   },
   "kulturdaten": {
    "ok": true,
-   "count": 2111
+   "count": 2167
   },
   "ticketmaster": {
    "ok": true,
@@ -23,1455 +23,15 @@
   },
   "resident_advisor": {
    "ok": true,
-   "count": 356
+   "count": 327
   },
   "eventbrite": {
    "ok": false,
-   "count": 137,
+   "count": 130,
    "error": "405 Client Error: Not Allowed for url: https://www.eventbrite.de/d/germany--berlin/free--events/?page=1"
   }
  },
  "events": [
-  {
-   "id": "resident_advisor:2601300",
-   "source": "resident_advisor",
-   "title": "OST Free Christmas Weekender",
-   "start": "2026-12-24T22:00",
-   "end": "2026-12-27T07:00",
-   "allDay": false,
-   "venue": "OST",
-   "address": "",
-   "url": "https://ra.co/events/2601300",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Kander, Paul Wolf, Fischmonger, jeanska, Kizu, BOBAZ",
-   "going": 11892
-  },
-  {
-   "id": "eventbrite:2005504346487",
-   "source": "eventbrite",
-   "title": "BARTIME w/ HELDEN DER NACHT - The Xmas Party - Trompete & Lützow Bar",
-   "start": "2026-12-25T21:00",
-   "end": "2026-12-26T05:00",
-   "allDay": false,
-   "venue": "Trompete - Berlin",
-   "address": "Lützowplatz 9, 10785",
-   "url": "https://www.eventbrite.de/e/bartime-w-helden-der-nacht-the-xmas-party-trompete-lutzow-bar-tickets-2005504346487",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198741662%2F236116541505%2F1%2Foriginal.20261126-133044?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=226124f1576d15204b8072ac294e4c37",
-   "categories": [
-    "social",
-    "nightlife"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Berlins schönste Weihnachtsparty! BARTIME w/ HELDEN DER NACHT – 2 Dancefloors, mehrere Bars und eine legendäre Nacht an Weihnachten."
-  },
-  {
-   "id": "resident_advisor:2613261",
-   "source": "resident_advisor",
-   "title": "DONATION BASED - Rawmantique Xmas Bash",
-   "start": "2026-12-25T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Rollberg26",
-   "address": "",
-   "url": "https://ra.co/events/2613261",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: caipora, Nycky Estrella, Jun.Choi, The Brvtalist, Rakans",
-   "going": 45
-  },
-  {
-   "id": "eventbrite:2006387433825",
-   "source": "eventbrite",
-   "title": "AFRO HAUS & Friends X-Mas Edition",
-   "start": "2026-12-25T23:00",
-   "end": "2026-12-26T05:00",
-   "allDay": false,
-   "venue": "Weekend Rooftop - Club & Eventlocation",
-   "address": "Alexanderstraße 7, 10178",
-   "url": "https://www.eventbrite.de/e/afro-haus-friends-x-mas-edition-tickets-2006387433825",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199556749%2F109335875915%2F1%2Foriginal.20261210-153846?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7f03337a7161c9d41718a2a094aa90c6",
-   "categories": [
-    "social",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Get ready to vibe with AFRO HAUS & friends for a festive night full of beats and good times this Christmas!",
-   "alsoOn": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.de/e/afro-haus-friends-x-mas-edition-tickets-2006387433825"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2602012",
-   "source": "resident_advisor",
-   "title": "Goldene Nacht",
-   "start": "2026-12-25T23:59",
-   "end": "2026-12-26T23:59",
-   "allDay": false,
-   "venue": "Golden Gate",
-   "address": "",
-   "url": "https://ra.co/events/2602012",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Red Pig Flower, Handmade, Neco, Linda shiro, Sqim, Moogli",
-   "going": 25
-  },
-  {
-   "id": "kulturdaten:E_828EE2TZGS68",
-   "source": "kulturdaten",
-   "title": "Hochzeiten aus den Familienalben",
-   "start": "2026-12-26T00:00",
-   "end": "2026-12-26T00:00",
-   "allDay": true,
-   "venue": "Stadtteilzentrum Kaulsdorf",
-   "address": "Brodauer Straße 27-29, 12621",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hochzeiten aus den Familienalben Eine Nachbarschaft sammelt Erinnerungen Im Stadtteilzentrum Kaulsdorf entsteht eine Ausstellung, die private Erinnerungen sichtbar machen und die Geschichte des Stadtteils lebendig werden lassen soll. Unter dem geplanten Titel „Hochzeiten aus…",
-   "area": "Marzahn-Hellersdorf"
-  },
-  {
-   "id": "kulturdaten:E_PWKTXWF8FMKH",
-   "source": "kulturdaten",
-   "title": "Wanderausstellung „Neu-Hohenschönhausen im Miniaturformat“",
-   "start": "2026-12-26T00:00",
-   "end": "2026-12-26T00:00",
-   "allDay": true,
-   "venue": "Jugendamt Berlin-Lichtenberg",
-   "address": "Große-Leege-Str. 103, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ab sofort können Interessierte Neu-Hohenschönhausen im Miniaturformat besichtigen. Gemeinsam mit Ehrenamtlichen und Familien aus Neu-Hohenschönhausen hat die Artki KunstKita gGmbH die Großsiedlung mit Klemmbausteinen im Maßstab 1:1250 nachgebaut. Anlass für den Bau des Modells…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_6M2WYCK1TGPF",
-   "source": "kulturdaten",
-   "title": "5 neue Ausstellungen .................................... im ZAK - Zentrum für Aktuelle Kunst -",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "19.09.2026 bis 03.01.2027 . *Eröffnung Freitag, 18.09. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführungen: Dr. Ralf Hartmann - Künstlerischer Leiter ZAK Prof. Stefan Koppelkamm und Sophia Pompéry - Kuratoren Mart-Stam-Gesellschaft Ngoi…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_5XSZ5GXD7S5F",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"Mobile Kinder\" in der Bibliothek Schöneberg",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T19:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Schöneberg \"Theodor-Heuss-Bibliothek\"",
-   "address": "Hauptstraße 40, 10827",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im November und Dezember ist ein Teil der Ausstellung vom Malwettbewerb \"Mobile Kinder - so wünsche ich mir meine Stadt\" bei uns in der Bibliothek zu sehen. Der Malwettbewerb wurden vom BUND veranstaltet und in der Jury saß auch eine Delegation des Kinder- und Jugendparlaments…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_6C2J6796XZMZ",
-   "source": "kulturdaten",
-   "title": "Ausstellung Furore",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Bärenzwinger",
-   "address": "Im Köllnischen Park, 10179",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_C6K9BPJLRAPQ",
-   "source": "kulturdaten",
-   "title": "Citadel Spandau - five museums 365 days open",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social",
-    "music",
-    "nightlife",
-    "talks",
-    "stage"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_SPY8SGA8QST2",
-   "source": "kulturdaten",
-   "title": "DENKMAL UM. georgia Krawiec",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_1RAWZ13PK25N",
-   "source": "kulturdaten",
-   "title": "DISSOLUTIONS—Julius Pristauz",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Kunst Raum Mitte",
-   "address": "Auguststraße 21, 10117",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Ausstellung von Julius Pristauz verbindet körperliche und räumliche Erfahrung mit konkreten gesellschaftlichen Realitäten. Sie soll die Besuchenden dazu anregen, sich mit den spürbaren sowie unsichtbaren Dynamiken und Kräften, die sie umgeben, auseinanderzusetzen. Wind wird…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_CYH7LDBN4819",
-   "source": "kulturdaten",
-   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "eventbrite:1987330200126",
-   "source": "eventbrite",
-   "title": "Founders Running Club :: Berlin",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T12:00",
-   "allDay": false,
-   "venue": "Fit Cake Concept",
-   "address": "Forum an der Museumsinsel 6, 10117",
-   "url": "https://www.eventbrite.com/e/founders-running-club-berlin-tickets-1987330200126",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196350014%2F82987136855%2F1%2Foriginal.20261022-100027?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.54&fp-y=0.643&s=c99316aa20d599eeeccf1357d932434b",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Global community and weekly events for founders, investors, tech-/creative ppl and startup enthusiasts with 20000+ members, across 24 cities"
-  },
-  {
-   "id": "kulturdaten:E_Y9CL45RFAZWX",
-   "source": "kulturdaten",
-   "title": "Half Life Chornobyl - Volker Kreidler",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_WKK73442XT6Y",
-   "source": "kulturdaten",
-   "title": "Isaac Chong Wai & Käthe Kollwitz – Die Mütter",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Schwartzsche Villa",
-   "address": "Grunewaldstraße 55, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
-  },
-  {
-   "id": "kulturdaten:E_17BAWE3TCMY9",
-   "source": "kulturdaten",
-   "title": "Künstlerisches Forschungsprojekt Sediment",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Bärenzwinger",
-   "address": "Im Köllnischen Park, 10179",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Um einen vertiefenden Blick auf das Jahresthema Heimsuchungen/Hauntings zu richten ist der Künstler Qusay Awad eingeladen ein künstlerisches Forschungsprojekt umzusetzen. Ziel des Projekts ist es im Hinblick auf das kommende Jubiläumsjahr 2027, die zehnjährige…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_SS1PWG3CJBMN",
-   "source": "kulturdaten",
-   "title": "Schinkels Bauakademie: Alles noch da?!",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "PETRI Berlin",
-   "address": "Kleine Gertraudenstraße 8, 10178",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Das PETRI Berlin widmet sich erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische Repliken als materielle…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_KTDA52T98BGG",
-   "source": "kulturdaten",
-   "title": "Sonderausstellung \"Schinkels Bauakademie: Alles noch da?!\"",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "PETRI Berlin",
-   "address": "Kleine Gertraudenstraße 8, 10178",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Das PETRI Berlin widmet sich ab dem 11. Dezember 2026 erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische…",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_DKFFE28W8QZF",
-   "source": "kulturdaten",
-   "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Ausstellung lädt dazu ein, Erinnerung als etwas Persönliches und zugleich Gemeinschaftliches zu entdecken. Am historischen Ort des ehemaligen NS-Zwangsarbeitslagers gibt die Ausstellung Einblicke in die Geschichte des Geländes und die Entwicklung zum heutigen…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_BLZYR6K1WP2K",
-   "source": "kulturdaten",
-   "title": "ZUM WOHL? Der Spandauer Marineverein 1890 e. V. und der Kolonialismus",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_NPH6TNNW18DW",
-   "source": "kulturdaten",
-   "title": "„Was?! Haus- und Waldbesetzungen in Spandau?!“",
-   "start": "2026-12-26T10:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "20.11.2026 – 06.02.2028 Nicht nur in Kreuzberg – auch im eher kleinbürgerlich geprägten Spandau formierte sich in den 1970er und 1980er Jahren eine lebendige Protest{ST}bewegung. Bürger:innen, Jugendliche und Aktivist:innen wehrten sich gegen Umweltzerstörung, umstrittene…",
-   "area": "Spandau"
-  },
-  {
-   "id": "kulturdaten:E_QNYQTX1PJG81",
-   "source": "kulturdaten",
-   "title": "Kreativ trifft digital für Kinder",
-   "start": "2026-12-26T10:30",
-   "end": "2026-12-26T13:30",
-   "allDay": false,
-   "venue": "Schiller-Bibliothek",
-   "address": "Müllerstraße 149, 13353",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im Makerspace hast du samstags die Gelegenheit, die Airbrush-Technik auszuprobieren. Du kannst mit Farben, Schablonen und spannenden Effekten experimentieren und dein eigenes Motiv gestalten. Komm vorbei und erschaffe dein eigenes Kunstwerk!",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_GE3Z66MMNE4E",
-   "source": "kulturdaten",
-   "title": "Vorlesen mit Safak Sengül",
-   "start": "2026-12-26T10:30",
-   "end": "2026-12-26T11:30",
-   "allDay": false,
-   "venue": "Bruno-Lösche- Bibliothek",
-   "address": "Perleberger Str. 33, 10559",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hier wird Kindern vorgelesen!",
-   "area": "Mitte"
-  },
-  {
-   "id": "kulturdaten:E_2ZZDQX3A5P2Q",
-   "source": "kulturdaten",
-   "title": "\"Klingel bei Anna\" - Ausstellung 100 Jahre queeres Leben in Lichtenberg",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Museum Lichtenberg im Stadthaus",
-   "address": "Türrschmidtstr. 24, 10317",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Erstmals widmet sich eine umfassende Ausstellung der Geschichte und Gegenwart queeren Lebens im Bezirk. Sie macht bislang wenig bekannte Biografien, Orte und Lebenswelten sichtbar. Lichtenberg wird bislang nur selten mit queeren Lebenswelten in Verbindung gebracht. Während…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_SFXH7NWLN5KF",
-   "source": "kulturdaten",
-   "title": "Advents- & Weihnachtstouren im Zoo Berlin",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T12:30",
-   "allDay": false,
-   "venue": "Zoo Berlin",
-   "address": "Hardenbergplatz 8, 10787",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Wer ist bestens für eisige Temperaturen gewappnet? Und wer zählt zu den größten Frostbeulen im Zoo? Begleiten Sie einen Guide auf einem stimmungsvollen Spaziergang durch den winterlichen Zoo zur Weihnachtszeit und erfahren Sie, wie unterschiedlich Tiere mit Kälte umgehen. Von…",
-   "area": "Charlottenburg-Wilmersdorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_6FYRSRQSZBK6",
-   "source": "kulturdaten",
-   "title": "Advents-& Weihnachtstouren im Tierpark Berlin",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T12:30",
-   "allDay": false,
-   "venue": "Tierpark Berlin",
-   "address": "Am Tierpark 125, 10319",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Es weihnachtet im Tierpark Berlin! Wer ist bestens für eisige Temperaturen gewappnet? Und wer zählt zu den größten Frostbeulen im Tierpark? Begleiten Sie einen Guide auf einem stimmungsvollen Spaziergang durch den winterlichen Tierpark zur Weihnachtszeit und erfahren Sie, wie…",
-   "area": "Lichtenberg",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_B49DA22YFW76",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"A Screen of Trees\" im Mies van der Rohe Haus",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Mies van der Rohe Haus",
-   "address": "Oberseestraße 60, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Anlässlich der diesjährigen Berlin Art Week wird die Ausstellung „A Screen of Trees“ (zu deutsch „Ein Vorhang aus Bäumen“) des US-amerikanischen Künstlers Matt Browning im Mies van der Rohe Haus eröffnet. In seinen Arbeiten greift Matt Browning, der 1984 geboren ist und derzeit…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_NLTLSQP9NNHZ",
-   "source": "kulturdaten",
-   "title": "Ausstellung \"Hunde.Leben.Kotti. – 28 Hunde rund um das Kottbusser Tor\"",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T00:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Wilhelm Liebknecht / Namik Kemal",
-   "address": "Adalbertstraße 2, 10999",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Im Erdgeschoss der Mittelpunktbibliothek ist die Fotografieausstellung *\"Hunde.Leben.Kotti. – 28 Hunde rund um das Kottbusser Tor\"* zu sehen. Begleitend erscheint eine kleine kostenlose Broschüre, die in der Bibliothek mitgenommen werden kann. Die Ausstellung läuft noch bis zum…",
-   "area": "Friedrichshain-Kreuzberg"
-  },
-  {
-   "id": "kulturdaten:E_5TBAKTCFM4NZ",
-   "source": "kulturdaten",
-   "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Museum Lichtenberg im Stadthaus",
-   "address": "Türrschmidtstr. 24, 10317",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
-   "area": "Lichtenberg",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
-  },
-  {
-   "id": "kulturdaten:E_1KCHH7QYQA5Q",
-   "source": "kulturdaten",
-   "title": "Ausstellung Matt Browning: A Screen of Trees",
-   "start": "2026-12-26T11:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Mies van der Rohe Haus",
-   "address": "Oberseestraße 60, 13053",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "In den USA haben sich traditionelle Techniken der Holzverarbeitung häufig in historischen Phasen wirtschaftlicher Unsicherheit entwickelt, geprägt von freiwillig und unfreiwillig arbeitslosen Handwerker:innen. Matt Browning (*1984, lebt und arbeitet in New York) greift formale…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "kulturdaten:E_DS39C7E1JYJ3",
-   "source": "kulturdaten",
-   "title": "Courage: Schwestern im Geiste",
-   "start": "2026-12-26T12:00",
-   "end": "2026-12-26T20:00",
-   "allDay": false,
-   "venue": "Prater Galerie",
-   "address": "Kastanienallee 7-9, 10435",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Ausstellung vom 04.09.2026 bis 03.01.2027 Mit Werken von Yevgenia Belorusets, Christa Jeitner, Magdalena Jetelová, Lesia Pcholka, Luise Schröder, Gundula Schulze Eldowy, Natalia Vatsadze, Eva Vent Kuratiert von Katharina von Hagenow, Lena Prents und Susanne Weiß Eröffnung:…",
-   "area": "Pankow"
-  },
-  {
-   "id": "eventbrite:1990851432226",
-   "source": "eventbrite",
-   "title": "MUSIC PRODUCTION CLASS",
-   "start": "2026-12-26T12:30",
-   "end": "2026-12-26T14:00",
-   "allDay": false,
-   "venue": "DNA. Art House",
-   "address": "Wrangelstraße 25, 10997",
-   "url": "https://www.eventbrite.de/e/music-production-class-tickets-1990851432226",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185944537%2F2217706230393%2F1%2Foriginal.20260602-091614?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0e8bcfae896ede50188f3dc8f89489e9",
-   "categories": [
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Melodic Masterpieces an open Music Creation Session for Producers, Singers & Songwriters"
-  },
-  {
-   "id": "kulturdaten:E_XD4SP4HC5XMG",
-   "source": "kulturdaten",
-   "title": "Pokemon Tausch Samstag",
-   "start": "2026-12-26T12:30",
-   "end": "2026-12-26T14:30",
-   "allDay": false,
-   "venue": "Stadtteilbibliothek Buch",
-   "address": "Wiltbergstraße 19, 13125",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Egal, ob ihr Karten tauscht oder Pokémon Go spielt: Tauscht euch aus!",
-   "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_MLFZ93552GJM",
-   "source": "kulturdaten",
-   "title": "Sonderausstellung Elfenbein in Tempelhof. Spuren kolonialer Ausbeutung im Franckepark",
-   "start": "2026-12-26T13:00",
-   "end": "2026-12-26T18:00",
-   "allDay": false,
-   "venue": "Tempelhof Museum",
-   "address": "Alt-Mariendorf 43, 12107",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Auf dem Gelände des heutigen Franckeparks betrieb der Kaufmann Theodor Francke im 19. Jahrhundert eine Elfenbeinbleiche. Importiertes Elfenbein aus kolonialen Handelsnetzen wurde hier gebleicht und etwa zu Klaviertastaturen weiterverarbeitet. Die Francke GmbH war zudem am…",
-   "area": "Tempelhof-Schöneberg"
-  },
-  {
-   "id": "kulturdaten:E_5XAHZPNLJE33",
-   "source": "kulturdaten",
-   "title": "I WRITE – Schreibclub/Writing Club",
-   "start": "2026-12-26T14:30",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "Heinrich-Schulz- Bibliothek",
-   "address": "Otto-Suhr-Allee 98, 10585",
-   "url": "",
-   "image": "",
-   "categories": [
-    "social",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Schreibclub jeden zweiten Samstag ab dem 3.5.2025 in der Heinrich-Schulz-Bibliothek von 14:30 – 17:00 Uhr. Anmeldung über Meetup: https://www.meetup.com/i-write/ More Info in German I WRITE ist ein entspannter, gemütlicher Schreibclub für alle, die einfach auftauchen und…",
-   "area": "Charlottenburg-Wilmersdorf"
-  },
-  {
-   "id": "kulturdaten:E_LT8A83T9GNRN",
-   "source": "kulturdaten",
-   "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
-   "start": "2026-12-26T15:00",
-   "end": "2026-12-26T19:00",
-   "allDay": false,
-   "venue": "Galerie Rathaus Johannisthal",
-   "address": "Sterndamm 102, 12487",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Der CCB Fotoclub Berlin Treptow lädt zur Vernissage der Jahresausstellung ein. Am Freitag, dem 13. November 2026, um 18:30 Uhr – in der Galerie im Rathaus Johannisthal. Die Fotografien der Clubmitglieder eröffnen vielfältige Perspektiven auf den Alltag, besondere Genussmomente…",
-   "area": "Treptow-Köpenick"
-  },
-  {
-   "id": "kulturdaten:E_81HRR94EQ6K9",
-   "source": "kulturdaten",
-   "title": "Busch in Berlin: Co-Habitate",
-   "start": "2026-12-26T16:00",
-   "end": "2026-12-26T20:00",
-   "allDay": false,
-   "venue": "Pforte",
-   "address": "Danziger Straße 101, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "h3. Ausstellung vom 05.12.2026 bis 30.01.2027 Das IAK befindet sich in einem Betongebäude mitten im Querumer Forst. Studentische Projekte fragen danach, wie im Institut Räume entstehen können, die nicht aus­schließlich aus menschlicher Perspektive gedacht sind und die somit…",
-   "area": "Pankow"
-  },
-  {
-   "id": "eventbrite:2006074312270",
-   "source": "eventbrite",
-   "title": "COMMERCIAL DANCE FOR BEGINNERS",
-   "start": "2026-12-26T16:00",
-   "end": "2026-12-26T17:00",
-   "allDay": false,
-   "venue": "DNA. House",
-   "address": "Wrangelstraße 25, 10997",
-   "url": "https://www.eventbrite.de/e/commercial-dance-for-beginners-tickets-2006074312270",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192467531%2F2217706230393%2F1%2Foriginal.20260902-131012?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.417&fp-y=0.226&s=b8e83bb611a114c72463ab0c641c58bb",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Dynamic, feel-good atmosphere where You can let go, have fun, and reconnect with the joy of dancing."
-  },
-  {
-   "id": "eventbrite:1134160377219",
-   "source": "eventbrite",
-   "title": "Small-group and individual ritual dance sessions",
-   "start": "2026-12-26T16:00",
-   "end": "2026-12-26T21:00",
-   "allDay": false,
-   "venue": "Viktoriapark",
-   "address": "Monumentstr. 20, 10965",
-   "url": "https://www.eventbrite.co.uk/e/small-group-and-individual-ritual-dance-sessions-tickets-1134160377219",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F927287883%2F323873367091%2F1%2Foriginal.20250103-233120?crop=focalpoint&fit=crop&w=384&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.522477409639&fp-y=0.182458142826&s=5f28e6800d38b4aebce2b12dcfa97146",
-   "categories": [
-    "other"
-   ],
-   "free": true,
-   "price": "",
-   "description": "An intimate dance rite with you and/or your (potential) friends towards better embodiment and somatic health"
-  },
-  {
-   "id": "resident_advisor:2617552",
-   "source": "resident_advisor",
-   "title": "y3k christmas party",
-   "start": "2026-12-26T17:00",
-   "end": "2026-12-27T05:00",
-   "allDay": false,
-   "venue": "Chausseestrasse 131",
-   "address": "",
-   "url": "https://ra.co/events/2617552",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Worldwidealicia"
-  },
-  {
-   "id": "kulturdaten:E_3F4NJ25ZCLSC",
-   "source": "kulturdaten",
-   "title": "Dschungel-Abend im Tierpark Berlin",
-   "start": "2026-12-26T17:30",
-   "end": "2026-12-26T19:00",
-   "allDay": false,
-   "venue": "Tierpark Berlin",
-   "address": "Am Tierpark 125, 10319",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Neu: Nachts im Regenwald! Nach und nach verschwinden die vertrauten Lichter und Konturen lösen sich auf. Nur noch die Taschenlampe weist den Weg. Es raschelt am Wegesrand. Völlig ungewohnte Geräusche ertönen. Ganz besondere Dschungelbewohner trauen sich plötzlich aus ihrem…",
-   "area": "Lichtenberg"
-  },
-  {
-   "id": "resident_advisor:2552152",
-   "source": "resident_advisor",
-   "title": "Renate Klubnacht & Daytime w/ Lena Brecht & stinia3000, Ida Daugaard, ābnamā, Chaz Maloney",
-   "start": "2026-12-26T18:00",
-   "end": "2026-12-27T08:00",
-   "allDay": false,
-   "venue": "Renate",
-   "address": "",
-   "url": "https://ra.co/events/2552152",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: ābnamā, Albal, Lena Brecht, stinia3000, Chaz Moloney, EMIRA",
-   "going": 435
-  },
-  {
-   "id": "resident_advisor:2542199",
-   "source": "resident_advisor",
-   "title": "X-Mas.Sturmfrei with Man-L & Freunde",
-   "start": "2026-12-26T18:00",
-   "end": "2026-12-27T05:00",
-   "allDay": false,
-   "venue": "Minimal Bar",
-   "address": "",
-   "url": "https://ra.co/events/2542199",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 11
-  },
-  {
-   "id": "resident_advisor:2596160",
-   "source": "resident_advisor",
-   "title": "EB DAVIS & the SUPERBAND - The Blues Ambassadors Birthday Party goes on",
-   "start": "2026-12-26T19:30",
-   "end": "2026-12-26T23:00",
-   "allDay": false,
-   "venue": "Badenscher Hof Jazzclub",
-   "address": "",
-   "url": "https://ra.co/events/2596160",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2584373",
-   "source": "resident_advisor",
-   "title": "BEATE HAT BOCK",
-   "start": "2026-12-26T20:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Beate Uwe",
-   "address": "",
-   "url": "https://ra.co/events/2584373",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: In Between, Kainam",
-   "going": 14
-  },
-  {
-   "id": "resident_advisor:2596839",
-   "source": "resident_advisor",
-   "title": "Christmas Jazz at ArtCityPeople",
-   "start": "2026-12-26T20:00",
-   "end": "2026-12-26T23:00",
-   "allDay": false,
-   "venue": "Art.City.People",
-   "address": "",
-   "url": "https://ra.co/events/2596839",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 14
-  },
-  {
-   "id": "eventbrite:2000007495257",
-   "source": "eventbrite",
-   "title": "SPEED DATING &/ FRIENDING (CLUB EDITION)",
-   "start": "2026-12-26T20:30",
-   "end": "2026-12-26T22:00",
-   "allDay": false,
-   "venue": "DNA. CLUB",
-   "address": "Adalbertstraße 98, 10999",
-   "url": "https://www.eventbrite.de/e/speed-dating-friending-club-edition-tickets-2000007495257",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192868868%2F2217706230393%2F1%2Foriginal.20260907-103045?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.231&fp-y=0.073&s=a3a5fd66c194f455ca1a8b8915fb0208",
-   "categories": [
-    "social",
-    "talks"
-   ],
-   "free": null,
-   "price": "",
-   "description": "All about real connection - beyond screens, beyond small talk."
-  },
-  {
-   "id": "resident_advisor:2614979",
-   "source": "resident_advisor",
-   "title": "Howl",
-   "start": "2026-12-26T21:00",
-   "end": "2026-12-27T01:00",
-   "allDay": false,
-   "venue": "Muse Café & Cocktail Bar",
-   "address": "",
-   "url": "https://ra.co/events/2614979",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: KCD(JP), Goodrug, Rikuto",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2558310",
-   "source": "resident_advisor",
-   "title": "Malle ist nur einmal zwischen den Jahr'n",
-   "start": "2026-12-26T21:00",
-   "end": "2026-12-27T05:00",
-   "allDay": false,
-   "venue": "Hafenbar Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2558310",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 3
-  },
-  {
-   "id": "resident_advisor:2597833",
-   "source": "resident_advisor",
-   "title": "Mikromal Clubnight 007",
-   "start": "2026-12-26T21:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Crack Bellmer",
-   "address": "",
-   "url": "https://ra.co/events/2597833",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Streunerin",
-   "going": 55
-  },
-  {
-   "id": "resident_advisor:2608509",
-   "source": "resident_advisor",
-   "title": "Soffy O. & Eva B",
-   "start": "2026-12-26T21:00",
-   "end": "2026-12-27T02:00",
-   "allDay": false,
-   "venue": "Eschschloraque",
-   "address": "",
-   "url": "https://ra.co/events/2608509",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Eva Be",
-   "going": 6
-  },
-  {
-   "id": "resident_advisor:2614261",
-   "source": "resident_advisor",
-   "title": "Dj handbag & Erhyc",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Georgia Bar",
-   "address": "",
-   "url": "https://ra.co/events/2614261",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Dj handbag, Erhyc",
-   "going": 6
-  },
-  {
-   "id": "resident_advisor:2598388",
-   "source": "resident_advisor",
-   "title": "DÄMONENBALL",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Der Weiße Hase",
-   "address": "",
-   "url": "https://ra.co/events/2598388",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 9
-  },
-  {
-   "id": "resident_advisor:2606410",
-   "source": "resident_advisor",
-   "title": "INDEPENDENT TANZMUSIK by DJ SPY & Diefeder",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T05:00",
-   "allDay": false,
-   "venue": "Dunckerclub",
-   "address": "",
-   "url": "https://ra.co/events/2606410",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 1
-  },
-  {
-   "id": "resident_advisor:2598504",
-   "source": "resident_advisor",
-   "title": "THE BEAT - United in Techno -",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Silver Event Location",
-   "address": "",
-   "url": "https://ra.co/events/2598504",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 4
-  },
-  {
-   "id": "resident_advisor:2379091",
-   "source": "resident_advisor",
-   "title": "UNLEASHED by UNDR - Kinky Techno Xmas",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Insomnia",
-   "address": "",
-   "url": "https://ra.co/events/2379091",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Mømentum, Vlad Yaki, Alyne, Miss UNLEASHED, Paula Hilton",
-   "going": 177
-  },
-  {
-   "id": "resident_advisor:2582452",
-   "source": "resident_advisor",
-   "title": "X-Mas Special Saturday",
-   "start": "2026-12-26T22:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Soda Club",
-   "address": "",
-   "url": "https://ra.co/events/2582452",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 1
-  },
-  {
-   "id": "resident_advisor:2597828",
-   "source": "resident_advisor",
-   "title": "Cyber X-mess 10 Years",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T08:00",
-   "allDay": false,
-   "venue": "TBA",
-   "address": "",
-   "url": "https://ra.co/events/2597828",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 5
-  },
-  {
-   "id": "resident_advisor:2606083",
-   "source": "resident_advisor",
-   "title": "Das Zündet",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T07:00",
-   "allDay": false,
-   "venue": "Humboldthain Club",
-   "address": "",
-   "url": "https://ra.co/events/2606083",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Diskohengst, Femdelic, Daniel Best, Olli Jay, Blender, Sha Sha",
-   "going": 35
-  },
-  {
-   "id": "resident_advisor:2599689",
-   "source": "resident_advisor",
-   "title": "Expedicion 32 - Techno & Psytrance with Finja, Xitual, Baraquz, Madame, Emaenu, N2 aka Vertigo",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T07:00",
-   "allDay": false,
-   "venue": "Void Club",
-   "address": "",
-   "url": "https://ra.co/events/2599689",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: emaenu (2)",
-   "going": 44
-  },
-  {
-   "id": "resident_advisor:2617189",
-   "source": "resident_advisor",
-   "title": "Free Guide: Denver Broncos v Buffalo Bills Live Stream Schedule, Predictions & Watch Info",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Storkower Straße 123, Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2617189",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": ""
-  },
-  {
-   "id": "resident_advisor:2588532",
-   "source": "resident_advisor",
-   "title": "FRESH FACES (FREE ENTRY): Khanh, Dylan V, Kevin O'Shea, rodo funk",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Bulbul Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2588532",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Khanh",
-   "going": 61
-  },
-  {
-   "id": "resident_advisor:2611843",
-   "source": "resident_advisor",
-   "title": "instanz",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T11:00",
-   "allDay": false,
-   "venue": "Marmorbar",
-   "address": "",
-   "url": "https://ra.co/events/2611843",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ KILLING, V3NÜ5, Julian Moritz, El Pastor, San Regret",
-   "going": 25
-  },
-  {
-   "id": "resident_advisor:2331916",
-   "source": "resident_advisor",
-   "title": "KAPITEL Berlin",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T08:00",
-   "allDay": false,
-   "venue": "Lokschuppen Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2331916",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: alemiko, Balkhausen, Ayham, DJ Henk, Edgar Os, EGE363",
-   "going": 539
-  },
-  {
-   "id": "resident_advisor:2617292",
-   "source": "resident_advisor",
-   "title": "Los Angeles Rams v Seattle Seahawks Live Streaming",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Boat - MS Rhein / Boat Terminal: Mühlenstr. 70-71 / 10243 Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2617292",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Fox (US), Projections, FridaY (DE)"
-  },
-  {
-   "id": "resident_advisor:2589058",
-   "source": "resident_advisor",
-   "title": "NEBULA x INCEPTION – X-MAS SPECIAL",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T08:00",
-   "allDay": false,
-   "venue": "M-BIA",
-   "address": "",
-   "url": "https://ra.co/events/2589058",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Momentune, HIGH VIBES, Curl Ease, D.K.",
-   "going": 67
-  },
-  {
-   "id": "resident_advisor:2617217",
-   "source": "resident_advisor",
-   "title": "Official Stream: Denver Broncos v Buffalo Bills Live Stream on Netflix & NFL+ HD",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Kraftwerk Berlin",
-   "address": "",
-   "url": "https://ra.co/events/2617217",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 1
-  },
-  {
-   "id": "resident_advisor:2573864",
-   "source": "resident_advisor",
-   "title": "Sachsentrance Faceless Trance",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T07:00",
-   "allDay": false,
-   "venue": "://about blank",
-   "address": "",
-   "url": "https://ra.co/events/2573864",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "",
-   "going": 188
-  },
-  {
-   "id": "resident_advisor:2586706",
-   "source": "resident_advisor",
-   "title": "SENSO NACHT",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T07:30",
-   "allDay": false,
-   "venue": "Sensorium",
-   "address": "",
-   "url": "https://ra.co/events/2586706",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: DJ YumYum, d4ia, Julka (2), Dudulina, LA BITCHENCIO, Ankit",
-   "going": 355
-  },
-  {
-   "id": "resident_advisor:2613824",
-   "source": "resident_advisor",
-   "title": "Sssmile Afterhour",
-   "start": "2026-12-26T23:00",
-   "end": "2026-12-27T06:00",
-   "allDay": false,
-   "venue": "Prisma",
-   "address": "",
-   "url": "https://ra.co/events/2613824",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: Mia Mangata, The Shredder",
-   "going": 4
-  },
   {
    "id": "resident_advisor:2559101",
    "source": "resident_advisor",
@@ -1490,33 +50,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: GLIA, Stef Mendesidis, Mac Declos, Lobster (NL), Toobris, BENZA",
-   "going": 2042,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2559101"
-    }
-   ]
-  },
-  {
-   "id": "resident_advisor:2602013",
-   "source": "resident_advisor",
-   "title": "Golden Times",
-   "start": "2026-12-26T23:59",
-   "end": "2026-12-27T16:00",
-   "allDay": false,
-   "venue": "Golden Gate",
-   "address": "",
-   "url": "https://ra.co/events/2602013",
-   "image": "",
-   "categories": [
-    "nightlife",
-    "music"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Line-up: madeera, Rosa Kante, Mark Jackus, Amir, Jazzil, Jased",
-   "going": 23
+   "going": 2253
   },
   {
    "id": "resident_advisor:2574683",
@@ -1536,13 +70,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dasha Rush, Decka, DHÆÜR, Isabel Soto, Lyric, Marcal",
-   "going": 372,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2574683"
-    }
-   ]
+   "going": 383
   },
   {
    "id": "resident_advisor:2562272",
@@ -1562,13 +90,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: CRAVO, Dr. Rubinstein, Ellen Allien, Quest (IT), Roll Dann, slin",
-   "going": 730,
-   "alsoOn": [
-    {
-     "source": "resident_advisor",
-     "url": "https://ra.co/events/2562272"
-    }
-   ]
+   "going": 878
   },
   {
    "id": "kulturdaten:E_QF2Q4B8Q9ZRR",
@@ -1626,7 +148,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: GALAGO (BE)",
-   "going": 26
+   "going": 28
   },
   {
    "id": "kulturdaten:E_DWTET3ATW9JL",
@@ -2089,7 +611,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by The Rolling Mile",
-   "going": 34
+   "going": 35
   },
   {
    "id": "kulturdaten:E_H1YTMZXEJDAA",
@@ -2183,7 +705,7 @@
    "area": "Lichtenberg"
   },
   {
-   "id": "kulturdaten:E_EJK17HSQRSQ1",
+   "id": "kulturdaten:E_1951C7BZ8PSA",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2026-12-27T11:00",
@@ -2198,7 +720,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
+   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -2285,7 +807,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Berlin Curiouser",
-   "going": 14
+   "going": 15
   },
   {
    "id": "kulturdaten:E_LJ8Y3ZRY95CH",
@@ -2423,7 +945,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Schwofdrossel, Joanna Lenta",
-   "going": 38
+   "going": 40
   },
   {
    "id": "resident_advisor:2596371",
@@ -2443,7 +965,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 14
+   "going": 16
   },
   {
    "id": "resident_advisor:2590843",
@@ -2567,7 +1089,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Lisatrix, Al Aslan, Habibo030, Rasmus Bell, Samsaramusic, Alpha Carinae",
-   "going": 187
+   "going": 188
   },
   {
    "id": "eventbrite:2003498361532",
@@ -2646,7 +1168,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 53
+   "going": 54
   },
   {
    "id": "resident_advisor:2331790",
@@ -2666,7 +1188,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Maissouille, Levenkhan, KIRSTY, MISSTAKEN, LØUS, DJ Henk",
-   "going": 491
+   "going": 503
   },
   {
    "id": "resident_advisor:2586708",
@@ -2686,7 +1208,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Viktor Kampf",
-   "going": 317
+   "going": 415
   },
   {
    "id": "kulturdaten:E_1YLM9WHGYYWL",
@@ -2727,7 +1249,7 @@
    "area": "Lichtenberg"
   },
   {
-   "id": "kulturdaten:E_QNTB1W3EC37K",
+   "id": "kulturdaten:E_5WWYBJLMNYMP",
    "source": "kulturdaten",
    "title": "Das Digital-Zebra - Die öffentliche Digital-Beratung",
    "start": "2026-12-28T09:00",
@@ -3361,11 +1883,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_6CEMBSKMEKSR",
+   "id": "kulturdaten:E_JX6NNSDTCME1",
    "source": "kulturdaten",
    "title": "Kleidertausch mit der AnziehBar",
    "start": "2026-12-28T12:30",
-   "end": "2026-12-28T17:30",
+   "end": "2026-12-28T18:00",
    "allDay": false,
    "venue": "Bibliothek Tiergarten-Süd",
    "address": "Lützowstr. 27, 10785",
@@ -3427,7 +1949,7 @@
    "area": "Treptow-Köpenick"
   },
   {
-   "id": "kulturdaten:E_G7NZCEAB7X14",
+   "id": "kulturdaten:E_5MLJQNHNJADH",
    "source": "kulturdaten",
    "title": "Sprachcafé für Frauen",
    "start": "2026-12-28T13:00",
@@ -3493,7 +2015,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_6598XYXYHL8S",
+   "id": "kulturdaten:E_AAX397QY4MW2",
    "source": "kulturdaten",
    "title": "Beratung zur Deutschen Rentenversicherung in der Bibliothek Schöneberg",
    "start": "2026-12-28T15:00",
@@ -3508,7 +2030,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Der ehrenamtliche Versichertenberater Peter Hermann gibt Ihnen Auskunft zu Fragen der gesetzlichen Rentenversicherung und hilft Ihnen bei der Kontenklärung, Rentenanträgen und Formularen. Kontakt: 0162/4215583 Am 4. Montag im Monat, von 15-18 Uhr. Kostenfrei | Nur mit…",
+   "description": "Der ehrenamtliche Versichertenberater Peter Hermann gibt Ihnen Auskunft zu Fragen der gesetzlichen Rentenversicherung und hilft Ihnen bei der Kontenklärung, Rentenanträgen und Formularen. Jeden 4. Montag im Monat von 15-18 Uhr, kostenfrei und nur mit telefonischer Voranmeldung…",
    "area": "Tempelhof-Schöneberg",
    "alsoOn": [
     {
@@ -3518,7 +2040,7 @@
    ]
   },
   {
-   "id": "kulturdaten:E_NNHS5YATRR65",
+   "id": "kulturdaten:E_TLQBTSR3A4Y2",
    "source": "kulturdaten",
    "title": "Berufliche Beratung",
    "start": "2026-12-28T15:00",
@@ -3892,7 +2414,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 14
+   "going": 15
   },
   {
    "id": "kulturdaten:E_63CJ5MXQTRGW",
@@ -3930,7 +2452,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 11
+   "going": 12
   },
   {
    "id": "kulturdaten:E_FWSQEHNA753A",
@@ -3969,7 +2491,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Coexist, phoenix (5), anamorphotic, Ricxrdi",
-   "going": 11
+   "going": 12
   },
   {
    "id": "kulturdaten:E_Z47DEBF1YDPJ",
@@ -4124,7 +2646,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: patte, krawallwitz",
-   "going": 7
+   "going": 8
   },
   {
    "id": "resident_advisor:2581443",
@@ -4144,7 +2666,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: HARRIS (DE), Norman Weber, Blosvenn, Diana May, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 111
+   "going": 119
   },
   {
    "id": "resident_advisor:2586701",
@@ -4164,7 +2686,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Sin Sonik, Varanasi, Blck-Swan",
-   "going": 322
+   "going": 324
   },
   {
    "id": "resident_advisor:2615444",
@@ -4203,7 +2725,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Morgenstern, Augusto Taito, Shaleen, DJ Westfa, FJAAK, Floorplan",
-   "going": 306
+   "going": 315
   },
   {
    "id": "resident_advisor:2576874",
@@ -4223,7 +2745,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ackermann, Augusto Taito, Bloody Mary, BLZS, Camion Bazar, Carmen Electro",
-   "going": 294,
+   "going": 298,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6089,7 +4611,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Pamela Svart, Nycky Estrella, MZR",
-   "going": 19
+   "going": 22
   },
   {
    "id": "resident_advisor:2609303",
@@ -6149,7 +4671,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: August Kind, jeanska, Deltapeak, bbymeister",
-   "going": 187
+   "going": 193
   },
   {
    "id": "resident_advisor:2575626",
@@ -6169,7 +4691,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: BLZS, Nadia Struiwigh, Reece Pritchard, Salbany, Ackermann, Kristin Velvet",
-   "going": 606
+   "going": 614
   },
   {
    "id": "resident_advisor:2576758",
@@ -6189,7 +4711,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Answer Code Request, RIKHTER, CAIVA, Koboyo, Mila Black, Linn Elisabet",
-   "going": 727
+   "going": 731
   },
   {
    "id": "kulturdaten:E_QJMY63XZHYQL",
@@ -6958,11 +5480,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_FXJ3X4MTR14A",
+   "id": "kulturdaten:E_G6CDCC3ECXMN",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2026-12-30T11:00",
-   "end": "2026-12-30T17:00",
+   "end": "2026-12-30T18:00",
    "allDay": false,
    "venue": "Museum Lichtenberg im Stadthaus",
    "address": "Türrschmidtstr. 24, 10317",
@@ -6973,7 +5495,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
+   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -7477,7 +5999,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 941
+   "going": 945
   },
   {
    "id": "kulturdaten:E_8S5Y4ZFN9A3J",
@@ -7903,7 +6425,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Paraçek, davyboi, Mika Heggemann, Cara Elizabeth, Cleopard2000, Danilo Filipe",
-   "going": 3435,
+   "going": 3473,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7965,7 +6487,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alias Shay, Disco Samir, DumTak, Salma",
-   "going": 30
+   "going": 32
   },
   {
    "id": "resident_advisor:2393223",
@@ -7985,7 +6507,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AEREA, future.666, Serafina, ÜBERKIKZ, BIIA, DJ Hyperdrive",
-   "going": 4576,
+   "going": 4628,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -8041,7 +6563,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: theories, BB. angel, DJ Fiona, OatMilk",
-   "going": 10
+   "going": 12
   },
   {
    "id": "resident_advisor:2591026",
@@ -8061,7 +6583,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bonq, DJ Emerson, Grace Thompson, DJ Jordan",
-   "going": 89
+   "going": 93
   },
   {
    "id": "resident_advisor:2602078",
@@ -8081,7 +6603,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: goddamnmara, WAN.1, Brtinzz, Milena Adamis, Khyodo, KEROSENE (ZA)",
-   "going": 455
+   "going": 490
   },
   {
    "id": "resident_advisor:2587804",
@@ -8101,7 +6623,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Nick Devon",
-   "going": 31
+   "going": 32
   },
   {
    "id": "resident_advisor:2413596",
@@ -8141,7 +6663,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2HOT2PLAY, KARISH, AREA ØNE, Niotech, BENNETT, Bruno Brero",
-   "going": 1315,
+   "going": 1338,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -8187,7 +6709,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carmen Electro, IMOGEN, Colin Benders, UFO95, VCO, Daniel Avery",
-   "going": 281
+   "going": 284
   },
   {
    "id": "resident_advisor:2585707",
@@ -8865,11 +7387,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_8CREM6EK9KY7",
+   "id": "kulturdaten:E_5TZNT5G5PY1G",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2026-12-31T11:00",
-   "end": "2026-12-31T17:00",
+   "end": "2026-12-31T18:00",
    "allDay": false,
    "venue": "Museum Lichtenberg im Stadthaus",
    "address": "Türrschmidtstr. 24, 10317",
@@ -8880,7 +7402,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
+   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -9584,7 +8106,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Baerbel, lisa luka, Ciao 3lla, Francis FF, ELIZEN THE EMPEROR, Francesca",
-   "going": 5
+   "going": 6
   },
   {
    "id": "eventbrite:2000256401743",
@@ -9701,7 +8223,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aslan Venom, _Charmi_, Marcel Bortoni",
-   "going": 23
+   "going": 25
   },
   {
    "id": "resident_advisor:2587812",
@@ -9857,7 +8379,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Onkel Tom, Goa Camino",
-   "going": 9
+   "going": 11
   },
   {
    "id": "eventbrite:1997634721226",
@@ -9994,7 +8516,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vio PRG, Eric D. Clark, Discreet Passion, Lu Klein, JULÉZ, ritz",
-   "going": 18
+   "going": 19
   },
   {
    "id": "resident_advisor:2577541",
@@ -10014,7 +8536,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Liquid Soul, Act One",
-   "going": 254
+   "going": 257
   },
   {
    "id": "eventbrite:1991500557778",
@@ -10209,7 +8731,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: anahï, Seyde, doob, Janoma",
-   "going": 23
+   "going": 24
   },
   {
    "id": "resident_advisor:2610030",
@@ -10229,7 +8751,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Kev Koko, Penglord, DJ KILLING, Hara Katsiki",
-   "going": 193
+   "going": 206
   },
   {
    "id": "eventbrite:2004642758454",
@@ -10268,7 +8790,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Camion Bazar, Fireground, Handmade, Karina Schneider, Marc Schneider, Nicole.",
-   "going": 704
+   "going": 722
   },
   {
    "id": "resident_advisor:2596373",
@@ -10329,7 +8851,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Daora, Lewii (2), Texo, XLYV, Støffwechsel, Kotti D'Azur",
-   "going": 251
+   "going": 254
   },
   {
    "id": "resident_advisor:2595841",
@@ -10349,7 +8871,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 10
+   "going": 12
   },
   {
    "id": "resident_advisor:2546650",
@@ -10369,7 +8891,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Christopher King, Ocean (6)",
-   "going": 52
+   "going": 53
   },
   {
    "id": "eventbrite:2004841115746",
@@ -10472,7 +8994,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aaron Hibell, Dominik Eulberg, Einmusik, Teenage Mutants, Prismode, Solvane",
-   "going": 388
+   "going": 396
   },
   {
    "id": "resident_advisor:2588039",
@@ -10492,7 +9014,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ana Molina, Black Loops, Blame Anthony, Butterhands, André Dancekowski, Giammarco Orsini",
-   "going": 769
+   "going": 779
   },
   {
    "id": "resident_advisor:2606412",
@@ -10532,7 +9054,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: An On Bast, Britta Arnold, Cici, David Dorad, Electrosexual, Esther Silex",
-   "going": 796,
+   "going": 810,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10562,7 +9084,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 120
+   "going": 123
   },
   {
    "id": "resident_advisor:2599366",
@@ -10582,7 +9104,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ayham, BENZA, D.E.S Fr, DJ SKIN, Equus Belli, K-H1",
-   "going": 984,
+   "going": 987,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10655,7 +9177,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: NONTOX Rabbits, Maschine, NIKO INCRAVALLE, Tom Marten, Ronny Luft, Kaminka Merel",
-   "going": 74
+   "going": 76
   },
   {
    "id": "luma:evt-Yc8WmQYlpWxisQm",
@@ -10693,7 +9215,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hitomi (DE), Richii, Hara Katsiki, Paty Vapor",
-   "going": 40
+   "going": 42
   },
   {
    "id": "resident_advisor:2522767",
@@ -10713,7 +9235,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adam Cooke, AGY3NA, Akollor, Cheriii, Flemish.Fetish, Costanza",
-   "going": 783,
+   "going": 793,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10763,7 +9285,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AGILY, Amy Dabbs, AAMIROO, Aalia Iraki, alizé.e, ATTA",
-   "going": 1056,
+   "going": 1083,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10793,7 +9315,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Jakob Sister, Atreo, Sabu!, RaverPik",
-   "going": 112
+   "going": 115
   },
   {
    "id": "resident_advisor:2584304",
@@ -10813,7 +9335,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: HiHat, DJ Fucks Himself, Brauer, Katta Lana, Pavelo Promillo, YASO",
-   "going": 112
+   "going": 118
   },
   {
    "id": "resident_advisor:2609803",
@@ -10833,7 +9355,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stefan Muchte, Karsten Schmidt",
-   "going": 9
+   "going": 10
   },
   {
    "id": "resident_advisor:2612912",
@@ -10893,7 +9415,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Nikklaas, Better Call Paul, Pepi Soljanka, Walodja, dj_kareless",
-   "going": 41
+   "going": 43
   },
   {
    "id": "resident_advisor:2607547",
@@ -10953,7 +9475,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jana Woodstock, Onleash, XZ5000, Anthracene, Nyennea, Seviliya",
-   "going": 399
+   "going": 400
   },
   {
    "id": "resident_advisor:2517950",
@@ -10973,7 +9495,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: auto_timer, JCVS, Kontronatura, Meg10, N3LYSTAR, SILVASURFER",
-   "going": 298
+   "going": 303
   },
   {
    "id": "resident_advisor:2544818",
@@ -10993,7 +9515,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: a:tok, STASIC, Alex.Do, Bailey Ibbs, Daisy Weweh, Dea (6)",
-   "going": 512,
+   "going": 519,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11043,7 +9565,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Otto Forda, CEEE, Kijara, Danny Subsonic",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2613503",
@@ -11170,7 +9692,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: D. Tiffany, Jerome Hill, Rhyw, Viénce",
-   "going": 112
+   "going": 115
   },
   {
    "id": "resident_advisor:2480820",
@@ -11190,7 +9712,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2THEMAX, KEMIK, ADAM MUNNINGS, DJ Petite, ALP (DE), Khloe",
-   "going": 1379,
+   "going": 1383,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11216,7 +9738,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adiel, Akua, Alarico, AMORAL, Daria Kolosova, Disguised",
-   "going": 4399,
+   "going": 4430,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11250,7 +9772,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: rubi*, Phill Prince, Inga, Tripmastaz, SaPu, Ana Molina",
-   "going": 20,
+   "going": 22,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11364,7 +9886,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: abs8lute, Amanda Mussi, BLANKA, Chami, Fiedel, Kangding Ray",
-   "going": 372,
+   "going": 376,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11390,7 +9912,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Andreas Rauscher, Bee Lincoln, Bonnie Ford, Bora, Click | Click, Coco",
-   "going": 229,
+   "going": 234,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -11401,23 +9923,22 @@
   {
    "id": "resident_advisor:2613675",
    "source": "resident_advisor",
-   "title": "WE ARE BERLIN - COMMUNITY AFTER-SHOW PARTY - 2026/2027",
+   "title": "WE ARE BERLIN - DAS SIGNAL - AFTER-SHOW PARTY - 2026/2027",
    "start": "2027-01-01T02:00",
    "end": "2027-01-01T18:00",
    "allDay": false,
-   "venue": "TBA",
+   "venue": "Rollberg26",
    "address": "",
    "url": "https://ra.co/events/2613675",
    "image": "",
    "categories": [
     "nightlife",
     "music",
-    "social",
     "stage"
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: C.love, DJ Emerson, Felix Reichelt, Sika Akis, Talisman, Telicho",
+   "description": "Line-up: C.love, DJ Emerson, Felix Reichelt, Sika Akis, Talisman, Dr Hobbs",
    "going": 4
   },
   {
@@ -11774,7 +10295,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Arno aka Einzelkind, Cesar Merveille, Topper, Clovis",
-   "going": 20
+   "going": 21
   },
   {
    "id": "resident_advisor:2611634",
@@ -11794,7 +10315,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jay Duncan, Lowtec, Kassem Mosse, Nikita T, nadia (npc), Tina (DE)",
-   "going": 33
+   "going": 34
   },
   {
    "id": "kulturdaten:E_92ZPW13NCLFB",
@@ -11956,11 +10477,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_K5LTWWJX4X8H",
+   "id": "kulturdaten:E_GJQNE927JWEP",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2027-01-01T11:00",
-   "end": "2027-01-01T18:00",
+   "end": "2027-01-01T17:00",
    "allDay": false,
    "venue": "Museum Lichtenberg im Stadthaus",
    "address": "Türrschmidtstr. 24, 10317",
@@ -11971,7 +10492,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
+   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -12151,7 +10672,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 131bpm, Aaron Blau, ADAM MUNNINGS, Aldonna, Andre Zimmer, Andrea Armenti",
-   "going": 3109,
+   "going": 3142,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -12331,7 +10852,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Audrey Danza, Kasper Marott, Bitter Babe, Ekkel, Marius Bø, Lola Haro",
-   "going": 1042,
+   "going": 1050,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -12396,7 +10917,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Barbara Preisinger, Dorian Paic, Federico Molinari, Ricardo Villalobos, Richard Akingbehin, SOLANA",
-   "going": 901
+   "going": 912
   },
   {
    "id": "resident_advisor:2589190",
@@ -12516,7 +11037,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Amowia, Bella Sarris, Disk Cartel, DJ Petite, Julie Desire, Mika.",
-   "going": 247
+   "going": 250
   },
   {
    "id": "resident_advisor:2595965",
@@ -12536,7 +11057,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Karim Alkhayat, MEEMA, vom Feisten, Annie O, Jaycap, Mømentum",
-   "going": 562
+   "going": 570
   },
   {
    "id": "resident_advisor:2587260",
@@ -12556,7 +11077,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2608502",
@@ -12616,7 +11137,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Exaltics, heimelektronik, Yoshi (DE), Alessandro Adriani, Giulia",
-   "going": 27
+   "going": 28
   },
   {
    "id": "resident_advisor:2613648",
@@ -12636,7 +11157,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Upzet",
-   "going": 67
+   "going": 68
   },
   {
    "id": "resident_advisor:2604706",
@@ -12656,7 +11177,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 78
+   "going": 79
   },
   {
    "id": "resident_advisor:2613677",
@@ -12696,7 +11217,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Justine Perry, Lemarie, Paula Koski, Red Rooms, SXCL, Valeria",
-   "going": 79
+   "going": 84
   },
   {
    "id": "kulturdaten:E_GG5PCR4ZR6QL",
@@ -12778,6 +11299,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_QF7HZ1ACWND6",
+   "source": "kulturdaten",
+   "title": "Ausstellung: \"Wir Marzahner - Eine fotografische Liebeserklärung\" von Asger Hunov",
+   "start": "2027-01-02T10:00",
+   "end": "2027-01-02T14:00",
+   "allDay": false,
+   "venue": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek",
+   "address": "Marzahner Promenade 52-54, 12679",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Für das Buch hat der Fotograf Asger Hunov über 50 Marzahnerinnen und Marzahner interviewt und porträtiert. So entsteht ein positives und lebendiges Bild des oft verkannten Bezirks. In außergewöhnlichen Fotos und kurzen Texten berichtet das Buch über verschiedenste Menschen und…",
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
    "id": "kulturdaten:E_8ARECB4HZWKG",
    "source": "kulturdaten",
    "title": "Citadel Spandau - five museums 365 days open",
@@ -12819,13 +11359,7 @@
    "free": true,
    "price": "",
    "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
-   "area": "Spandau",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_6WWX66YKJPXL",
@@ -12845,6 +11379,46 @@
    "price": "",
    "description": "Ob Arzttermin, Behördenvorgang, einrichten einer E-Mail-Adresse oder auch die digitale Eintrittskarte, wir zeigen Ihnen wie es geht! Kommen Sie und fragen uns, bringen Sie Ihr Gerät mit oder schauen Sie mit uns in unsere Computer.",
    "area": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "kulturdaten:E_NKPKAX9XJ7DB",
+   "source": "kulturdaten",
+   "title": "DISSOLUTIONS—Julius Pristauz",
+   "start": "2027-01-02T10:00",
+   "end": "2027-01-02T18:00",
+   "allDay": false,
+   "venue": "Kunst Raum Mitte",
+   "address": "Auguststraße 21, 10117",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Ausstellung von Julius Pristauz verbindet körperliche und räumliche Erfahrung mit konkreten gesellschaftlichen Realitäten. Sie soll die Besuchenden dazu anregen, sich mit den spürbaren sowie unsichtbaren Dynamiken und Kräften, die sie umgeben, auseinanderzusetzen. Wind wird…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_F5SHBWTEKYYQ",
+   "source": "kulturdaten",
+   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+   "start": "2027-01-02T10:00",
+   "end": "2027-01-02T18:00",
+   "allDay": false,
+   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+   "address": "Britzer Straße 5, 12439",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
+   "area": "Treptow-Köpenick"
   },
   {
    "id": "kulturdaten:E_7JFBE96MWEX2",
@@ -12905,13 +11479,7 @@
    "free": null,
    "price": "",
    "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_627T1CSNKNPM",
@@ -12993,13 +11561,7 @@
    "free": null,
    "price": "",
    "description": "Das PETRI Berlin widmet sich erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische Repliken als materielle…",
-   "area": "Mitte",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_R1E5J694X9JM",
@@ -13061,13 +11623,27 @@
    "free": true,
    "price": "",
    "description": "*Wohnen im Wandel in Prenzlauer Berg* Seit der Friedlichen Revolution 1989 hat sich der Prenzlauer Berg grundlegend verändert. Der Ortsteil steht exemplarisch für viele Entwicklungen und Klischees: Freiräume und Opposition, Kunst und Kreativität, Arbeiterbezirk und…",
-   "area": "Pankow",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_CCPQ5GZJ2859",
+   "source": "kulturdaten",
+   "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+   "start": "2027-01-02T10:00",
+   "end": "2027-01-02T18:00",
+   "allDay": false,
+   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+   "address": "Britzer Straße 5, 12439",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Ausstellung lädt dazu ein, Erinnerung als etwas Persönliches und zugleich Gemeinschaftliches zu entdecken. Am historischen Ort des ehemaligen NS-Zwangsarbeitslagers gibt die Ausstellung Einblicke in die Geschichte des Geländes und die Entwicklung zum heutigen…",
+   "area": "Treptow-Köpenick"
   },
   {
    "id": "kulturdaten:E_DCLQ8FMFY1CE",
@@ -13087,13 +11663,28 @@
    "free": null,
    "price": "",
    "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
-   "area": "Spandau",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_7XBFEJQHC367",
+   "source": "kulturdaten",
+   "title": "„Was?! Haus- und Waldbesetzungen in Spandau?!“",
+   "start": "2027-01-02T10:00",
+   "end": "2027-01-02T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "20.11.2026 – 06.02.2028 Nicht nur in Kreuzberg – auch im eher kleinbürgerlich geprägten Spandau formierte sich in den 1970er und 1980er Jahren eine lebendige Protest{ST}bewegung. Bürger:innen, Jugendliche und Aktivist:innen wehrten sich gegen Umweltzerstörung, umstrittene…",
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_3Y1J6J9SS859",
@@ -13152,7 +11743,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Silent Reading Club",
-   "going": 35
+   "going": 37
   },
   {
    "id": "kulturdaten:E_MJSWS9HFNSZK",
@@ -13566,7 +12157,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 13
+   "going": 14
   },
   {
    "id": "resident_advisor:2616086",
@@ -13857,7 +12448,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Markus Sommer, Elli.on, Klix (DE)",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2608510",
@@ -13934,7 +12525,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Brizze, TEZMA, ELZIRA, dööskopp, Babyboy, LŸRA",
-   "going": 75
+   "going": 77
   },
   {
    "id": "resident_advisor:2604707",
@@ -13974,7 +12565,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Eva Selezneva, Fran LF, Hanna Baertig, Human Resources, Introversion, LAURIX (DE)",
-   "going": 402
+   "going": 405
   },
   {
    "id": "resident_advisor:2569780",
@@ -13994,7 +12585,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: dasstudach, Felix Kröcher, O.B.I. (DE)",
-   "going": 338
+   "going": 340
   },
   {
    "id": "resident_advisor:2590586",
@@ -14034,7 +12625,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bloody Mary, Jonas Xenon, Mareena, Regis, The Lady Machine, Josh Caffé",
-   "going": 78
+   "going": 80
   },
   {
    "id": "resident_advisor:2574690",
@@ -14054,7 +12645,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Altinbas, Amotik, GiGi FM, Phase Fatale, Pink Concrete, Rene Wise",
-   "going": 261,
+   "going": 265,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -14082,27 +12673,6 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
-   "id": "kulturdaten:E_YSFLQTWY35QC",
-   "source": "kulturdaten",
-   "title": "5 neue Ausstellungen .................................... im ZAK - Zentrum für Aktuelle Kunst -",
-   "start": "2027-01-03T10:00",
-   "end": "2027-01-03T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "stage"
-   ],
-   "free": true,
-   "price": "",
-   "description": "19.09.2026 bis 03.01.2027 . *Eröffnung Freitag, 18.09. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführungen: Dr. Ralf Hartmann - Künstlerischer Leiter ZAK Prof. Stefan Koppelkamm und Sophia Pompéry - Kuratoren Mart-Stam-Gesellschaft Ngoi…",
-   "area": "Spandau"
-  },
-  {
    "id": "kulturdaten:E_Y16EF97ZDLTD",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -14119,7 +12689,13 @@
    "free": true,
    "price": "",
    "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
-   "area": "Mitte"
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_39WBN7P2D1RQ",
@@ -14187,25 +12763,6 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_TRQQH9QWPYKD",
-   "source": "kulturdaten",
-   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
-   "start": "2027-01-03T10:00",
-   "end": "2027-01-03T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
-   "area": "Treptow-Köpenick"
-  },
-  {
    "id": "kulturdaten:E_9CX11FW62M4J",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
@@ -14243,7 +12800,13 @@
    "free": true,
    "price": "",
    "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
-   "area": "Steglitz-Zehlendorf"
+   "area": "Steglitz-Zehlendorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_CXBE9W4SDZZZ",
@@ -14264,7 +12827,13 @@
    "free": null,
    "price": "",
    "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau"
+   "area": "Spandau",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_MHGXZ64XF4TL",
@@ -14320,25 +12889,6 @@
    "free": true,
    "price": "",
    "description": "Das Mitte Museum widmet sich in einer Ausstellung der Schriftstellerin und Journalistin Susanne Kerckhoff (1918–1950), einer prägenden Stimme der frühen Nachkriegszeit. Ihr Werk und ihr publizistisches Engagement stehen im Fokus und damit die Frage, wie Sprache und Literatur…"
-  },
-  {
-   "id": "kulturdaten:E_86P872ADX42P",
-   "source": "kulturdaten",
-   "title": "Mascha Kalékos Berlin / Berlins Mascha Kaléko",
-   "start": "2027-01-03T10:00",
-   "end": "2027-01-03T00:00",
-   "allDay": false,
-   "venue": "Stiftung Neue Synagoge Berlin - Centrum Judaicum",
-   "address": "Oranienburger Str. 28/30, 10117",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "eine Ausstellung der Stiftung Neue Synagoge Berlin – Centrum Judaicum *Eine Dichterin, die Berlin nie vergessen konnte. Eine Stadt, die Kaléko bis heute immer wieder neu entdeckt.* Drei Ausstellungskapitel zeichnen die wechselvolle Beziehung zwischen der Lyrikerin und Berlin…",
-   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_FRJHG5FJML48",
@@ -14771,7 +13321,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 16
+   "going": 18
   },
   {
    "id": "kulturdaten:E_X36QZJQ9R3BC",
@@ -15378,7 +13928,7 @@
    "area": "Treptow-Köpenick"
   },
   {
-   "id": "kulturdaten:E_CM2F4QRBC4DN",
+   "id": "kulturdaten:E_LZHJWZ8B2189",
    "source": "kulturdaten",
    "title": "Sprachcafé für Frauen",
    "start": "2027-01-04T13:00",
@@ -16101,7 +14651,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DonTom, Micha Stahl, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 3
+   "going": 5
   },
   {
    "id": "resident_advisor:2615467",
@@ -16121,7 +14671,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Josiane, Koboyo, Leo Roskovec, Linn Elisabet",
-   "going": 3
+   "going": 5
   },
   {
    "id": "kulturdaten:E_52NBKJHA5EN7",
@@ -16505,7 +15055,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_LER36BC2K4X5",
+   "id": "kulturdaten:E_186AFKK9W18D",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-05T10:00",
@@ -16943,7 +15493,7 @@
    "area": "Pankow"
   },
   {
-   "id": "kulturdaten:E_EM9YJ8R43LJK",
+   "id": "kulturdaten:E_2QDAQQKPZ94D",
    "source": "kulturdaten",
    "title": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite!",
    "start": "2027-01-05T12:00",
@@ -17696,7 +16246,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 5
+   "going": 6
   },
   {
    "id": "kulturdaten:E_MR2FNZ8MYNX8",
@@ -17955,7 +16505,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Benjamin Damage, Ultra Instincts, Árni, Berfu",
-   "going": 40
+   "going": 41
   },
   {
    "id": "kulturdaten:E_A12QW4BRD9D8",
@@ -18391,7 +16941,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_E1X96ZRW9BTX",
+   "id": "kulturdaten:E_D7J48HBJ4M28",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-06T10:00",
@@ -19753,7 +18303,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Blame the Booker, DJ.Egoshooter10000, Tom Forelli",
-   "going": 211
+   "going": 216
   },
   {
    "id": "resident_advisor:2581084",
@@ -19793,7 +18343,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Chiral, KaioBarssalos, Maccari, KASSANDRA, Vxlr",
-   "going": 21
+   "going": 22
   },
   {
    "id": "kulturdaten:E_A8F69MMJCSYE",
@@ -21636,7 +20186,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Linh (2), WAN.1, Vanya Velin",
-   "going": 59
+   "going": 60
   },
   {
    "id": "resident_advisor:2608528",
@@ -21676,7 +20226,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bisk, Fabian Fischbach, Marvel Gold",
-   "going": 4
+   "going": 5
   },
   {
    "id": "kulturdaten:E_3P1Q61CW7HJ7",
@@ -21839,13 +20389,7 @@
    "free": true,
    "price": "",
    "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
-   "area": "Mitte",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_MDLHA7ZNNKS4",
@@ -21932,6 +20476,27 @@
    "area": "Lichtenberg"
   },
   {
+   "id": "kulturdaten:E_MA72T1F6C2TZ",
+   "source": "kulturdaten",
+   "title": "DISSOLUTIONS—Julius Pristauz",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T18:00",
+   "allDay": false,
+   "venue": "Kunst Raum Mitte",
+   "address": "Auguststraße 21, 10117",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Ausstellung von Julius Pristauz verbindet körperliche und räumliche Erfahrung mit konkreten gesellschaftlichen Realitäten. Sie soll die Besuchenden dazu anregen, sich mit den spürbaren sowie unsichtbaren Dynamiken und Kräften, die sie umgeben, auseinanderzusetzen. Wind wird…",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_ADDSLWNAJMRS",
    "source": "kulturdaten",
    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
@@ -21967,13 +20532,7 @@
    "free": true,
    "price": "",
    "description": "15.11.2026 - 29.01.2027 Malerei Grafik Objekte Vernissage Sonntag,15.11.2026, 18 Uhr",
-   "area": "Marzahn-Hellersdorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Marzahn-Hellersdorf"
   },
   {
    "id": "kulturdaten:E_2738CCDHK8AC",
@@ -21993,16 +20552,10 @@
    "free": true,
    "price": "",
    "description": "*Eine Bibliothekseinführung für Babys und ihre Familien* *Alter:* 1-2 Jahren *Wann:* freitags um 10:00 Uhr (45 Minuten) Hier entdecken die Kleinsten gemeinsam mit ihren Eltern an insgesamt acht Terminen die Kinderbibliothek und ihr vielfältiges Angebot. Wir lesen besondere…",
-   "area": "Mitte",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_R586266SXRG9",
+   "id": "kulturdaten:E_Z6KB859WKGHE",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-08T10:00",
@@ -22019,7 +20572,33 @@
    "free": true,
    "price": "",
    "description": "Seit 25 Jahren bewahrt, erforscht und ver­mittelt das Museum Pankow die Geschichte(n) eines Bezirks, der so viel­fältig ist wie seine Orts­teile. Die Jubi­läums­aus­stellung lädt Sie dazu ein, auf Ent­deckungs­reise zu gehen – zu Projekten, Erinnerungen und Ko­operationen,…",
-   "area": "Pankow"
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_442MNR4R1SWC",
+   "source": "kulturdaten",
+   "title": "Giacometti. Figur. Raum",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T18:00",
+   "allDay": false,
+   "venue": "Gutshaus Steglitz",
+   "address": "Schloßstr. 48, 12165",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_9S2Z8J1632PW",
@@ -22040,13 +20619,7 @@
    "free": null,
    "price": "",
    "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_8EW7W1D7QN7Z",
@@ -22086,6 +20659,24 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_DPFLB3WWN1HB",
+   "source": "kulturdaten",
+   "title": "Lang ist es nicht her. Und jetzt ist es soweit – Susanne Kerckhoff",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T18:00",
+   "allDay": false,
+   "venue": "Mitte Museum",
+   "address": "Pankstraße 47, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Das Mitte Museum widmet sich in einer Ausstellung der Schriftstellerin und Journalistin Susanne Kerckhoff (1918–1950), einer prägenden Stimme der frühen Nachkriegszeit. Ihr Werk und ihr publizistisches Engagement stehen im Fokus und damit die Frage, wie Sprache und Literatur…"
+  },
+  {
    "id": "kulturdaten:E_LBBMH81629AE",
    "source": "kulturdaten",
    "title": "Mascha Kalékos Berlin / Berlins Mascha Kaléko",
@@ -22105,7 +20696,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_1RK25728P59H",
+   "id": "kulturdaten:E_25TFLJZFPQHF",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-08T10:00",
@@ -22152,13 +20743,29 @@
    "free": true,
    "price": "",
    "description": "Deutschland 2024, Regie + Drehbuch: Sarah Neumann Filmwissenschaftlerin Irina Vogt präsentiert eine Geschichte zu den lebensgefährlichen Fluchtversuchen über die Ostsee in der DDR im Sommer 1989 (Filmfestival Max Ophüls Preis). Mit anschließendem Gespräch mit einem*r der…",
-   "area": "Lichtenberg",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_LBPQ6SSA6FRE",
+   "source": "kulturdaten",
+   "title": "Vitalii Shupliak - THRESHOLDS",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T18:00",
+   "allDay": false,
+   "venue": "Gotisches Haus",
+   "address": "Breite Str. 32, 13597",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "nightlife",
+    "stage"
+   ],
+   "free": true,
+   "price": "",
+   "description": "29. 10. - 23. 12. 2026 . *Eröffnung Mittwoch 28. 10. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführung: Dr. Jens-Ole Rey - Künstlerischer Leiter Gotisches Haus . Was geschieht an einer Schwelle – zwischen Innen und Außen, Sichtbarem und…",
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_RHZZDD9J9R5Z",
@@ -22202,6 +20809,26 @@
    "area": "Treptow-Köpenick"
   },
   {
+   "id": "kulturdaten:E_8BRXSF8FWMSA",
+   "source": "kulturdaten",
+   "title": "ZEITSPRUNG - Beats & Moves",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T18:00",
+   "allDay": false,
+   "venue": "Mitte Museum",
+   "address": "Pankstraße 47, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "music",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "*Erzähl Deine Geschichte mit den Berliner Briefen. Eine Ausstellung von Jugendlichen im Mitte Museum* Wie lässt sich Geschichte aus der eigenen Perspektive befragen? ZEITSPRUNG nimmt den Briefroman „Berliner Briefe“ von Susanne Kerckhoff als Ausgangspunkt, damit Jugendliche…"
+  },
+  {
    "id": "kulturdaten:E_DL3A5R1RYSRB",
    "source": "kulturdaten",
    "title": "ZUM WOHL? Der Spandauer Marineverein 1890 e. V. und der Kolonialismus",
@@ -22219,6 +20846,27 @@
    "free": null,
    "price": "",
    "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_RP2T7C63PEPF",
+   "source": "kulturdaten",
+   "title": "„Was?! Haus- und Waldbesetzungen in Spandau?!“",
+   "start": "2027-01-08T10:00",
+   "end": "2027-01-08T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "20.11.2026 – 06.02.2028 Nicht nur in Kreuzberg – auch im eher kleinbürgerlich geprägten Spandau formierte sich in den 1970er und 1980er Jahren eine lebendige Protest{ST}bewegung. Bürger:innen, Jugendliche und Aktivist:innen wehrten sich gegen Umweltzerstörung, umstrittene…",
    "area": "Spandau"
   },
   {
@@ -23619,7 +22267,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Do you know Juno, Triqi, Jana Falcon, LNS",
-   "going": 25
+   "going": 26
   },
   {
    "id": "resident_advisor:2607495",
@@ -23639,7 +22287,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alfalfa (2), V.Dietz, Larisaa, Juan Diego Drouet",
-   "going": 4
+   "going": 5
   },
   {
    "id": "resident_advisor:2602954",
@@ -23680,7 +22328,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Monty, Fran-Cee",
-   "going": 31
+   "going": 32
   },
   {
    "id": "resident_advisor:2612745",
@@ -23778,7 +22426,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Tallboy, DJ Henk, Arman John, 5euroGoldi, 4NOUK, jeanska",
-   "going": 281
+   "going": 448
   },
   {
    "id": "resident_advisor:2605063",
@@ -23798,7 +22446,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alejandro (2), Keyklau, Part Time Killer, ROW1",
-   "going": 47
+   "going": 48
   },
   {
    "id": "eventbrite:2005093492612",
@@ -23837,7 +22485,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 375
+   "going": 383
   },
   {
    "id": "resident_advisor:2600411",
@@ -23937,7 +22585,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vince Watson, Cleric, Denise Rabe, Erik Jabari, HGR",
-   "going": 31
+   "going": 34
   },
   {
    "id": "resident_advisor:2617185",
@@ -23957,7 +22605,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Emma (8), MØABEAT, Bisk",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2602402",
@@ -23977,7 +22625,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Upzet, IHOPEIEXIST, Ivana",
-   "going": 9
+   "going": 10
   },
   {
    "id": "eventbrite:2005093563825",
@@ -24323,7 +22971,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_DNXRHFQA9JDQ",
+   "id": "kulturdaten:E_W9X5L21TF9X8",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-09T10:00",
@@ -25532,7 +24180,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Klanglos, Mark Dekoda, Danca, Mona Moore, justUS",
-   "going": 39
+   "going": 40
   },
   {
    "id": "resident_advisor:2607107",
@@ -25572,7 +24220,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ana Molina, Chuki Juri, Mati Amoretti, Club Suave, Nacho Carbajal, No Silver Bullet",
-   "going": 5
+   "going": 6
   },
   {
    "id": "resident_advisor:2606924",
@@ -25592,7 +24240,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: NiKi K, I. JORDAN, Kava (GE), Sabine Hoffmann, Tinko, Carluschka",
-   "going": 23
+   "going": 24
   },
   {
    "id": "resident_advisor:2606818",
@@ -25749,7 +24397,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stinny Stone, CLTX, Lmlø, Slim Soledad, Cobb Douglas, KLING&KLANG",
-   "going": 37
+   "going": 41
   },
   {
    "id": "resident_advisor:2609224",
@@ -25809,7 +24457,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Milk N Coffee, Somaphon, Mijk van Dijk, NIKO INCRAVALLE, Chaos Techno.Berlin, Sika Akis",
-   "going": 2
+   "going": 4
   },
   {
    "id": "resident_advisor:2600419",
@@ -25889,7 +24537,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Casual Treatment, DJ Bone, Mischa (2), Mohajer, Kat Davids, Shira Kela",
-   "going": 17
+   "going": 18
   },
   {
    "id": "resident_advisor:2529615",
@@ -25929,7 +24577,13 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adlas, Connor Wall, Danya (DE), Juri Heidemann, Laura van Hal, Nørbak",
-   "going": 63
+   "going": 64,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2601423"
+    }
+   ]
   },
   {
    "id": "resident_advisor:2605065",
@@ -25949,7 +24603,13 @@
    "free": null,
    "price": "",
    "description": "Line-up: ASEC, HAMY, Hemka, Ina Kacz, Marcel Fengler, P.E.A.R.L.",
-   "going": 40
+   "going": 42,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2605065"
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_PW8Z1M3SLGHL",
@@ -26591,6 +25251,26 @@
    "area": "Mitte"
   },
   {
+   "id": "resident_advisor:2617022",
+   "source": "resident_advisor",
+   "title": "Swap Society Berlin: Swap Market",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T16:00",
+   "allDay": false,
+   "venue": "Wühlisch 40",
+   "address": "",
+   "url": "https://ra.co/events/2617022",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "",
+   "going": 2
+  },
+  {
    "id": "luma:evt-meB31k3YRsuWAGj",
    "source": "luma",
    "title": "Queer Volleyball Club",
@@ -26608,6 +25288,26 @@
    "price": "from 15 EUR",
    "description": "Hosted by Queer Running Club Berlin",
    "going": 19
+  },
+  {
+   "id": "resident_advisor:2612531",
+   "source": "resident_advisor",
+   "title": "Teshi's Fine Hour: Electronic Music from the GDR 1981-1989 with Florian Sievers",
+   "start": "2027-01-10T16:00",
+   "end": "2027-01-10T18:00",
+   "allDay": false,
+   "venue": "MaHalla",
+   "address": "",
+   "url": "https://ra.co/events/2612531",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "",
+   "going": 10
   },
   {
    "id": "kulturdaten:E_61E7XDB7K4Y6",
@@ -26628,6 +25328,27 @@
    "price": "",
    "description": "Das neue Jahr beginnt mit einem musikalischen Höhepunkt: Zum dritten Mal lädt die Musikschule City West am Sonntag, den 10. Januar 2027 um 17 Uhr zu einem Neujahrskonzert in den historischen Trausaal des Rathauses Schmargendorf ein. In dem besonders stimmungsvollen Ambiente des…",
    "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "resident_advisor:2609081",
+   "source": "resident_advisor",
+   "title": "Beate Barfuß /// Afterhour Sounds Showcase",
+   "start": "2027-01-10T17:00",
+   "end": "2027-01-11T04:00",
+   "allDay": false,
+   "venue": "Beate Uwe",
+   "address": "",
+   "url": "https://ra.co/events/2609081",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music",
+    "stage"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Francesca, arkadiusz.official, Maria Theresia von Eberg, Habikat",
+   "going": 4
   },
   {
    "id": "kulturdaten:E_LD48YWAT3EYG",
@@ -26706,6 +25427,26 @@
    "area": "Spandau"
   },
   {
+   "id": "resident_advisor:2542101",
+   "source": "resident_advisor",
+   "title": "U10247: Marshmallow Beach (feat maniac&me & Roy Mansur) !FREE ENTRY",
+   "start": "2027-01-10T18:00",
+   "end": "2027-01-11T03:00",
+   "allDay": false,
+   "venue": "Minimal Bar",
+   "address": "",
+   "url": "https://ra.co/events/2542101",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: maniac&me, Roy Mansur",
+   "going": 31
+  },
+  {
    "id": "kulturdaten:E_JG8Z3QZYANJS",
    "source": "kulturdaten",
    "title": "POETRY SLAM",
@@ -26761,6 +25502,26 @@
    "price": "",
    "description": "Basierend auf wahren Begeben&shy;heiten: Der Tenor ist aus&shy;gefallen, deshalb muss der Regie­assistent kurz­&shy;fristig die Rolle des „Siegfried“ in Richard Wagners Oper über­&shy;nehmen. Hin und her&shy;ge&shy;rissen zwischen Political Correct­ness und persön­&shy;licher…",
    "area": "Pankow"
+  },
+  {
+   "id": "resident_advisor:2600875",
+   "source": "resident_advisor",
+   "title": "wieder: BOILER ROOM SETUP + MARKETPLACE",
+   "start": "2027-01-10T23:00",
+   "end": "2027-01-11T06:00",
+   "allDay": false,
+   "venue": "Lokschuppen Berlin",
+   "address": "",
+   "url": "https://ra.co/events/2600875",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "",
+   "going": 10
   },
   {
    "id": "kulturdaten:E_EF886QWGJTBY",
@@ -28281,7 +27042,7 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
-   "id": "kulturdaten:E_YHSL3JQMYNQG",
+   "id": "kulturdaten:E_848PR6Y215X3",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-12T10:00",
@@ -28422,7 +27183,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_S9QRK73TSQBY",
+   "id": "kulturdaten:E_18N9PFT88KKL",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-12T10:00",
@@ -28843,7 +27604,7 @@
    "area": "Pankow"
   },
   {
-   "id": "kulturdaten:E_ZN3BZ3B1BAAC",
+   "id": "kulturdaten:E_7MWG24F4S5JW",
    "source": "kulturdaten",
    "title": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite!",
    "start": "2027-01-12T12:00",
@@ -30117,7 +28878,7 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
-   "id": "kulturdaten:E_Z3KTJ1C62SC1",
+   "id": "kulturdaten:E_CFJD6YFGQ298",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-13T10:00",
@@ -30258,7 +29019,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_9RJCKX2ZJL3Q",
+   "id": "kulturdaten:E_97MXAA64E26G",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-13T10:00",
@@ -32137,7 +30898,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_7GPBPTHDXBLE",
+   "id": "kulturdaten:E_9P275F5FBM82",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-14T10:00",
@@ -33733,7 +32494,7 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
-   "id": "kulturdaten:E_GFZ5NFM38P9R",
+   "id": "kulturdaten:E_59P5H6SWEGQA",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-15T10:00",
@@ -35218,7 +33979,7 @@
    "area": "Treptow-Köpenick"
   },
   {
-   "id": "kulturdaten:E_HSYH3S6HJZTR",
+   "id": "kulturdaten:E_T8ESP4Q7X88T",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-16T10:00",
@@ -39007,7 +37768,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_23MME5QAY34P",
+   "id": "kulturdaten:E_PG344NWFBG5L",
    "source": "kulturdaten",
    "title": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite!",
    "start": "2027-01-19T12:00",
@@ -39609,13 +38370,7 @@
    "free": true,
    "price": "",
    "description": "Wir werden aus Altpapier neue Formen modellieren und darauf Kresse wachsen lassen. Bringt gerne euer Altpapier von zu Hause und eine Unterlage für den Transport eures Kresseobjekts mit. Natürlich bekommt ihr sonst auch alle Materialien von uns gestellt. Zusätzlich bekommt ihr…",
-   "area": "Mitte",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_EMAGQBQYQQBW",
@@ -46880,14 +45635,14 @@
    "area": "Neukölln"
   },
   {
-   "id": "kulturdaten:E_RFNZG7WJXEAF",
+   "id": "kulturdaten:E_A4DTYQTX7AP1",
    "source": "kulturdaten",
    "title": "Digital-Zebra",
    "start": "2027-01-25T11:00",
-   "end": "2027-01-25T13:00",
+   "end": "2027-01-25T15:00",
    "allDay": false,
-   "venue": "Helene-Nathan-Bibliothek",
-   "address": "Karl-Marx-Straße 66, 12043",
+   "venue": "Gertrud-Junge-Bibliothek",
+   "address": "Bat-Yam-Platz 1, 12353",
    "url": "",
    "image": "",
    "categories": [
@@ -46895,7 +45650,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Wir Digital-Lots:innen der Neuköllner Bibliotheken unterstützen Sie gerne ohne Voranmeldung und kostenfrei. Unsere Servicezeiten: Montag 11-13 Uhr Dienstag 11-13 Uhr und 15-19…",
+   "description": "Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Wir Digital-Lots:innen der Neuköllner Bibliotheken unterstützen Sie gerne ohne Voranmeldung und kostenfrei. Unsere Servicezeiten: Montag 11-15 Uhr Mittwoch 13-19 Uhr Freitag…",
    "area": "Neukölln",
    "alsoOn": [
     {
@@ -47100,6 +45855,25 @@
    ]
   },
   {
+   "id": "kulturdaten:E_RM735WF4LA4P",
+   "source": "kulturdaten",
+   "title": "Berufliche Beratung",
+   "start": "2027-01-25T15:00",
+   "end": "2027-01-25T18:30",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der FVAJ e.V. bietet individuelle Beratung zur Ausbildungs- und Praktikumssuche und zur Erstellung von Bewerbungsunterlagen an. Kostenlos und ohne Termin.",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_H3BQQ5J5ERFE",
    "source": "kulturdaten",
    "title": "Berufsberatung",
@@ -47155,13 +45929,7 @@
    "free": true,
    "price": "",
    "description": "Die digitale Welt bietet viele Möglichkeiten, kann aber manchmal unübersichtlich wirken. Genau hier setzt das berlinweite Projekt DIGITAL-ZEBRA an: speziell geschultes Bibliothekspersonal – unsere Digital-Lots:innen – unterstützen Sie dabei, sich in der digitalen Welt…",
-   "area": "Marzahn-Hellersdorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Marzahn-Hellersdorf"
   },
   {
    "id": "kulturdaten:E_EXFZTWYPZQLL",
@@ -47393,7 +46161,7 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_MTGGG8THCC1P",
+   "id": "kulturdaten:E_P5B9AXESTHE6",
    "source": "kulturdaten",
    "title": "Vorlesen und Erzählen mit ehrenamtlichen Vorleser_innen in der Philipp-Schaeffer-Bibliothek",
    "start": "2027-01-25T17:00",
@@ -47549,6 +46317,1552 @@
    "free": null,
    "price": "",
    "description": "Lesen, Zuhören, Diskutieren unveröffentlichter Texte: Das Autorenforum ist eine der ersten Lesebühnen Berlins. Schwartzsche Villa, Großer Salon Veranstalter: Autorenforum Berlin e. V. Eintritt frei Infos: kontakt@autorenforum-berlin.de www.autorenforum-berlin.de"
+  },
+  {
+   "id": "kulturdaten:E_B16FG8QMFHNY",
+   "source": "kulturdaten",
+   "title": "Ausstellung: Berliner zeitgenössische Studiofotografie",
+   "start": "2027-01-26T00:00",
+   "end": "2027-01-26T00:00",
+   "allDay": true,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Diese Ausstellung widmet sich der facettenreichen Welt der modernen Studiofotografie und bringt eine dynamische Gruppe von erfahrenen Fotografinnen und Fotografen mit langjähriger Praxis zusammen, die in Berlin leben und arbeiten. Im Mittelpunkt steht die künstlerische…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_CAK1NETS4DXT",
+   "source": "kulturdaten",
+   "title": "Hochzeiten aus den Familienalben",
+   "start": "2027-01-26T00:00",
+   "end": "2027-01-26T00:00",
+   "allDay": true,
+   "venue": "Stadtteilzentrum Kaulsdorf",
+   "address": "Brodauer Straße 27-29, 12621",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Hochzeiten aus den Familienalben Eine Nachbarschaft sammelt Erinnerungen Im Stadtteilzentrum Kaulsdorf entsteht eine Ausstellung, die private Erinnerungen sichtbar machen und die Geschichte des Stadtteils lebendig werden lassen soll. Unter dem geplanten Titel „Hochzeiten aus…",
+   "area": "Marzahn-Hellersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_BWMLAZ2TWLQZ",
+   "source": "kulturdaten",
+   "title": "Schinkels Bauakademie: Alles noch da?!",
+   "start": "2027-01-26T09:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "PETRI Berlin",
+   "address": "Kleine Gertraudenstraße 8, 10178",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Das PETRI Berlin widmet sich erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische Repliken als materielle…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_YKXH19BPBSGX",
+   "source": "kulturdaten",
+   "title": "Sonderausstellung \"Schinkels Bauakademie: Alles noch da?!\"",
+   "start": "2027-01-26T09:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "PETRI Berlin",
+   "address": "Kleine Gertraudenstraße 8, 10178",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Das PETRI Berlin widmet sich ab dem 11. Dezember 2026 erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_8EZJMPBRFAT5",
+   "source": "kulturdaten",
+   "title": "Ausstellung Furore",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Bärenzwinger",
+   "address": "Im Köllnischen Park, 10179",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_KA5DJFX5D8JR",
+   "source": "kulturdaten",
+   "title": "Ausstellung: „Die Welt des Mikrokosmos – Fantasie erlaubt“ Fotoausstellung von Frank Brückner vom 13.01.2027 bis 27.02.2027",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T19:30",
+   "allDay": false,
+   "venue": "Mark-Twain-Bibliothek / Bezirkszentralbibliothek",
+   "address": "Marzahner Promenade 52-54, 12679",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In der Ausstellung sind Bilder von Zitronensäure, Vitamin C, Weinsäure, Harnstoff, Acetanilid und Phenacetin zu sehen. Verborgenen Welten werden sichtbar gemacht und künstlerisch verfeinert. Lassen Sie Ihrer Fantasie beim Betrachten freien Lauf. Als Gestaltungsmittel, um diese…",
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_8S787DHTSH26",
+   "source": "kulturdaten",
+   "title": "Bücherkiste und Liederreise:Lesung und Musik für Babys und ihre Begleitung",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T10:45",
+   "allDay": false,
+   "venue": "Bibliothek am Wasserturm",
+   "address": "Prenzlauer Allee 227-228, 10405 Berlin",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music",
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Einmal im Monat laden wir *Babys von 0 bis 3 Jahren* in *Begleitung* (Eltern, Großeltern oder Tagespflegepersonen) zu einem besonderen Vormittag in unserer Kinderbibliothek ein. Auf unserem Podest, direkt bei den Bilder- und Pappbüchern, entsteht ein gemütlicher Raum für…",
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_F2EMMB8LSW6D",
+   "source": "kulturdaten",
+   "title": "Citadel Spandau - five museums 365 days open",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social",
+    "music",
+    "nightlife",
+    "talks",
+    "stage"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_2HXF25Q6S95A",
+   "source": "kulturdaten",
+   "title": "DENKMAL UM. georgia Krawiec",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_QZEKALNKQAGP",
+   "source": "kulturdaten",
+   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+   "address": "Britzer Straße 5, 12439",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
+   "area": "Treptow-Köpenick"
+  },
+  {
+   "id": "kulturdaten:E_H919ZS5C1DTL",
+   "source": "kulturdaten",
+   "title": "Ellena Olsen",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "PYRAMIDE Ausstellungszentrum Hellersdorf",
+   "address": "Riesaer Str. 94, 12627",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "15.11.2026 - 29.01.2027 Malerei Grafik Objekte Vernissage Sonntag,15.11.2026, 18 Uhr",
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_MC6FNC4DPK2J",
+   "source": "kulturdaten",
+   "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
+   "address": "Prenzlauer Allee 227/228, 10405",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Seit 25 Jahren bewahrt, erforscht und ver­mittelt das Museum Pankow die Geschichte(n) eines Bezirks, der so viel­fältig ist wie seine Orts­teile. Die Jubi­läums­aus­stellung lädt Sie dazu ein, auf Ent­deckungs­reise zu gehen – zu Projekten, Erinnerungen und Ko­operationen,…",
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_1G6M46QBJJ9G",
+   "source": "kulturdaten",
+   "title": "Giacometti. Figur. Raum",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Gutshaus Steglitz",
+   "address": "Schloßstr. 48, 12165",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_AM6LX1P41HCB",
+   "source": "kulturdaten",
+   "title": "Half Life Chornobyl - Volker Kreidler",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_BXQRACM85ZL4",
+   "source": "kulturdaten",
+   "title": "Isaac Chong Wai & Käthe Kollwitz – Die Mütter",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Schwartzsche Villa",
+   "address": "Grunewaldstraße 55, 12165",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_XXJZ7ANEGKGC",
+   "source": "kulturdaten",
+   "title": "Künstlerisches Forschungsprojekt Sediment",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Bärenzwinger",
+   "address": "Im Köllnischen Park, 10179",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Um einen vertiefenden Blick auf das Jahresthema Heimsuchungen/Hauntings zu richten ist der Künstler Qusay Awad eingeladen ein künstlerisches Forschungsprojekt umzusetzen. Ziel des Projekts ist es im Hinblick auf das kommende Jubiläumsjahr 2027, die zehnjährige…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_GYEA8B9SQE3S",
+   "source": "kulturdaten",
+   "title": "Lang ist es nicht her. Und jetzt ist es soweit – Susanne Kerckhoff",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Mitte Museum",
+   "address": "Pankstraße 47, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Das Mitte Museum widmet sich in einer Ausstellung der Schriftstellerin und Journalistin Susanne Kerckhoff (1918–1950), einer prägenden Stimme der frühen Nachkriegszeit. Ihr Werk und ihr publizistisches Engagement stehen im Fokus und damit die Frage, wie Sprache und Literatur…"
+  },
+  {
+   "id": "kulturdaten:E_WMY7HLPWN7NB",
+   "source": "kulturdaten",
+   "title": "Mascha Kalékos Berlin / Berlins Mascha Kaléko",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Stiftung Neue Synagoge Berlin - Centrum Judaicum",
+   "address": "Oranienburger Str. 28/30, 10117",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": null,
+   "price": "",
+   "description": "eine Ausstellung der Stiftung Neue Synagoge Berlin – Centrum Judaicum *Eine Dichterin, die Berlin nie vergessen konnte. Eine Stadt, die Kaléko bis heute immer wieder neu entdeckt.* Drei Ausstellungskapitel zeichnen die wechselvolle Beziehung zwischen der Lyrikerin und Berlin…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_77RA2S1BLBXE",
+   "source": "kulturdaten",
+   "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
+   "address": "Prenzlauer Allee 227/228, 10405",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "*Sonderausstellung vom 10.09.2026 bis 28.03.2027* Was bleibt von einem Ort, wenn die Zeit über ihn hinweggeht? Und was verschwindet? In Kooperation mit dem Museum Pankow entwickelt der Fotograf Michael Wesely eine neue Werk­schau seiner Serie »Doubleday«, die sich der…",
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_JRNZZJYEJFCS",
+   "source": "kulturdaten",
+   "title": "Vitalii Shupliak - THRESHOLDS",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Gotisches Haus",
+   "address": "Breite Str. 32, 13597",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "nightlife",
+    "stage"
+   ],
+   "free": true,
+   "price": "",
+   "description": "29. 10. - 23. 12. 2026 . *Eröffnung Mittwoch 28. 10. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführung: Dr. Jens-Ole Rey - Künstlerischer Leiter Gotisches Haus . Was geschieht an einer Schwelle – zwischen Innen und Außen, Sichtbarem und…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_MRK599LH992L",
+   "source": "kulturdaten",
+   "title": "Von Häusern und Menschen. Wohnen im Wandel",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
+   "address": "Prenzlauer Allee 227/228, 10405",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "*Wohnen im Wandel in Prenzlauer Berg* Seit der Friedlichen Revolution 1989 hat sich der Prenzlauer Berg grundlegend verändert. Der Ortsteil steht exemplarisch für viele Entwicklungen und Klischees: Freiräume und Opposition, Kunst und Kreativität, Arbeiterbezirk und…",
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_EPLNHFGE8MLJ",
+   "source": "kulturdaten",
+   "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+   "address": "Britzer Straße 5, 12439",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Ausstellung lädt dazu ein, Erinnerung als etwas Persönliches und zugleich Gemeinschaftliches zu entdecken. Am historischen Ort des ehemaligen NS-Zwangsarbeitslagers gibt die Ausstellung Einblicke in die Geschichte des Geländes und die Entwicklung zum heutigen…",
+   "area": "Treptow-Köpenick"
+  },
+  {
+   "id": "kulturdaten:E_296J55P6CEBL",
+   "source": "kulturdaten",
+   "title": "ZEITSPRUNG - Beats & Moves",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Mitte Museum",
+   "address": "Pankstraße 47, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "music",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "*Erzähl Deine Geschichte mit den Berliner Briefen. Eine Ausstellung von Jugendlichen im Mitte Museum* Wie lässt sich Geschichte aus der eigenen Perspektive befragen? ZEITSPRUNG nimmt den Briefroman „Berliner Briefe“ von Susanne Kerckhoff als Ausgangspunkt, damit Jugendliche…"
+  },
+  {
+   "id": "kulturdaten:E_NHQF8N9A1B89",
+   "source": "kulturdaten",
+   "title": "ZUM WOHL? Der Spandauer Marineverein 1890 e. V. und der Kolonialismus",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_F237DBSF2RHQ",
+   "source": "kulturdaten",
+   "title": "»Pankow als Motiv« – Max Skladanowsky – Filmpionier und Fotograf",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Museum Pankow, Standort Heynstraße",
+   "address": "Heynstraße 8, 13187",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In einer Wieder­aufnahme zeigt das Museum Pankow die Aus­stellung „Pankow als Motiv. Max Skladanowsky – Film­pionier und Fotograf“, die dem weniger bekannten foto­grafischen Werk des berühmten Kino­pioniers gewidmet ist. Die Präsen­tation orientiert sich an der Aus­stellung,…",
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_XPNPTYWR83K6",
+   "source": "kulturdaten",
+   "title": "„Was?! Haus- und Waldbesetzungen in Spandau?!“",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "20.11.2026 – 06.02.2028 Nicht nur in Kreuzberg – auch im eher kleinbürgerlich geprägten Spandau formierte sich in den 1970er und 1980er Jahren eine lebendige Protest{ST}bewegung. Bürger:innen, Jugendliche und Aktivist:innen wehrten sich gegen Umweltzerstörung, umstrittene…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_HG89J721XQ5P",
+   "source": "kulturdaten",
+   "title": "Job-Café",
+   "start": "2027-01-26T10:30",
+   "end": "2027-01-26T12:00",
+   "allDay": false,
+   "venue": "Gemeinschaftshaus Gropiusstadt",
+   "address": "Bat-Yam-Platz 1, 12353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Kiezakademie Neukölln ist mit der Jobberatung jeden Dienstag von 10:30 bis 12:00 Uhr im zentralen Beratungsraum des Gemeinschaftshauses Gropiusstadt. Mit Ute Großmann können Beratungstermine für alle persönlichen Fragen zu Beruf, Fortbildung und Jobsuche verabredet werden.…",
+   "area": "Neukölln"
+  },
+  {
+   "id": "kulturdaten:E_L5GXN3P9ZK13",
+   "source": "kulturdaten",
+   "title": "\"Klingel bei Anna\" - Ausstellung 100 Jahre queeres Leben in Lichtenberg",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Museum Lichtenberg im Stadthaus",
+   "address": "Türrschmidtstr. 24, 10317",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Erstmals widmet sich eine umfassende Ausstellung der Geschichte und Gegenwart queeren Lebens im Bezirk. Sie macht bislang wenig bekannte Biografien, Orte und Lebenswelten sichtbar. Lichtenberg wird bislang nur selten mit queeren Lebenswelten in Verbindung gebracht. Während…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_SW8TMGS5BCDQ",
+   "source": "kulturdaten",
+   "title": "Ausstellung: \"Aufbruch\" – Interpretationen der „Dienstagsmaler:innen“",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T15:00",
+   "allDay": false,
+   "venue": "Mittelpunktbibliothek Ehm Welk",
+   "address": "Alte Hellersdorfer Straße 125, 12629",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Ausstellung *„Aufbruch“* zeigt die Arbeiten von Teilnehmer:innen des Kurses „Dienstagsmaler:innen“ unter der Leitung der Künstlerin Anna Görner. Alle Teilnehmenden haben sich mit unterschiedlichen Aspekten des Themas auseinandergesetzt und den eigenen „Aufbruch“ sowohl…",
+   "area": "Marzahn-Hellersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_MCXXBXSEQS3F",
+   "source": "kulturdaten",
+   "title": "Ausstellung: \"Den Tönen auf der Spur\"",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T20:00",
+   "allDay": false,
+   "venue": "Helene-Nathan-Bibliothek",
+   "address": "Karl-Marx-Straße 66, 12043",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "social",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der Berliner Konzertsaxophonist *Detlef Bensmann* ist international als Solist, Kammermusiker und Dozent geschätzt. Seit 20 Jahren konzipiert und realisiert er mit Orchestern und kleineren Ensembles Familien- und Kinderkonzerte. Bei einem Konzert im Kulturstall Schloss Britz…",
+   "area": "Neukölln"
+  },
+  {
+   "id": "kulturdaten:E_Z92K9PG5MKYL",
+   "source": "kulturdaten",
+   "title": "Das »Digital-Zebra« - Die öffentliche Digital-Beratung",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T13:00",
+   "allDay": false,
+   "venue": "Kurt-Tucholsky-Bibliothek",
+   "address": "Rostocker Str. 32b, 10553",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Beratung für alle Menschen. Haben sie Probleme mit einem digitalen Gerät oder möchten Sie etwas im Internet erledigen, aber wissen nicht genau wie es geht? Dann kommen Sie zum Digital-Zebra! Egal ob Arzttermin, Behördenvorgang oder auch die digitale Eintrittskarte, Erstellen…",
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_DGR5KKD6TGTX",
+   "source": "kulturdaten",
+   "title": "Digital-Zebra",
+   "start": "2027-01-26T11:00",
+   "end": "2027-01-26T13:00",
+   "allDay": false,
+   "venue": "Helene-Nathan-Bibliothek",
+   "address": "Karl-Marx-Straße 66, 12043",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Wir Digital-Lots:innen der Neuköllner Bibliotheken unterstützen Sie gerne ohne Voranmeldung und kostenfrei. Unsere Servicezeiten: Montag 11-13 Uhr Dienstag 11-13 Uhr und 15-19…",
+   "area": "Neukölln",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_WQHLL8FXXN3E",
+   "source": "kulturdaten",
+   "title": "27. Außenpolitische Jahrestagung",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T19:30",
+   "allDay": false,
+   "venue": "Heinrich-Böll-Stiftung",
+   "address": "Schumannstr. 8, 10117",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "social",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "…und was, wenn’s gut wird? Sicherheit und Geopolitik der Zukunft gestalten Die Welt verändert sich rasant. Neue Technologien, geopolitische Verschiebungen, eskalierende Konflikte und Kriege, die Klimakrise und zunehmende gesellschaftliche Polarisierung lösen – zu Recht –…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_GP9KB3PT44HJ",
+   "source": "kulturdaten",
+   "title": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite!",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T14:30",
+   "allDay": false,
+   "venue": "Bezirkszentralbibliothek Pablo Neruda",
+   "address": "Frankfurter Allee 14A, 10247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite! Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Unsere Digital-Lotsen unterstützen Sie ohne Voranmeldung und kostenfrei. Zu festen Servicezeiten kann jede*r ohne…",
+   "area": "Friedrichshain-Kreuzberg",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_NZGX9HDEXJGD",
+   "source": "kulturdaten",
+   "title": "E-Book-Reader Sprechstunde",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T16:00",
+   "allDay": false,
+   "venue": "Mittelpunktbibliothek Wilhelm Liebknecht / Namik Kemal",
+   "address": "Adalbertstraße 2, 10999",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Hilfe bei Fragen rund um den Tolino und das Herunterladen von E-Books aus dem VÖBB Dienstag 12-16 Uhr * Bitte vorher anmelden unter 030-5058 5225 oder vor Ort",
+   "area": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "kulturdaten:E_H7XB59T13KGB",
+   "source": "kulturdaten",
+   "title": "Erasmus+-Onlineinfoveranstaltungen zur Antragstellung 2027 - hier: Fragerunde Partnerschaften für Zusammenarbeit",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T13:00",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Mit Erasmus+ können internationale Lernerfahrungen ermöglicht oder die Umsetzung vpn Projekten gemeinsam mit europäischen Partnern Projekte gefördert werden. Das Programm bietet abe noch andere Fördermöglichkeiten in der Berufs- und Erwachsenenbildung. In den…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_KDK9X46XKQXK",
+   "source": "kulturdaten",
+   "title": "Offener Handarbeitstreff",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T14:00",
+   "allDay": false,
+   "venue": "Ingeborg-Bachmann-Bibliothek (Stadtteilbibliothek West)",
+   "address": "Nehringstr. 10, 14059",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dienstags und donnerstags von 12 – 14 Uhr sowie mittwochs von 18-20 Uhr lädt die Ingeborg-Bachmann-Bibliothek zum offenen Handarbeitstreff ein. Ob Stricken, Häkeln, Nähen oder Stricken – hier können alle, die gerne kreativ mit Nadel und Faden arbeiten, gemeinsam an ihren…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_9LLW36FN6MN3",
+   "source": "kulturdaten",
+   "title": "„Bilder des Jahres 2026“ - CCB Fotoclub zeigt fotografische Vielfalt in der Galerie Johannisthal",
+   "start": "2027-01-26T12:00",
+   "end": "2027-01-26T19:00",
+   "allDay": false,
+   "venue": "Galerie Rathaus Johannisthal",
+   "address": "Sterndamm 102, 12487",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der CCB Fotoclub Berlin Treptow lädt zur Vernissage der Jahresausstellung ein. Am Freitag, dem 13. November 2026, um 18:30 Uhr – in der Galerie im Rathaus Johannisthal. Die Fotografien der Clubmitglieder eröffnen vielfältige Perspektiven auf den Alltag, besondere Genussmomente…",
+   "area": "Treptow-Köpenick"
+  },
+  {
+   "id": "kulturdaten:E_MLX8CQEARFZ6",
+   "source": "kulturdaten",
+   "title": "Ausstellungseröffnung Hochdruckgebiet",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Kulturhaus Spandau | Galerie",
+   "address": "Mauerstr. 6, 13597",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "KünstlerInnen aus dem Atelier Tageswerk (Neustrelitz) und der Macherei (Berlin) Hochdruckgebiete verheißen im Sommer sonnige, warme Tage, auf die wir uns freuen. Die Ausstellung Hochdruckgebiet zeigt grafische Arbeiten, überwiegend Hochdrucke wie Holz- und Linolschnitte, aber…",
+   "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_7D5E1GDTR8QE",
+   "source": "kulturdaten",
+   "title": "Digital-Zebra - Wegweiser durch die digitale Welt",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T16:00",
+   "allDay": false,
+   "venue": "Mittelpunktbibliothek Ehm Welk",
+   "address": "Alte Hellersdorfer Straße 125, 12629",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die digitale Welt bietet viele Möglichkeiten, kann aber manchmal unübersichtlich wirken. Genau hier setzt das berlinweite Projekt DIGITAL-ZEBRA an: speziell geschultes Bibliothekspersonal – unsere Digital-Lots:innen – unterstützen Sie dabei, sich in der digitalen Welt…",
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_R9XL276TYTDW",
+   "source": "kulturdaten",
+   "title": "Kinder Kinder",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Kulturküche Bohnsdorf",
+   "address": "Dahmestraße 33, 12526",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Erlebt von den Fotokünstlern Lutz Liebe und Hajo Blank. Lutz Liebe, ein Berliner und von Beruf Elektromonteur, beschäftigt sich seit 1979 mit künstlerischer Fotografie und widmet sich dieser Leidenschaft bis heute. Auf einer Reise nach Conakry faszinierten ihn die dortigen…",
+   "area": "Treptow-Köpenick"
+  },
+  {
+   "id": "kulturdaten:E_W96T23Z7RJEN",
+   "source": "kulturdaten",
+   "title": "Lernwerkstatt Biografisches Schreiben für Senior*innen",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T15:00",
+   "allDay": false,
+   "venue": "Bibliothek Tiergarten-Süd",
+   "address": "Lützowstr. 27, 10785",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Halte deine wertvollen Lebenserinnerungen fest und lerne in unserem wöchentlichen Kurs, wie du deine ganz persönliche Geschichte bewahren kannst. In vertrauter Runde teilen wir Erlebtes und lassen vergangene Momente gemeinsam wieder lebendig werden. Werde Teil dieser Gruppe und…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_4W8KN3W3KEQC",
+   "source": "kulturdaten",
+   "title": "Sprachcafé für Frauen",
+   "start": "2027-01-26T13:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Stadtteilbibliothek Buch",
+   "address": "Wiltbergstraße 19, 13125",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Hier kann jeden Dienstag von 13 bis 15 Uhr in entspannter Atmosphäre bei Keksen und Kaffee Deutsch gelernt werden. Wir spielen die unterschiedlichsten Spiele und unterhalten uns über alles, was uns bewegt. Das Projekt wird in Zusammenarbeit mit Mamis en Movimiento e. V.…",
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_CWM6RRJDFYCC",
+   "source": "kulturdaten",
+   "title": "Mobiles Schreibbüro – Hilfe bei Formularen, Bewerbungen und vielen mehr",
+   "start": "2027-01-26T13:30",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Heinrich-Schulz- Bibliothek",
+   "address": "Otto-Suhr-Allee 98, 10585",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Einmal wöchentlich kommt das Mobile Schreibbüro zu uns ins Haus und bietet Hilfe und Unterstützung bei Anträgen, der Vorbereitung von Amtsgängen und anderen schriftlichen Vorgängen. Dazu gehören zum Beispiel: • Formulare und Anträge lesen und verstehen • Formulare und Anträge…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_2GSKWPRPHL7E",
+   "source": "kulturdaten",
+   "title": "Bunte Kiste - Makerbike FaBi on Tour",
+   "start": "2027-01-26T14:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Viktoria-Luise-Platz",
+   "address": "Motzstraße, 10777",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Das Lastenfahrrad „FaBi“ ist im Rahmen der Aktion „Bunte Kiste“ in der Öffentlichkeit unterwegs! Gesteuert von unserem Medienpädagogen Andreas bringt „FaBi“ Leseförderung, digitale Medien und kreative Aktivtäten direkt zu Ihnen. Vor Ort gibt es einen ausgewählten Medienbestand…",
+   "area": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "kulturdaten:E_LYT82C6DGLK8",
+   "source": "kulturdaten",
+   "title": "Lebenslust – Musik, Begegnung, gute Laune",
+   "start": "2027-01-26T14:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Kommunikationszentrum am Ostpreußendamm",
+   "address": "Ostpreußendamm 52, 12207",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Freuen Sie sich auf 2 Stunden fröhliche Unterhaltung mit dem beliebten Entertainer Kiry. Einlass: 13:30 Uhr Beginn: 14:00 Uhr Dauer: 120 Min. Kostenbeitrag: 3,00 € zzgl. Kaffeegedeck: 3,00 € Um Anmeldung wird gebeten.",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_1YX8M5G9JJDA",
+   "source": "kulturdaten",
+   "title": "Offene Strick– und Häkelgruppe",
+   "start": "2027-01-26T14:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Willkommen sind alle, die: * stricken und häkeln erlernen möchten, * Beratung bei laufenden Strick-/Häkelprojekten brauchen, * Austausch und Kennenlernen von neuen Strick– und Häkeltechniken wünschen, * bei der Reparatur von Strickkleidung Unterstützung brauchen.stricken und…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_P8Y7P69Z8W7X",
+   "source": "kulturdaten",
+   "title": "Alf Weiss Wunschkonzert",
+   "start": "2027-01-26T15:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Maria-Rimkus-Haus",
+   "address": "Gallwitzallee 53, 12249",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Mit seiner unvergleichlichen Stimme präsentiert der Sänger die schönsten und beliebtesten Lieder. Einlass: 14:00 Uhr Beginn: 15:00 Uhr Kostenbeitrag: 4,00 € zzgl. Kaffeegedeck: 3,00 € Getränke stehen gegen Entgelt für Sie bereit.",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_B5WL4HR3669Z",
+   "source": "kulturdaten",
+   "title": "Gemeinsam Häkeln",
+   "start": "2027-01-26T15:00",
+   "end": "2027-01-26T17:30",
+   "allDay": false,
+   "venue": "Bibliothek Tiergarten-Süd",
+   "address": "Lützowstr. 27, 10785",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Alle zwei Wochen findet in der Bibliothek Tiergarten-Süd die Veranstaltung „Gemeinsam Häkeln“ statt, die eine wunderbare Gelegenheit für Menschen aller Altersgruppen und Fähigkeiten ist, zusammen in die Kunst des Häkelns einzutauchen. Die Teilnehmenden können ihre eigenen…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_W7NRLND7S92M",
+   "source": "kulturdaten",
+   "title": "Sprachcafé",
+   "start": "2027-01-26T15:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Stadtteilbibliothek Karow",
+   "address": "Achillesstraße 77, 13125",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Im Sprachcafé üben Sie Deutsch in entspannter, freundlicher Atmosphäre – bei Kaffee, netten Begegnungen und spannenden Gesprächen. Kommen Sie vorbei, sprechen Sie ohne Angst vor Fehlern und gewinnen Sie Woche für Woche mehr Sicherheit.",
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_MX24HNPWGA42",
+   "source": "kulturdaten",
+   "title": "Game Maker Lounge in der Bibliothek am Luisenbad",
+   "start": "2027-01-26T15:30",
+   "end": "2027-01-26T18:30",
+   "allDay": false,
+   "venue": "Bibliothek am Luisenbad",
+   "address": "Badstraße 39, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Gaming Lounge bietet einen Ort für digitale Teilhabe für Kinder von 6-18 Jahren. Das Angebot wird medienpädagogisch begleitet und bietet einen Raum, in dem die Kinder und Jugendlichen selbstbestimmt Games und Spiele entwickeln und ihre Kompetenzen im Bereich der digitalen…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_HXQ5LG7Q15WX",
+   "source": "kulturdaten",
+   "title": "Jobberatung von der Kiezakademie Neukölln",
+   "start": "2027-01-26T15:30",
+   "end": "2027-01-26T16:30",
+   "allDay": false,
+   "venue": "Helene-Nathan-Bibliothek",
+   "address": "Karl-Marx-Straße 66, 12043",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Jeden Dienstag von 16:00 bis 17:00 Uhr findet in der Helene-Nathan-Bibliothek eine kostenlose und persönliche Jobberatung von der Kiezakademie Neukölln statt. Die Beratung richtet sich an alle in Neukölln über 18 Jahre. Die Kiezakademie bietet Hilfe bei: • Berufsorientierung •…",
+   "area": "Neukölln"
+  },
+  {
+   "id": "kulturdaten:E_DX4GG26N7DCC",
+   "source": "kulturdaten",
+   "title": "Ariadnefaden – gemeinsam kreativ in der Bibliothek am Wasserturm",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Bibliothek am Wasserturm",
+   "address": "Prenzlauer Allee 227-228, 10405 Berlin",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In den kalten Jahreszeiten trifft sich bei uns dienstags zweimal pro Monat *eine offene Kreativrunde rund um Faden und Garn.* Ob Sticken, Stricken, Makramee oder einfach Lust auf gemeinsames Werkeln und Austausch – *alle sind willkommen*! In entspannter Atmosphäre kreativ sein,…",
+   "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_H9LL6AFQ8KAB",
+   "source": "kulturdaten",
+   "title": "Button-Werkstatt",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T17:30",
+   "allDay": false,
+   "venue": "Gertrud-Haß-Bibliothek",
+   "address": "Alt-Rudow 45, 12357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Lust auf Kreativität? Dann kommt vorbei und gestaltet eure eigenen bunten Buttons! Hier könnt ihr eigene Ideen kreativ als Button gestalten und am Ende etwas ganz Persönliches in den Händen halten! Zum Mitnehmen, verschenken und selber behalten. Ob kunterbunt, lustig oder ganz…",
+   "area": "Neukölln"
+  },
+  {
+   "id": "kulturdaten:E_X73NX9EPWR3H",
+   "source": "kulturdaten",
+   "title": "Gaming mit der Switch",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Humboldt-Bibliothek Tegel",
+   "address": "Karolinenstraße 19, 13507",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Jeden Dienstag von 16-17.30 Uhr in der Kinderbibliothek gemeinsam Spiele ohne Altersbeschränkung zocken",
+   "area": "Reinickendorf"
+  },
+  {
+   "id": "kulturdaten:E_5Y9QTWZPZYJ5",
+   "source": "kulturdaten",
+   "title": "Kleidertauschparty in der Dietrich-Bonhoeffer-Bibliothek",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Dietrich-Bonhoeffer-Bibliothek",
+   "address": "Brandenburgische Str. 2, 10713",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Aussortieren, mitbringen, Neues entdecken – jeden Dienstag und Donnerstag ab 16 Uhr. Bring einfach 2 Kleidungsstücke vorbei und nimm dafür andere mit nach Hause. Nachhaltig, kostenlos und mit netten Leuten. Komm vorbei und gib deinen Lieblingsstücken ein zweites Leben!",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_ASCE1QBWG4K2",
+   "source": "kulturdaten",
+   "title": "Kreativer Basteltreff mit Carla Bertone",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein regelmäßiger kreativer Treffpunkt für Kinder und Erwachsene, der Fantasie, Feinmotorik und gemeinsames Tun fördert. Ein kostenfreies Angebot der Stadtbibliothek Lichtenberg für alle ab 5 Jahren, ohne Anmeldung. Das Wochenendprogramm der Anna-Seghers-Bibliothek wird im…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_J3L9GBT1FDJF",
+   "source": "kulturdaten",
+   "title": "Mit Holzresten und Moos Landschaftsbilder gestalten",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T19:00",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Gemeinsam wollen wir kleine Landschaftsbilder gestalten. Die Materialien werden euch vom FVAJ e.V. gestellt, ihr dürft aber gerne selbst Bilderrahmen mitbringen, die ihr füllen wollt. Die Maße von dem Rahmen dürfen maximal 40 x 30 cm betragen. Der Workshop ist für alle…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_87EGAQ72HCJS",
+   "source": "kulturdaten",
+   "title": "Offene digitale Sprechstunde für die Generation Plus",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T17:30",
+   "allDay": false,
+   "venue": "Humboldt-Bibliothek Tegel",
+   "address": "Karolinenstraße 19, 13507",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie sind 60 Jahre oder älter und haben Fragen zu ihrem Smartphone oder ihrem Tablet? Dann sind Sie bei uns genau richtig! Bitte beachten Sie: Diese Sprechstunde ist nur für Android Geräte! Das Angebot ist kostenlos. Ohne vorherige Anmeldung",
+   "area": "Reinickendorf"
+  },
+  {
+   "id": "kulturdaten:E_MAJF2L4PDN49",
+   "source": "kulturdaten",
+   "title": "Recycling-Workshop: Mit Holzresten und Moos Landschaftsbilder gestalten",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T19:00",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Gemeinsam wollen wir kleine Landschaftsbilder gestalten. Die Materialien werden euch vom FVAJ e.V. gestellt, ihr dürft aber gerne selbst Bilderrahmen mitbringen, die ihr füllen wollt. Die Maße von dem Rahmen dürfen maximal 40 × 30 cm betragen. Der Workshop ist für alle…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_MEBQ5GTLGFP3",
+   "source": "kulturdaten",
+   "title": "Vorlesen für Kinder in der Hansabibliothek",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T17:00",
+   "allDay": false,
+   "venue": "Hansabibliothek",
+   "address": "Altonaer Str. 15, 10557",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ehrenamtliche Vorleser*innen von Lesewelt Berlin e.V. lesen in mehreren Bibliotheken für Kinder bis 12 Jahren vor. Gemeinsam wollen sie Bücher entdecken und die Freude am Lesen wecken. Mütter und Väter sind herzlich eingeladen! Die Terminangaben beziehen sich auf die Schulzeit,…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_51S62CWC5533",
+   "source": "kulturdaten",
+   "title": "Workshop: Kresse auf Altpapierobjekten wachsen lassen",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T19:00",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir werden aus Altpapier neue Formen modellieren und darauf Kresse wachsen lassen. Bringt gerne euer Altpapier von zu Hause und eine Unterlage für den Transport eures Kresseobjekts mit. Natürlich bekommt ihr sonst auch alle Materialien von uns gestellt. Zusätzlich bekommt ihr…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_97RS1YS5PCHR",
+   "source": "kulturdaten",
+   "title": "Wortlaut: LernBike „Sprache gemeinsam erleben”",
+   "start": "2027-01-26T16:00",
+   "end": "2027-01-26T18:00",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "music",
+    "nightlife",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sprache, Spiel & Spaß Jeden Montag von 16–18 Uhr im Erdgeschoss (Kinderbibliothek) – ab Mai und über den Sommer wieder draußen vor der Bibliothek! Kommt vorbei zum gemeinsamen Spielen, Basteln und Deutsch üben! Ein kostenloses Angebot für Kinder von 6–14 Jahren. Aktionen und…",
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_JTG5MCXGZWT8",
+   "source": "kulturdaten",
+   "title": "Vorlesestunden mit Lesewelt Berlin e.V. in der Schiller-Bibliothek",
+   "start": "2027-01-26T16:15",
+   "end": "2027-01-26T17:15",
+   "allDay": false,
+   "venue": "Schiller-Bibliothek",
+   "address": "Müllerstraße 149, 13353",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Vorlesen mit Lesewelt Berlin e.V. Ehrenamtliche Vorleser*innen von Lesewelt Berlin e.V. lesen in mehreren Bibliotheken für Kinder bis 12 Jahren vor. Gemeinsam wollen sie Bücher entdecken und die Freude am Lesen wecken. Mütter und Väter sind herzlich eingeladen! Die…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_7R27492XKB9E",
+   "source": "kulturdaten",
+   "title": "E-Medien-Sprechstunde – digitale Sprechstunde",
+   "start": "2027-01-26T16:30",
+   "end": "2027-01-26T18:30",
+   "allDay": false,
+   "venue": "Bezirkszentralbibliothek Pablo Neruda",
+   "address": "Frankfurter Allee 14A, 10247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die offene digitale Sprechstunde bietet Unterstützung bei alltäglichen Fragen zu PC, Internet, Tablet, Smartphone oder E-Book-Reader. Gern beraten wir Sie auch zu allen digitalen Angeboten der Öffentlichen Bibliotheken Berlins. *Dienstag 16.30 – 18.30 Uhr* * ohne Voranmeldung",
+   "area": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "kulturdaten:E_NQZ1FJ25NZYH",
+   "source": "kulturdaten",
+   "title": "Vorlesen für Kinder in der Bibliothek am Luisenbad",
+   "start": "2027-01-26T16:30",
+   "end": "2027-01-26T17:30",
+   "allDay": false,
+   "venue": "Bibliothek am Luisenbad",
+   "address": "Badstraße 39, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Jeden Dienstag hießt es Vorlesen mit dem Lesewelt e.V. Von 16:30-17:30 Uhr: Vorlesen in der Kinderbibliothek. Ohne Anmeldung.",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_35N2FNXFE24C",
+   "source": "kulturdaten",
+   "title": "Vorlesen für Kinder in der Kurt-Tucholsky-Bibliothek",
+   "start": "2027-01-26T16:30",
+   "end": "2027-01-26T17:30",
+   "allDay": false,
+   "venue": "Kurt-Tucholsky-Bibliothek",
+   "address": "Rostocker Str. 32b, 10553",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Vorlesen mit Lesewelt Berlin e.V. Ehrenamtliche Vorleser*innen von Lesewelt Berlin e.V. lesen in mehreren Bibliotheken für Kinder bis 12 Jahren vor. Gemeinsam wollen sie Bücher entdecken und die Freude am Lesen wecken. Mütter und Väter sind herzlich eingeladen! Die…",
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_47B47J6DSW9D",
+   "source": "kulturdaten",
+   "title": "LEA Leseklub",
+   "start": "2027-01-26T17:45",
+   "end": "2027-01-26T18:45",
+   "allDay": false,
+   "venue": "Bezirkszentralbibliothek Pablo Neruda",
+   "address": "Frankfurter Allee 14A, 10247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "LEA ist eine Abkürzung. Sie steht für: Lesen Einmal Anders. \"LEA Leseklubs(Link zu LEA Leseclub)\":https://www.lebenshilfe-berlin.de/de/leichte-sprache/lea-leseklub/index.php gibt es in ganz Deutschland. Es treffen sich Menschen mit und ohne Behinderung. Sie lesen zusammen…",
+   "area": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "kulturdaten:E_T6W329M7WTSW",
+   "source": "kulturdaten",
+   "title": "NEU: Spieleabend in der Bibliothek Schöneberg",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T21:00",
+   "allDay": false,
+   "venue": "Mittelpunktbibliothek Schöneberg \"Theodor-Heuss-Bücherei\"",
+   "address": "Hauptstraße 40, 10827",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ab dem 29. September 2026 laden wir Sie jeden letzten Dienstag im Monat zum Spieleabend ein. Kommen Sie allein oder mit Freunden. Bringen Sie eigene Spiele mit oder lernen Sie neue Spiele kennen. Jeden Monat steht ein anderes Spiel im Mittelpunkt, das vorbereitet wird und bei…",
+   "area": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "kulturdaten:E_DAHQZS9SWT1G",
+   "source": "kulturdaten",
+   "title": "SHARED READING",
+   "start": "2027-01-26T18:00",
+   "end": "2027-01-26T19:00",
+   "allDay": false,
+   "venue": "Hansabibliothek",
+   "address": "Altonaer Str. 15, 10557",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "SHARED READING ist eine etwas andere Art gemeinsam zu lesen und ruht in der einfachen aber kraftvollen Idee, Worte auf sich wirken zu lassen. Literatur wird laut gelesen, als sinnliche Erfahrung in einem geschützten Raum — über alle kulturellen, sozialen und Altersgrenzen…",
+   "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_BQAYL5KQ69WH",
+   "source": "kulturdaten",
+   "title": "Dialog in Deutsch",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Wolfdietrich-Schnurre-Bibliothek",
+   "address": "Bizetstraße 41, 13088",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir sprechen über alles, was Sie interessiert! Dialog in Deutsch – seit 2010 in den Hamburger Bücherhallen, jetzt auch in Berlin. Anmeldung erforderlich. Telefon: (030) 90295-3867, wolfdietrich-schnurre-bibliothek@ba-pankow.berlin.de",
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "id": "kulturdaten:E_EJMFPYQXM5ZN",
+   "source": "kulturdaten",
+   "title": "Ina Pukelytė: \"Die Frolleins von der Freiheitsallee\"",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Bezirkszentralbibliothek Pablo Neruda",
+   "address": "Frankfurter Allee 14A, 10247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art",
+    "stage"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ina Pukelytė liest am 26. Januar 2027 in der Bezirkszentralbibliothek Pablo Neruda aus “Die Frolleins von der Freiheitsallee”, ihrer Hommage an die alte Hauptstadt Litauens und ihre Großelterngeneration. Den Abend moderiert Karla Kutzner von InterKontinental. Zum Buch: Kaunas,…",
+   "area": "Friedrichshain-Kreuzberg"
+  },
+  {
+   "id": "kulturdaten:E_HBLHQDLADKJS",
+   "source": "kulturdaten",
+   "title": "LeseLust in der Bibliothek Marienfelde",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Stadtteilbibliothek Marienfelde",
+   "address": "Marienfelder Allee 109, 12277",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "LeseLust - Gemeinsam über ein Buch reden Ein regelmäßig in der Bibliothek Marienfelde stattfindender Lesekreis. Offen für neue Interessent_innen. Diesmal wird der Roman \"Die Hummerfrauen\" von Beatrix Gerstberger gelesen. Ohne Anmeldung und kostenlos",
+   "area": "Tempelhof-Schöneberg"
+  },
+  {
+   "id": "kulturdaten:E_S2A2ZT9H4ENX",
+   "source": "kulturdaten",
+   "title": "„Lemberg. Eine Vorstellung“",
+   "start": "2027-01-26T19:00",
+   "end": "2027-01-26T00:00",
+   "allDay": false,
+   "venue": "Polnisches Institut Berlin",
+   "address": "Burgstrasse 27, 10178",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "*Buchvorstellung mit Ziemowit Szczerek und Thomas Weiler* Lemberg, Lwiw, Lwów — eine Stadt wie ein Zauberwürfel. Ukrainisch, polnisch, galizisch, österreichisch, jüdisch, europäisch, postsowjetisch — ihre Farben wechseln mit jeder Drehung. Wer sie ordnen will, hält am Ende ein…",
+   "area": "Mitte"
   }
  ]
 }
