@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:52+01:00",
+ "updated": "2026-12-27T11:28+01:00",
  "window": {
   "from": "2026-12-27",
   "to": "2027-01-26"
@@ -15,7 +15,7 @@
   },
   "kulturdaten": {
    "ok": true,
-   "count": 2167
+   "count": 2272
   },
   "ticketmaster": {
    "ok": true,
@@ -50,7 +50,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: GLIA, Stef Mendesidis, Mac Declos, Lobster (NL), Toobris, BENZA",
-   "going": 2253
+   "going": 2345
   },
   {
    "id": "resident_advisor:2574683",
@@ -70,7 +70,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dasha Rush, Decka, DHÆÜR, Isabel Soto, Lyric, Marcal",
-   "going": 383
+   "going": 388
   },
   {
    "id": "resident_advisor:2562272",
@@ -90,7 +90,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: CRAVO, Dr. Rubinstein, Ellen Allien, Quest (IT), Roll Dann, slin",
-   "going": 878
+   "going": 1001
   },
   {
    "id": "kulturdaten:E_QF2Q4B8Q9ZRR",
@@ -148,7 +148,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: GALAGO (BE)",
-   "going": 28
+   "going": 30
   },
   {
    "id": "kulturdaten:E_DWTET3ATW9JL",
@@ -611,7 +611,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by The Rolling Mile",
-   "going": 35
+   "going": 38
   },
   {
    "id": "kulturdaten:E_H1YTMZXEJDAA",
@@ -705,7 +705,7 @@
    "area": "Lichtenberg"
   },
   {
-   "id": "kulturdaten:E_1951C7BZ8PSA",
+   "id": "kulturdaten:E_EJK17HSQRSQ1",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2026-12-27T11:00",
@@ -720,7 +720,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
+   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -728,6 +728,45 @@
      "url": ""
     }
    ]
+  },
+  {
+   "id": "kulturdaten:E_4PH12WQA8PXG",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_MCBGT7NCYHQJ",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2026-12-27T11:00",
+   "end": "2026-12-27T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "luma:evt-nqsxDxqDi9xVwch",
@@ -807,7 +846,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Berlin Curiouser",
-   "going": 15
+   "going": 12
   },
   {
    "id": "kulturdaten:E_LJ8Y3ZRY95CH",
@@ -945,7 +984,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Schwofdrossel, Joanna Lenta",
-   "going": 40
+   "going": 42
   },
   {
    "id": "resident_advisor:2596371",
@@ -965,7 +1004,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 16
+   "going": 17
   },
   {
    "id": "resident_advisor:2590843",
@@ -985,7 +1024,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Emilion Dollar Baby, Kazuki Takahashi, Leah Marie, Kijara, Yukari, Club Suave",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2554401",
@@ -1005,7 +1044,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 14
+   "going": 15
   },
   {
    "id": "resident_advisor:2596177",
@@ -1089,7 +1128,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Lisatrix, Al Aslan, Habibo030, Rasmus Bell, Samsaramusic, Alpha Carinae",
-   "going": 188
+   "going": 192
   },
   {
    "id": "eventbrite:2003498361532",
@@ -1168,7 +1207,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 54
+   "going": 56
   },
   {
    "id": "resident_advisor:2331790",
@@ -1188,7 +1227,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Maissouille, Levenkhan, KIRSTY, MISSTAKEN, LØUS, DJ Henk",
-   "going": 503
+   "going": 517
   },
   {
    "id": "resident_advisor:2586708",
@@ -1208,7 +1247,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Viktor Kampf",
-   "going": 415
+   "going": 431
   },
   {
    "id": "kulturdaten:E_1YLM9WHGYYWL",
@@ -1249,7 +1288,7 @@
    "area": "Lichtenberg"
   },
   {
-   "id": "kulturdaten:E_5WWYBJLMNYMP",
+   "id": "kulturdaten:E_QNTB1W3EC37K",
    "source": "kulturdaten",
    "title": "Das Digital-Zebra - Die öffentliche Digital-Beratung",
    "start": "2026-12-28T09:00",
@@ -1883,11 +1922,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_JX6NNSDTCME1",
+   "id": "kulturdaten:E_6CEMBSKMEKSR",
    "source": "kulturdaten",
    "title": "Kleidertausch mit der AnziehBar",
    "start": "2026-12-28T12:30",
-   "end": "2026-12-28T18:00",
+   "end": "2026-12-28T17:30",
    "allDay": false,
    "venue": "Bibliothek Tiergarten-Süd",
    "address": "Lützowstr. 27, 10785",
@@ -2015,7 +2054,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_AAX397QY4MW2",
+   "id": "kulturdaten:E_6598XYXYHL8S",
    "source": "kulturdaten",
    "title": "Beratung zur Deutschen Rentenversicherung in der Bibliothek Schöneberg",
    "start": "2026-12-28T15:00",
@@ -2030,7 +2069,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Der ehrenamtliche Versichertenberater Peter Hermann gibt Ihnen Auskunft zu Fragen der gesetzlichen Rentenversicherung und hilft Ihnen bei der Kontenklärung, Rentenanträgen und Formularen. Jeden 4. Montag im Monat von 15-18 Uhr, kostenfrei und nur mit telefonischer Voranmeldung…",
+   "description": "Der ehrenamtliche Versichertenberater Peter Hermann gibt Ihnen Auskunft zu Fragen der gesetzlichen Rentenversicherung und hilft Ihnen bei der Kontenklärung, Rentenanträgen und Formularen. Kontakt: 0162/4215583 Am 4. Montag im Monat, von 15-18 Uhr. Kostenfrei | Nur mit…",
    "area": "Tempelhof-Schöneberg",
    "alsoOn": [
     {
@@ -2040,7 +2079,7 @@
    ]
   },
   {
-   "id": "kulturdaten:E_TLQBTSR3A4Y2",
+   "id": "kulturdaten:E_NNHS5YATRR65",
    "source": "kulturdaten",
    "title": "Berufliche Beratung",
    "start": "2026-12-28T15:00",
@@ -2372,7 +2411,7 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_MPA7B858M43C",
+   "id": "kulturdaten:E_R4WR2X4HLWQM",
    "source": "kulturdaten",
    "title": "Vorlesen und Erzählen mit ehrenamtlichen Vorleser_innen in der Philipp-Schaeffer-Bibliothek",
    "start": "2026-12-28T17:00",
@@ -2547,7 +2586,8 @@
    ],
    "free": null,
    "price": "",
-   "description": ""
+   "description": "",
+   "going": 1
   },
   {
    "id": "resident_advisor:2608399",
@@ -2567,7 +2607,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hotaru",
-   "going": 3
+   "going": 4
   },
   {
    "id": "resident_advisor:2578150",
@@ -2587,7 +2627,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 11
+   "going": 12
   },
   {
    "id": "eventbrite:2005487188166",
@@ -2646,7 +2686,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: patte, krawallwitz",
-   "going": 8
+   "going": 9
   },
   {
    "id": "resident_advisor:2581443",
@@ -2666,7 +2706,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: HARRIS (DE), Norman Weber, Blosvenn, Diana May, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 119
+   "going": 124
   },
   {
    "id": "resident_advisor:2586701",
@@ -2686,7 +2726,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Sin Sonik, Varanasi, Blck-Swan",
-   "going": 324
+   "going": 325
   },
   {
    "id": "resident_advisor:2615444",
@@ -2725,7 +2765,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Morgenstern, Augusto Taito, Shaleen, DJ Westfa, FJAAK, Floorplan",
-   "going": 315
+   "going": 322
   },
   {
    "id": "resident_advisor:2576874",
@@ -2745,7 +2785,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ackermann, Augusto Taito, Bloody Mary, BLZS, Camion Bazar, Carmen Electro",
-   "going": 298,
+   "going": 303,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -4671,7 +4711,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: August Kind, jeanska, Deltapeak, bbymeister",
-   "going": 193
+   "going": 195
   },
   {
    "id": "resident_advisor:2575626",
@@ -4691,7 +4731,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: BLZS, Nadia Struiwigh, Reece Pritchard, Salbany, Ackermann, Kristin Velvet",
-   "going": 614
+   "going": 618
   },
   {
    "id": "resident_advisor:2576758",
@@ -4711,7 +4751,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Answer Code Request, RIKHTER, CAIVA, Koboyo, Mila Black, Linn Elisabet",
-   "going": 731
+   "going": 738
   },
   {
    "id": "kulturdaten:E_QJMY63XZHYQL",
@@ -4963,6 +5003,25 @@
    "area": "Lichtenberg"
   },
   {
+   "id": "kulturdaten:E_AQ2D6Y79AS76",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2026-12-30T10:00",
+   "end": "2026-12-30T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_6FDLTKC8F2MZ",
    "source": "kulturdaten",
    "title": "Die Flanierfreunde – langsam unterwegs in Kaulsdorf",
@@ -5156,6 +5215,26 @@
    "price": "",
    "description": "Liebe Eltern, wir laden euch herzlich zu unseren Krabbelgruppen im Kindercafé des Stadtteilzentrums Kaulsdorf ein! Diese Treffen bieten eine wunderbare Gelegenheit für eure Kleinen, in einer liebevollen und sicheren Umgebung zu spielen und erste Freundschaften zu knüpfen.…",
    "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_E2KF6HC3WETN",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2026-12-30T10:00",
+   "end": "2026-12-30T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_DT13MLEDYWM9",
@@ -6263,7 +6342,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 8
+   "going": 9
   },
   {
    "id": "kulturdaten:E_799N1YP6NFPL",
@@ -6425,7 +6504,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Paraçek, davyboi, Mika Heggemann, Cara Elizabeth, Cleopard2000, Danilo Filipe",
-   "going": 3473,
+   "going": 3498,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6487,7 +6566,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alias Shay, Disco Samir, DumTak, Salma",
-   "going": 32
+   "going": 33
   },
   {
    "id": "resident_advisor:2393223",
@@ -6507,7 +6586,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AEREA, future.666, Serafina, ÜBERKIKZ, BIIA, DJ Hyperdrive",
-   "going": 4628,
+   "going": 4652,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6583,7 +6662,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bonq, DJ Emerson, Grace Thompson, DJ Jordan",
-   "going": 93
+   "going": 94
   },
   {
    "id": "resident_advisor:2602078",
@@ -6603,7 +6682,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: goddamnmara, WAN.1, Brtinzz, Milena Adamis, Khyodo, KEROSENE (ZA)",
-   "going": 490
+   "going": 495
   },
   {
    "id": "resident_advisor:2587804",
@@ -6643,7 +6722,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: RECLUSE (2), wilder förster, Nothing Left, D3VAN, F DRAXIS",
-   "going": 32
+   "going": 33
   },
   {
    "id": "resident_advisor:2510425",
@@ -6663,7 +6742,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2HOT2PLAY, KARISH, AREA ØNE, Niotech, BENNETT, Bruno Brero",
-   "going": 1338,
+   "going": 1345,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6689,7 +6768,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: PETDuo, KunstTechnologe, ALICA RØUGH, aqwapi, Vanity, André Skuda",
-   "going": 386
+   "going": 390
   },
   {
    "id": "resident_advisor:2575628",
@@ -6709,7 +6788,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carmen Electro, IMOGEN, Colin Benders, UFO95, VCO, Daniel Avery",
-   "going": 284
+   "going": 287
   },
   {
    "id": "resident_advisor:2585707",
@@ -7467,7 +7546,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 30
+   "going": 31
   },
   {
    "id": "kulturdaten:E_K7W9X3YFH9EF",
@@ -8379,7 +8458,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Onkel Tom, Goa Camino",
-   "going": 11
+   "going": 12
   },
   {
    "id": "eventbrite:1997634721226",
@@ -8690,7 +8769,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 19
+   "going": 21
   },
   {
    "id": "eventbrite:2004359141147",
@@ -8751,7 +8830,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Kev Koko, Penglord, DJ KILLING, Hara Katsiki",
-   "going": 206
+   "going": 207
   },
   {
    "id": "eventbrite:2004642758454",
@@ -8790,7 +8869,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Camion Bazar, Fireground, Handmade, Karina Schneider, Marc Schneider, Nicole.",
-   "going": 722
+   "going": 728
   },
   {
    "id": "resident_advisor:2596373",
@@ -8891,7 +8970,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Christopher King, Ocean (6)",
-   "going": 53
+   "going": 54
   },
   {
    "id": "eventbrite:2004841115746",
@@ -9014,7 +9093,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ana Molina, Black Loops, Blame Anthony, Butterhands, André Dancekowski, Giammarco Orsini",
-   "going": 779
+   "going": 782
   },
   {
    "id": "resident_advisor:2606412",
@@ -9084,7 +9163,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 123
+   "going": 126
   },
   {
    "id": "resident_advisor:2599366",
@@ -9177,7 +9256,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: NONTOX Rabbits, Maschine, NIKO INCRAVALLE, Tom Marten, Ronny Luft, Kaminka Merel",
-   "going": 76
+   "going": 79
   },
   {
    "id": "luma:evt-Yc8WmQYlpWxisQm",
@@ -9235,7 +9314,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adam Cooke, AGY3NA, Akollor, Cheriii, Flemish.Fetish, Costanza",
-   "going": 793,
+   "going": 796,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9285,7 +9364,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AGILY, Amy Dabbs, AAMIROO, Aalia Iraki, alizé.e, ATTA",
-   "going": 1083,
+   "going": 1091,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9315,7 +9394,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Jakob Sister, Atreo, Sabu!, RaverPik",
-   "going": 115
+   "going": 116
   },
   {
    "id": "resident_advisor:2584304",
@@ -9355,7 +9434,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stefan Muchte, Karsten Schmidt",
-   "going": 10
+   "going": 11
   },
   {
    "id": "resident_advisor:2612912",
@@ -9475,7 +9554,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jana Woodstock, Onleash, XZ5000, Anthracene, Nyennea, Seviliya",
-   "going": 400
+   "going": 401
   },
   {
    "id": "resident_advisor:2517950",
@@ -9495,7 +9574,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: auto_timer, JCVS, Kontronatura, Meg10, N3LYSTAR, SILVASURFER",
-   "going": 303
+   "going": 308
   },
   {
    "id": "resident_advisor:2544818",
@@ -9515,7 +9594,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: a:tok, STASIC, Alex.Do, Bailey Ibbs, Daisy Weweh, Dea (6)",
-   "going": 519,
+   "going": 521,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9585,7 +9664,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: kamishibai, Mamede, Love Sensation, Somme Farris, Gerardo Moncada",
-   "going": 11
+   "going": 12
   },
   {
    "id": "resident_advisor:2592346",
@@ -9646,7 +9725,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Soniq, Aynaet, Upzet, Dirty Plates (2), Ed Shepherd, Shaded Lines",
-   "going": 53
+   "going": 57
   },
   {
    "id": "eventbrite:2003659828484",
@@ -9692,7 +9771,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: D. Tiffany, Jerome Hill, Rhyw, Viénce",
-   "going": 115
+   "going": 116
   },
   {
    "id": "resident_advisor:2480820",
@@ -9712,7 +9791,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2THEMAX, KEMIK, ADAM MUNNINGS, DJ Petite, ALP (DE), Khloe",
-   "going": 1383,
+   "going": 1388,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9738,7 +9817,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adiel, Akua, Alarico, AMORAL, Daria Kolosova, Disguised",
-   "going": 4430,
+   "going": 4461,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9886,7 +9965,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: abs8lute, Amanda Mussi, BLANKA, Chami, Fiedel, Kangding Ray",
-   "going": 376,
+   "going": 382,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9912,7 +9991,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Andreas Rauscher, Bee Lincoln, Bonnie Ford, Bora, Click | Click, Coco",
-   "going": 234,
+   "going": 236,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -9939,7 +10018,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: C.love, DJ Emerson, Felix Reichelt, Sika Akis, Talisman, Dr Hobbs",
-   "going": 4
+   "going": 5
   },
   {
    "id": "resident_advisor:2600445",
@@ -10672,7 +10751,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 131bpm, Aaron Blau, ADAM MUNNINGS, Aldonna, Andre Zimmer, Andrea Armenti",
-   "going": 3142,
+   "going": 3169,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10852,7 +10931,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Audrey Danza, Kasper Marott, Bitter Babe, Ekkel, Marius Bø, Lola Haro",
-   "going": 1050,
+   "going": 1054,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -10917,7 +10996,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Barbara Preisinger, Dorian Paic, Federico Molinari, Ricardo Villalobos, Richard Akingbehin, SOLANA",
-   "going": 912
+   "going": 919
   },
   {
    "id": "resident_advisor:2589190",
@@ -11037,7 +11116,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Amowia, Bella Sarris, Disk Cartel, DJ Petite, Julie Desire, Mika.",
-   "going": 250
+   "going": 252
   },
   {
    "id": "resident_advisor:2595965",
@@ -11057,7 +11136,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Karim Alkhayat, MEEMA, vom Feisten, Annie O, Jaycap, Mømentum",
-   "going": 570
+   "going": 572
   },
   {
    "id": "resident_advisor:2587260",
@@ -11117,7 +11196,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Full Multi, System 42, DJ ZBB, DJ WETPANTS",
-   "going": 6
+   "going": 7
   },
   {
    "id": "resident_advisor:2597101",
@@ -11177,7 +11256,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 79
+   "going": 80
   },
   {
    "id": "resident_advisor:2613677",
@@ -11217,7 +11296,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Justine Perry, Lemarie, Paula Koski, Red Rooms, SXCL, Valeria",
-   "going": 84
+   "going": 85
   },
   {
    "id": "kulturdaten:E_GG5PCR4ZR6QL",
@@ -11743,7 +11822,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Silent Reading Club",
-   "going": 37
+   "going": 39
   },
   {
    "id": "kulturdaten:E_MJSWS9HFNSZK",
@@ -11865,6 +11944,45 @@
    "price": "",
    "description": "In den USA haben sich traditionelle Techniken der Holzverarbeitung häufig in historischen Phasen wirtschaftlicher Unsicherheit entwickelt, geprägt von freiwillig und unfreiwillig arbeitslosen Handwerker:innen. Matt Browning (*1984, lebt und arbeitet in New York) greift formale…",
    "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_9BW2BNQS19AP",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-02T11:00",
+   "end": "2027-01-02T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_8X6XLXLCLS3T",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-02T11:00",
+   "end": "2027-01-02T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_HA7H76PL9WKN",
@@ -12525,7 +12643,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Brizze, TEZMA, ELZIRA, dööskopp, Babyboy, LŸRA",
-   "going": 77
+   "going": 78
   },
   {
    "id": "resident_advisor:2604707",
@@ -12565,7 +12683,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Eva Selezneva, Fran LF, Hanna Baertig, Human Resources, Introversion, LAURIX (DE)",
-   "going": 405
+   "going": 407
   },
   {
    "id": "resident_advisor:2569780",
@@ -12585,7 +12703,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: dasstudach, Felix Kröcher, O.B.I. (DE)",
-   "going": 340
+   "going": 344
   },
   {
    "id": "resident_advisor:2590586",
@@ -12645,7 +12763,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Altinbas, Amotik, GiGi FM, Phase Fatale, Pink Concrete, Rene Wise",
-   "going": 265,
+   "going": 268,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -12673,6 +12791,27 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
+   "id": "kulturdaten:E_YSFLQTWY35QC",
+   "source": "kulturdaten",
+   "title": "5 neue Ausstellungen .................................... im ZAK - Zentrum für Aktuelle Kunst -",
+   "start": "2027-01-03T10:00",
+   "end": "2027-01-03T17:00",
+   "allDay": false,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art",
+    "talks",
+    "stage"
+   ],
+   "free": true,
+   "price": "",
+   "description": "19.09.2026 bis 03.01.2027 . *Eröffnung Freitag, 18.09. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführungen: Dr. Ralf Hartmann - Künstlerischer Leiter ZAK Prof. Stefan Koppelkamm und Sophia Pompéry - Kuratoren Mart-Stam-Gesellschaft Ngoi…",
+   "area": "Spandau"
+  },
+  {
    "id": "kulturdaten:E_Y16EF97ZDLTD",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -12689,13 +12828,7 @@
    "free": true,
    "price": "",
    "description": "Die Einzelausstellung von Nina Paszkowski spielt unter dem Titel »Furore« auf das Spektakel an, das den Bärenzwinger seit jeher heimsucht: das Prinzip des Vorführens und Inszenierens – ob durch lebende Tiere, ideologisch aufgeladene Stadtidentität oder zeitgenössische Kunst.…",
-   "area": "Mitte",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_39WBN7P2D1RQ",
@@ -12763,6 +12896,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_TRQQH9QWPYKD",
+   "source": "kulturdaten",
+   "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
+   "start": "2027-01-03T10:00",
+   "end": "2027-01-03T18:00",
+   "allDay": false,
+   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
+   "address": "Britzer Straße 5, 12439",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
+   "area": "Treptow-Köpenick"
+  },
+  {
    "id": "kulturdaten:E_9CX11FW62M4J",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
@@ -12800,13 +12952,7 @@
    "free": true,
    "price": "",
    "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
-   "area": "Steglitz-Zehlendorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_CXBE9W4SDZZZ",
@@ -12827,13 +12973,7 @@
    "free": null,
    "price": "",
    "description": "Bastion Kronprinz 3.7.-29.11.2026 *Eröffnung: 02.07. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Dr. Jens-Ole Rey - Künstlerischer Leiter der Galerie Bastion Kronprinz Einführung: Ulrike Euteneuer - Co-Kuratorin und wissenschaftliche Volontärin . Am…",
-   "area": "Spandau",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_MHGXZ64XF4TL",
@@ -12889,6 +13029,25 @@
    "free": true,
    "price": "",
    "description": "Das Mitte Museum widmet sich in einer Ausstellung der Schriftstellerin und Journalistin Susanne Kerckhoff (1918–1950), einer prägenden Stimme der frühen Nachkriegszeit. Ihr Werk und ihr publizistisches Engagement stehen im Fokus und damit die Frage, wie Sprache und Literatur…"
+  },
+  {
+   "id": "kulturdaten:E_86P872ADX42P",
+   "source": "kulturdaten",
+   "title": "Mascha Kalékos Berlin / Berlins Mascha Kaléko",
+   "start": "2027-01-03T10:00",
+   "end": "2027-01-03T00:00",
+   "allDay": false,
+   "venue": "Stiftung Neue Synagoge Berlin - Centrum Judaicum",
+   "address": "Oranienburger Str. 28/30, 10117",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": null,
+   "price": "",
+   "description": "eine Ausstellung der Stiftung Neue Synagoge Berlin – Centrum Judaicum *Eine Dichterin, die Berlin nie vergessen konnte. Eine Stadt, die Kaléko bis heute immer wieder neu entdeckt.* Drei Ausstellungskapitel zeichnen die wechselvolle Beziehung zwischen der Lyrikerin und Berlin…",
+   "area": "Mitte"
   },
   {
    "id": "kulturdaten:E_FRJHG5FJML48",
@@ -12955,7 +13114,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 28
+   "going": 30
   },
   {
    "id": "kulturdaten:E_B92T537L86RD",
@@ -13162,6 +13321,45 @@
    ]
   },
   {
+   "id": "kulturdaten:E_EMA6W2ANSC9J",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-03T11:00",
+   "end": "2027-01-03T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_S5FF8KZY2BC5",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-03T11:00",
+   "end": "2027-01-03T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_MY7PH7YYTBTG",
    "source": "kulturdaten",
    "title": "Courage: Schwestern im Geiste",
@@ -13301,7 +13499,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Gigi",
-   "going": 9
+   "going": 8
   },
   {
    "id": "resident_advisor:2600873",
@@ -13341,6 +13539,25 @@
    "price": "",
    "description": "Hochzeiten aus den Familienalben Eine Nachbarschaft sammelt Erinnerungen Im Stadtteilzentrum Kaulsdorf entsteht eine Ausstellung, die private Erinnerungen sichtbar machen und die Geschichte des Stadtteils lebendig werden lassen soll. Unter dem geplanten Titel „Hochzeiten aus…",
    "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_4W7N1Z6X963B",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-04T09:00",
+   "end": "2027-01-04T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_326KT1A4ALG3",
@@ -13403,6 +13620,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_PHNLRNYB8918",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-04T10:00",
+   "end": "2027-01-04T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_L2B2NEM2RZ2N",
@@ -14130,6 +14366,25 @@
    "area": "Reinickendorf"
   },
   {
+   "id": "kulturdaten:E_ZP8GTRA4DSBN",
+   "source": "kulturdaten",
+   "title": "Mieterberatung",
+   "start": "2027-01-04T15:00",
+   "end": "2027-01-04T17:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir informieren Sie über Ihre Rechte als Mieter:innen und beraten zum Beispiel zu Mieterhöhungen, Mängeln, Modernisierungsankündigungen, Mietpreisbremse sowie zum Erhalt einer finanziellen Unterstützung wie Wohngeld, Mietkostenzuschuss im sozialen Wohnungsbau, § 9 WoFG und WBS.…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_94969SZ741BX",
    "source": "kulturdaten",
    "title": "Game Maker Lounge in der Bibliothek am Luisenbad",
@@ -14478,7 +14733,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 10
+   "going": 11
   },
   {
    "id": "kulturdaten:E_1D4NXBA5KL5L",
@@ -14518,7 +14773,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "kulturdaten:E_C8W34GQL3RSK",
@@ -14651,7 +14906,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DonTom, Micha Stahl, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 5
+   "going": 6
   },
   {
    "id": "resident_advisor:2615467",
@@ -14772,6 +15027,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_CBECMBFAH6A2",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-05T09:00",
+   "end": "2027-01-05T12:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_JAH5FH21R6JP",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -14832,6 +15106,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_C8L517BKTH6F",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-05T10:00",
+   "end": "2027-01-05T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_N5Y3B8GEGD4Y",
@@ -16107,6 +16400,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_84FCPTJBYZX8",
+   "source": "kulturdaten",
+   "title": "Bilderbuchkino in der Bruno-Lösche-Bibliothek",
+   "start": "2027-01-05T16:30",
+   "end": "2027-01-05T00:00",
+   "allDay": false,
+   "venue": "Bruno-Lösche- Bibliothek",
+   "address": "Perleberger Str. 33, 10559",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Erleben Sie mit uns die magische Welt des Bilderbuchkinos! Tauchen Sie ein in fesselnde Geschichten, die nicht nur die Vorstellungskraft anregen, sondern auch die Freude am Lesen fördern – eine Veranstaltung für die ganze Familie! Offen und ohne Anmeldung; für Kinder, Eltern…",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_FSPRX18R93P8",
    "source": "kulturdaten",
    "title": "E-Medien-Sprechstunde – digitale Sprechstunde",
@@ -16485,7 +16797,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Felix Reichelt, Emìlia Fink",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2614586",
@@ -16722,6 +17034,25 @@
    "area": "Lichtenberg"
   },
   {
+   "id": "kulturdaten:E_CTB2TXTLFE5K",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-06T10:00",
+   "end": "2027-01-06T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_EH8CN2TP9JYR",
    "source": "kulturdaten",
    "title": "Die Flanierfreunde – langsam unterwegs in Kaulsdorf",
@@ -16883,6 +17214,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_JTML5G2FM2AS",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-06T10:00",
+   "end": "2027-01-06T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_HQ9JF5NFXAXW",
@@ -17438,6 +17789,25 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_1WB6XKY6PAEN",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-06T13:00",
+   "end": "2027-01-06T19:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_YXY8G1GSSHY1",
    "source": "kulturdaten",
    "title": "Digital-Zebra on Tour in der Bibliothek Lichtenrade",
@@ -17769,6 +18139,25 @@
    "area": "Pankow"
   },
   {
+   "id": "kulturdaten:E_LNT91P2LADGT",
+   "source": "kulturdaten",
+   "title": "Digital-Sprechstunde für Senior*innen",
+   "start": "2027-01-06T16:00",
+   "end": "2027-01-06T17:30",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "other"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Stellen Sie Ihre Fragen zu den Themen: Smartphones, Tablets, soziale Medien oder Internetanwendungen Kommen Sie vorbei und entdecken Sie die digitale Welt in einer entspannten Atmosphäre im Konferenzraum, 3. Etage! Freies Angebot | Offene Sprechstunde Termine bauen nicht…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_RSYXFLJS6NMF",
    "source": "kulturdaten",
    "title": "Digital-Sprechstunde in der Bruno-Lösche-Bibliothek",
@@ -18075,6 +18464,28 @@
    "going": 1
   },
   {
+   "id": "kulturdaten:E_G2ZGDKWDC1J1",
+   "source": "kulturdaten",
+   "title": "Musik-Salon Luise: Die Winterreise op. 89 D 911 Franz Schubert (1797-1828)",
+   "start": "2027-01-06T18:00",
+   "end": "2027-01-06T00:00",
+   "allDay": false,
+   "venue": "Bibliothek am Luisenbad",
+   "address": "Badstraße 39, 13357",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music",
+    "social",
+    "nightlife",
+    "stage"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die WINTERREISE von Franz Schubert (1797 – 1828) ist der romantische Liederzyklus schlechthin. Er entstand in zwei Schaffensphasen im Februar und Oktober 1827, ein Jahr vor dem Tod des Komponisten. Schubert war zu dieser Zeit bereits ernstlich erkrankt, aber vermutlich gerade…",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_HYZ9QGAYMNTF",
    "source": "kulturdaten",
    "title": "Offener Handarbeitstreff",
@@ -18343,7 +18754,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Chiral, KaioBarssalos, Maccari, KASSANDRA, Vxlr",
-   "going": 22
+   "going": 23
   },
   {
    "id": "kulturdaten:E_A8F69MMJCSYE",
@@ -18523,6 +18934,25 @@
    "area": "Lichtenberg"
   },
   {
+   "id": "kulturdaten:E_75BZJGFZ2DMR",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-07T10:00",
+   "end": "2027-01-07T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_X8Y9L96NBJ4Q",
    "source": "kulturdaten",
    "title": "DISSOLUTIONS—Julius Pristauz",
@@ -18644,6 +19074,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_DDYZG8C7N3PL",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-07T10:00",
+   "end": "2027-01-07T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_Z6CQXJ3WWK56",
@@ -19334,6 +19784,25 @@
    ]
   },
   {
+   "id": "kulturdaten:E_8ENJEZD6PSK4",
+   "source": "kulturdaten",
+   "title": "Infostand der Mobilen Stadtteilarbeit Fennpfuhl",
+   "start": "2027-01-07T14:00",
+   "end": "2027-01-07T16:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "donnerstags 14-16 Uhr Ort der Begegnung und der Information zu verschiedenen Angeboten und Veranstaltungen im Kiez.",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_RLDRB9TEPT1Z",
    "source": "kulturdaten",
    "title": "Infostand der Polizei in der Dietrich-Bonhoeffer-Bibliothek",
@@ -19370,6 +19839,45 @@
    "price": "",
    "description": "Zweimal im Monat trifft sich eine Gruppe handwerklich begabter Nachbarn und rettet, was noch zu retten ist. Bitte melden Sie sich vorab unter Telefon (030) 23 00 50 26 an. Sie erhalten dann einen Termin. Pro Person ist die Reparatur von einem Gegenstand möglich. Ein Angebot des…",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_6W4T34JEB7XA",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-07T15:00",
+   "end": "2027-01-07T18:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_E45TPBEJ1GC3",
+   "source": "kulturdaten",
+   "title": "Digitalität im Alltag - Workshops",
+   "start": "2027-01-07T15:00",
+   "end": "2027-01-07T16:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Workshops, durchgeführt von digital affinen Studierenden der Studierenden Computerhilfe, vermitteln in einem einstündigen Kurs Grundlagen zu Themen wie Dateien- und Ordnerverwaltung, Virenschutz, Online-Banking, oder Bedienen und Einrichten der Jobcenter-App. In der…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_B2K682SMECCH",
@@ -19801,6 +20309,25 @@
    "description": "Create blue prints using light and chemicals with the cyanotype technique"
   },
   {
+   "id": "kulturdaten:E_DD324LRPR6QE",
+   "source": "kulturdaten",
+   "title": "Lesezirkel \"STARKE SEITEN, STARKE MEINUNGEN\"",
+   "start": "2027-01-07T17:00",
+   "end": "2027-01-07T19:00",
+   "allDay": false,
+   "venue": "Bezirkszentralbibliothek im Eva-Maria-Buch-Haus",
+   "address": "Götzstr. 8-12, 12099",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie lesen und diskutieren gerne? Dann kommen Sie in unseren politischen Buch- und Diskussions-Club! Wir widmen uns regelmäßig Sachbüchern zu gesellschaftspolitischen Themen. *Bringen Sie gerne eigene Buchvorschläge mit!* Der kritische, politische Lesezirkel gehört zu der…",
+   "area": "Tempelhof-Schöneberg"
+  },
+  {
    "id": "kulturdaten:E_WG493MEJRFG8",
    "source": "kulturdaten",
    "title": "Offenes Strickcafé Ehrenamtlich",
@@ -20088,7 +20615,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hi-Lar",
-   "going": 35
+   "going": 36
   },
   {
    "id": "eventbrite:2005860408478",
@@ -20186,7 +20713,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Linh (2), WAN.1, Vanya Velin",
-   "going": 60
+   "going": 61
   },
   {
    "id": "resident_advisor:2608528",
@@ -20373,6 +20900,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_KP5KBT5BRA16",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-08T09:00",
+   "end": "2027-01-08T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_KQFLZZZ98E6B",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -20408,7 +20954,13 @@
    "free": true,
    "price": "",
    "description": "Für das Buch hat der Fotograf Asger Hunov über 50 Marzahnerinnen und Marzahner interviewt und porträtiert. So entsteht ein positives und lebendiges Bild des oft verkannten Bezirks. In außergewöhnlichen Fotos und kurzen Texten berichtet das Buch über verschiedenste Menschen und…",
-   "area": "Marzahn-Hellersdorf"
+   "area": "Marzahn-Hellersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_MWCCNMQX24HL",
@@ -20455,25 +21007,23 @@
    "area": "Spandau"
   },
   {
-   "id": "kulturdaten:E_AAMS8FR2XCMS",
+   "id": "kulturdaten:E_1CT7KDWYZL7W",
    "source": "kulturdaten",
-   "title": "DER TANZENDE SONNTAG",
+   "title": "Die Berge Tirols",
    "start": "2027-01-08T10:00",
-   "end": "2027-01-08T18:00",
+   "end": "2027-01-08T17:00",
    "allDay": false,
-   "venue": "Galerie im Kulturhaus Karlshorst",
-   "address": "Treskowallee 112, 10318",
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
    "url": "",
    "image": "",
    "categories": [
-    "stage",
-    "art",
-    "nightlife"
+    "art"
    ],
    "free": true,
    "price": "",
-   "description": "Tanz für Jung und Alt. Eine Zusammenarbeit mit dem TSF Lichtenberg e.V. Aufgang A | Saal | Eintritt 3 €",
-   "area": "Lichtenberg"
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_MA72T1F6C2TZ",
@@ -20532,7 +21082,13 @@
    "free": true,
    "price": "",
    "description": "15.11.2026 - 29.01.2027 Malerei Grafik Objekte Vernissage Sonntag,15.11.2026, 18 Uhr",
-   "area": "Marzahn-Hellersdorf"
+   "area": "Marzahn-Hellersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_2738CCDHK8AC",
@@ -20579,26 +21135,6 @@
      "url": ""
     }
    ]
-  },
-  {
-   "id": "kulturdaten:E_442MNR4R1SWC",
-   "source": "kulturdaten",
-   "title": "Giacometti. Figur. Raum",
-   "start": "2027-01-08T10:00",
-   "end": "2027-01-08T18:00",
-   "allDay": false,
-   "venue": "Gutshaus Steglitz",
-   "address": "Schloßstr. 48, 12165",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "nightlife"
-   ],
-   "free": true,
-   "price": "",
-   "description": "h2. Plastik, Malerei und Papierarbeiten aus der Sammlung Klewan *Kuratiert von Brigitte Hausmann, Fachbereich Kultur Steglitz-Zehlendorf* Alberto Giacometti (1901–1966) zählt zu den bedeutendsten Künstlern des 20. Jahrhunderts. Besonders sein einzigartiges und unverkennbares…",
-   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_9S2Z8J1632PW",
@@ -20722,6 +21258,14 @@
     {
      "source": "kulturdaten",
      "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
+    {
+     "source": "kulturdaten",
+     "url": ""
     }
    ]
   },
@@ -20768,27 +21312,6 @@
    "area": "Spandau"
   },
   {
-   "id": "kulturdaten:E_RHZZDD9J9R5Z",
-   "source": "kulturdaten",
-   "title": "Von Häusern und Menschen. Wohnen im Wandel",
-   "start": "2027-01-08T10:00",
-   "end": "2027-01-08T18:00",
-   "allDay": false,
-   "venue": "Museum Pankow - Kultur- und Bildungszentrum Sebastian Haffner",
-   "address": "Prenzlauer Allee 227/228, 10405",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks",
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Wohnen im Wandel in Prenzlauer Berg* Seit der Friedlichen Revolution 1989 hat sich der Prenzlauer Berg grundlegend verändert. Der Ortsteil steht exemplarisch für viele Entwicklungen und Klischees: Freiräume und Opposition, Kunst und Kreativität, Arbeiterbezirk und…",
-   "area": "Pankow"
-  },
-  {
    "id": "kulturdaten:E_F2X4JYJB9KF6",
    "source": "kulturdaten",
    "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
@@ -20809,26 +21332,6 @@
    "area": "Treptow-Köpenick"
   },
   {
-   "id": "kulturdaten:E_8BRXSF8FWMSA",
-   "source": "kulturdaten",
-   "title": "ZEITSPRUNG - Beats & Moves",
-   "start": "2027-01-08T10:00",
-   "end": "2027-01-08T18:00",
-   "allDay": false,
-   "venue": "Mitte Museum",
-   "address": "Pankstraße 47, 13357",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "music",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "*Erzähl Deine Geschichte mit den Berliner Briefen. Eine Ausstellung von Jugendlichen im Mitte Museum* Wie lässt sich Geschichte aus der eigenen Perspektive befragen? ZEITSPRUNG nimmt den Briefroman „Berliner Briefe“ von Susanne Kerckhoff als Ausgangspunkt, damit Jugendliche…"
-  },
-  {
    "id": "kulturdaten:E_DL3A5R1RYSRB",
    "source": "kulturdaten",
    "title": "ZUM WOHL? Der Spandauer Marineverein 1890 e. V. und der Kolonialismus",
@@ -20846,7 +21349,13 @@
    "free": null,
    "price": "",
    "description": "Zitadelle / Exerzierhalle *4.12.2026 - 17.5.2027* . *Eröffnung Donnerstag, 3. Dezember um 18 Uhr* Einführung: Kurator Dominik Draheim und Projektleiterin Anika Malzan . Beim Wort Kolonialismus denken vermutlich die wenigsten an Spandau. Doch auch in der preußischen Militärstadt…",
-   "area": "Spandau"
+   "area": "Spandau",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_RP2T7C63PEPF",
@@ -21756,7 +22265,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: kimchi cora, DJ Ferrari (2), PONY",
-   "going": 17
+   "going": 18
   },
   {
    "id": "eventbrite:2005038602434",
@@ -22128,7 +22637,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: A.tari, Kapote",
-   "going": 22
+   "going": 23
   },
   {
    "id": "resident_advisor:2610076",
@@ -22208,7 +22717,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Tot Onyx, Mieko Suzuki",
-   "going": 17
+   "going": 18
   },
   {
    "id": "resident_advisor:2603754",
@@ -22267,7 +22776,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Do you know Juno, Triqi, Jana Falcon, LNS",
-   "going": 26
+   "going": 27
   },
   {
    "id": "resident_advisor:2607495",
@@ -22348,7 +22857,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alexis Le-Tan, Wutu, Gropina",
-   "going": 7
+   "going": 8
   },
   {
    "id": "eventbrite:2006701822169",
@@ -22446,7 +22955,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alejandro (2), Keyklau, Part Time Killer, ROW1",
-   "going": 48
+   "going": 49
   },
   {
    "id": "eventbrite:2005093492612",
@@ -22485,7 +22994,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 383
+   "going": 385
   },
   {
    "id": "resident_advisor:2600411",
@@ -22505,7 +23014,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Florian Picasso, Tigerhead",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2595950",
@@ -22585,7 +23094,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vince Watson, Cleric, Denise Rabe, Erik Jabari, HGR",
-   "going": 34
+   "going": 35
   },
   {
    "id": "resident_advisor:2617185",
@@ -23341,6 +23850,45 @@
    "area": "Lichtenberg"
   },
   {
+   "id": "kulturdaten:E_3R3Q4RY787WJ",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-09T11:00",
+   "end": "2027-01-09T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_CPB2CRCH7K2T",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-09T11:00",
+   "end": "2027-01-09T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_31DB97X4NZBM",
    "source": "kulturdaten",
    "title": "Portugiesischer Lesekreis / Roda de leitura",
@@ -23562,6 +24110,26 @@
    "area": "Pankow"
   },
   {
+   "id": "kulturdaten:E_14XTK4FQA4MS",
+   "source": "kulturdaten",
+   "title": "Workshop I Lachyoga",
+   "start": "2027-01-09T14:00",
+   "end": "2027-01-09T00:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Regelmäßiges, kräftiges Lachen befreit und entspannt und hat sogar eine positive Wirkung auf die Gesundheit. Ein kostenfreies Angebot der Stadtbibliothek Lichtenberg. Ohne Anmeldung. Diese Veranstaltung wird finanziert durch den Bibliotheksstärkungsfonds.",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_BCXF8JAFQLZW",
    "source": "kulturdaten",
    "title": "I WRITE – Schreibclub/Writing Club",
@@ -23761,7 +24329,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 22
+   "going": 23
   },
   {
    "id": "kulturdaten:E_CJY14NPRWCZ8",
@@ -23847,7 +24415,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by FRIDA - BOBBY - GALERIE",
-   "going": 5
+   "going": 7
   },
   {
    "id": "eventbrite:2005109724161",
@@ -24024,7 +24592,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Darwin Stapel, Jana Falcon, Tommes K. Brandt",
-   "going": 10
+   "going": 11
   },
   {
    "id": "resident_advisor:2558316",
@@ -24200,7 +24768,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: TMSN, Ben Mono, Soela, Julian Bainbridge, Arnaud Denzler",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2610672",
@@ -24377,7 +24945,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Crille & Tamalt, goldie (2), Jaguar, Luna City Express, wannadosomething?",
-   "going": 18
+   "going": 19
   },
   {
    "id": "resident_advisor:2610592",
@@ -24517,7 +25085,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Spacetravel, Yoshitaca",
-   "going": 5
+   "going": 6
   },
   {
    "id": "resident_advisor:2597896",
@@ -24537,7 +25105,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Casual Treatment, DJ Bone, Mischa (2), Mohajer, Kat Davids, Shira Kela",
-   "going": 18
+   "going": 19
   },
   {
    "id": "resident_advisor:2529615",
@@ -24557,7 +25125,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Shishee, Aniza (DE), DJ JUANSOHN, S.Court, RichBeat, DJ Taxiteller",
-   "going": 231
+   "going": 233
   },
   {
    "id": "resident_advisor:2601423",
@@ -24577,7 +25145,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adlas, Connor Wall, Danya (DE), Juri Heidemann, Laura van Hal, Nørbak",
-   "going": 64,
+   "going": 65,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -24603,7 +25171,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ASEC, HAMY, Hemka, Ina Kacz, Marcel Fengler, P.E.A.R.L.",
-   "going": 42,
+   "going": 44,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -25148,6 +25716,64 @@
    ]
   },
   {
+   "id": "kulturdaten:E_SP2CTQ2TDEY8",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_FRKW4K2EHDYQ",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_FJLBDALQXF5S",
+   "source": "kulturdaten",
+   "title": "Sonntagskonzert im Schloss Biesdorf",
+   "start": "2027-01-10T11:00",
+   "end": "2027-01-10T12:00",
+   "allDay": false,
+   "venue": "BALL e.V. Schloss Biesdorf",
+   "address": "Alt-Biesdorf 55, 12683",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Cat in Blues - Eine außergewöhnliche Stimme mit fast grenzenloser dynamischer Bandbreite. Begleitet am Piano zeichnet sie von Balladen, über Jazz bis hin zu bluesigen Einschlägen alles ab. Auf Grund von begrenzter Plätze bitten wir um vorheriger telefonischer Anmeldung.…",
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
    "id": "kulturdaten:E_PLNM4KBQP2NN",
    "source": "kulturdaten",
    "title": "Auch der Duft einer Rose … Brigitte und Heinz Handschick – Malerei und Papierarbeiten aus dem Nachlass",
@@ -25188,6 +25814,25 @@
    "price": "",
    "description": "29. 10. - 23. 12. 2026 . *Eröffnung Mittwoch 28. 10. um 19 Uhr* Begrüßung: Dr. Carola Brückner - Bezirksstadträtin für Kultur Einführung: Dr. Jens-Ole Rey - Künstlerischer Leiter Gotisches Haus . Was geschieht an einer Schwelle – zwischen Innen und Außen, Sichtbarem und…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_75EXT2MKTL1Y",
+   "source": "kulturdaten",
+   "title": "Ausstellung im Frauentreffpunkt Ratswaage",
+   "start": "2027-01-10T14:00",
+   "end": "2027-01-10T00:00",
+   "allDay": false,
+   "venue": "Frauentreffpunkt Ratswaage",
+   "address": "Charlottenstr. 64, 12247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir freuen wir uns auf die Ausstellung “Licht, Farbe, Natur, Atmosphäre” mit Werken in Öl auf Leinwand von der Künstlerin Yan Luo. Die Vernissage findet statt am Sonntag, den 10.01.27 ab 14:00 Uhr. Weitere offene Tage in Anwesenheit der Künstlerin sind am Sonntag, dem 17.01.…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_429PGN54Z318",
@@ -25612,6 +26257,25 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
+   "id": "kulturdaten:E_N2QQ14ZGT9SJ",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-11T09:00",
+   "end": "2027-01-11T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_JSNHH1ND55DL",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -25653,6 +26317,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_Q5QY33D1YCX6",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-11T10:00",
+   "end": "2027-01-11T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_AFH1R82XYP9X",
@@ -26134,6 +26817,26 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_DZJK9FM1BSXG",
+   "source": "kulturdaten",
+   "title": "Jugend für Europa: Antragssprechstunde: DiscoverEU Inklusion (KA155)",
+   "start": "2027-01-11T14:00",
+   "end": "2027-01-11T15:30",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "nightlife"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In Vorbereitung auf die Antragsfrist bietet JUGEND für Europa eine digitale Antragssprechstunde zum Förderformat DiscoverEU Inklusion an. Es handelt sich bei der Veranstaltung um ein offenes Beratungsangebot, um Sie bei der Antragstellung zu unterstützen. Es wird kurz über die…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
    "id": "kulturdaten:E_BELBW6MJNPDT",
    "source": "kulturdaten",
    "title": "Nähen in der Bibliothek",
@@ -26267,6 +26970,25 @@
    "price": "",
    "description": "Die digitale Welt bietet viele Möglichkeiten, kann aber manchmal unübersichtlich wirken. Genau hier setzt das berlinweite Projekt DIGITAL-ZEBRA an: speziell geschultes Bibliothekspersonal – unsere Digital-Lots:innen – unterstützen Sie dabei, sich in der digitalen Welt…",
    "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_6CDESXCKCGE5",
+   "source": "kulturdaten",
+   "title": "Mieterberatung",
+   "start": "2027-01-11T15:00",
+   "end": "2027-01-11T17:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir informieren Sie über Ihre Rechte als Mieter:innen und beraten zum Beispiel zu Mieterhöhungen, Mängeln, Modernisierungsankündigungen, Mietpreisbremse sowie zum Erhalt einer finanziellen Unterstützung wie Wohngeld, Mietkostenzuschuss im sozialen Wohnungsbau, § 9 WoFG und WBS.…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_RSCWR3CERAE4",
@@ -26941,6 +27663,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_188HANKBJ9YQ",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-12T09:00",
+   "end": "2027-01-12T12:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_BHM6SDY8YNTN",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -26982,6 +27723,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_6NLAAPFWANBC",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-12T10:00",
+   "end": "2027-01-12T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_HGCC4PBQWFH8",
@@ -27899,6 +28659,25 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
+   "id": "kulturdaten:E_N75F489C5CG9",
+   "source": "kulturdaten",
+   "title": "Software-Hilfe bei Computer & Handy",
+   "start": "2027-01-12T14:00",
+   "end": "2027-01-12T18:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der Drucker druckt nicht - gestern ging’s noch Kein Problem! *Kostenlose Unterstützung* bei Fragen und Problemen rund um *Computer* (PC oder Notebook) und *Handy* (iPhone oder Android). Egal ob die *Software* spinnt, *Einstellungen* verschwunden sind oder einfach etwas nicht so…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_DAQMF8M1ZPQ7",
    "source": "kulturdaten",
    "title": "Bunter Musik-Mix",
@@ -28505,6 +29284,25 @@
    "area": "Charlottenburg-Wilmersdorf"
   },
   {
+   "id": "kulturdaten:E_7MLZ4NTGFEBC",
+   "source": "kulturdaten",
+   "title": "Parlamentarisches Europaforum: jugend.verteidigt.europa - Kein Raum für Feinde der Demokratie",
+   "start": "2027-01-12T18:30",
+   "end": "2027-01-12T20:30",
+   "allDay": false,
+   "venue": "Deutscher Bundestag, Paul-Löbe-Haus",
+   "address": "Konrad-Adenauer-Straße 1, 10557",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Bedrohungen von Innen und Außen setzen die europäischen Demokratien zunehmend unter Druck. Der russische Angriffskrieg gegen die Ukraine, hybride Bedrohungen und der Aufstieg demokratiefeindlicher Kräfte prägen die Zukunftsängste der jungen Generation. Dabei ist Verteidigung…",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_ACP6DLH51PJJ",
    "source": "kulturdaten",
    "title": "Dialog in Deutsch",
@@ -28821,6 +29619,25 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_EHTMZSBQL17F",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-13T10:00",
+   "end": "2027-01-13T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_H2KS3C5TZ2J1",
    "source": "kulturdaten",
    "title": "Die Flanierfreunde – langsam unterwegs in Kaulsdorf",
@@ -28961,6 +29778,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_SG3FF236BJNN",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-13T10:00",
+   "end": "2027-01-13T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_RZQALB323R1D",
@@ -29503,6 +30340,25 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_DSGNTZ31RDZQ",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T19:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_3RFZZM1R6EK4",
    "source": "kulturdaten",
    "title": "Kinder Kinder",
@@ -29836,25 +30692,6 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_CH85X1CP5ND2",
-   "source": "kulturdaten",
-   "title": "Basteln für Kinder - 2 x Monat",
-   "start": "2027-01-13T16:00",
-   "end": "2027-01-13T17:30",
-   "allDay": false,
-   "venue": "Bettina-von-Arnim-Bibliothek",
-   "address": "Schönhauser Allee 75, 10439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "music"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Alle zwei Wochen gibt es ein offenes Bastelangebot im Veranstaltungsraum der Bibliothek (nach der Eingangstür links). Hier gibt es wechselnde Angebote für Kinder ab 4 Jahre. Es darf nach herzenslust geschnitten, geklebt, gesteckt und gefaltet werden. Das Angebot ist kostenlos.…",
-   "area": "Pankow"
-  },
-  {
    "id": "kulturdaten:E_J54CWJW7D1QN",
    "source": "kulturdaten",
    "title": "Busch in Berlin: Co-Habitate",
@@ -29874,6 +30711,25 @@
    "area": "Pankow"
   },
   {
+   "id": "kulturdaten:E_3GWEEQMSPA96",
+   "source": "kulturdaten",
+   "title": "Digital-Sprechstunde für Senior*innen",
+   "start": "2027-01-13T16:00",
+   "end": "2027-01-13T17:30",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "other"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Stellen Sie Ihre Fragen zu den Themen: Smartphones, Tablets, soziale Medien oder Internetanwendungen Kommen Sie vorbei und entdecken Sie die digitale Welt in einer entspannten Atmosphäre im Konferenzraum, 3. Etage! Freies Angebot | Offene Sprechstunde Termine bauen nicht…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_S5G73SR62C99",
    "source": "kulturdaten",
    "title": "Digital-Sprechstunde in der Bruno-Lösche-Bibliothek",
@@ -29890,7 +30746,13 @@
    "free": true,
    "price": "",
    "description": "In unserer Digital-Sprechstunde können Sie Fragen zu unseren eBooks, digitalen Angeboten oder dem Bibliothekskatalog (OPAC) stellen. Haben Sie Fragen bei der Bedienung der entliehenen Tolino-Geräte? Wir helfen gerne. Ohne Anmeldung.",
-   "area": "Mitte"
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_1QYRAQD3KQTY",
@@ -29987,7 +30849,13 @@
    "free": true,
    "price": "",
    "description": "Help for self-help with repairing small household appliances Those with technical and manual skills can share them – those without can benefit from the expertise of our specialists. Repairing things is fun and often easier than you think! In a relaxed atmosphere, it's all about…",
-   "area": "Pankow"
+   "area": "Pankow",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_P4TQ615CGKGK",
@@ -30217,6 +31085,26 @@
    "price": "",
    "description": "Wir treffen uns etwa einmal im Monat und sprechen bei jedem Termin über ein anderes Buch, das zuvor eigenständig gelesen wird. Im Mittelpunkt stehen vor allem Romane und autobiografische Literatur des 20. und 21. Jahrhunderts, mit besonderem Augenmerk auf weibliche und…",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_7RAH812PJLAZ",
+   "source": "kulturdaten",
+   "title": "Die Wirklichkeit unter Beschuss - Desinformation, Lügen und Vertrauenskrise",
+   "start": "2027-01-13T18:00",
+   "end": "2027-01-13T00:00",
+   "allDay": false,
+   "venue": "Janusz- Korczak-Bibliothek",
+   "address": "Berliner Straße 120/121, 13187",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "h2. Wie gefährdet sind unsere Demokratie und unser Zusammenleben durch gezielte Desinformation? Die Janusz-Korczak-Bibliothek lädt in Kooperation mit der Bundesakademie für Sicherheitspolitik (BAKS) zu einer spannenden Diskussion über die Herausforderungen durch…",
+   "area": "Pankow"
   },
   {
    "id": "eventbrite:1999294532767",
@@ -30714,6 +31602,25 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
+   "id": "kulturdaten:E_9AZC1ZFE7EW1",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-14T10:00",
+   "end": "2027-01-14T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_3GW58M7M4YB7",
    "source": "kulturdaten",
    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
@@ -30778,7 +31685,7 @@
    ]
   },
   {
-   "id": "kulturdaten:E_PXKECEJ9A7TC",
+   "id": "kulturdaten:E_9RG7S747HAF3",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-14T10:00",
@@ -30842,6 +31749,26 @@
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
   },
   {
+   "id": "kulturdaten:E_889Q1GAXRKMC",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-14T10:00",
+   "end": "2027-01-14T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_ZPLNSBDB5YQ2",
    "source": "kulturdaten",
    "title": "Künstlerisches Forschungsprojekt Sediment",
@@ -30898,7 +31825,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_9P275F5FBM82",
+   "id": "kulturdaten:E_7GPBPTHDXBLE",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-14T10:00",
@@ -31479,6 +32406,64 @@
    ]
   },
   {
+   "id": "kulturdaten:E_NYRGFCRARXEX",
+   "source": "kulturdaten",
+   "title": "Digitalität im Alltag - Techniksprechstunde",
+   "start": "2027-01-14T14:00",
+   "end": "2027-01-14T17:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In den Techniksprechstunden können individuelle Fragen geklärt und Workshop-Inhalte vertieft werden. *In Kooperation mit StuCo, die studentische Computerhilfe.* Teilnahme kostenlos, ohne Anmeldung",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_YLX85153KFX5",
+   "source": "kulturdaten",
+   "title": "Infostand der Mobilen Stadtteilarbeit Fennpfuhl",
+   "start": "2027-01-14T14:00",
+   "end": "2027-01-14T16:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "donnerstags 14-16 Uhr Ort der Begegnung und der Information zu verschiedenen Angeboten und Veranstaltungen im Kiez.",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_ZGZSAXFKGCQQ",
+   "source": "kulturdaten",
+   "title": "Jugend für Europa: Zentrale Informationsveranstaltung zu den EU-Jugendprogrammen Erasmus+ Jugend und Europäisches Solidaritätskorps",
+   "start": "2027-01-14T14:00",
+   "end": "2027-01-14T16:00",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Für das Jahr 2027 lautet Ihr Vorsatz “(Mehr) Europäische Projekte”? Die EU-Jugendprogramme Erasmus+ Jugend und Europäisches Solidaritätskorps bieten Ihnen hierfür die passenden Förderformate und den umfassenden Überblick bietet die Zentrale Informationsveranstaltung. Die…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
    "id": "kulturdaten:E_8PNX5672WPK3",
    "source": "kulturdaten",
    "title": "Leseclub",
@@ -31498,6 +32483,25 @@
    "price": "",
    "description": "Im Leseclub, gefördert von der Stiftung Lesen, entdecken Kinder die Freude am Lesen und erweitern spielerisch ihre Welt. Gemeinsames Lesen, Leselernspiele, kreative Workshops bieten eine Vielzahl an Aktivitäten. Ehrenamtliche Betreuer:innen, die pädagogisch geschult sind,…",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_6CNPDSPA33KF",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-14T15:00",
+   "end": "2027-01-14T18:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_SEJFTR6TMGL6",
@@ -31620,6 +32624,25 @@
    "price": "",
    "description": "Jeden Mittwoch um 16:00 Uhr wird in der Kinderbibliothek ein Bilderbuchkino vorgelesen. Alle Kinder, Eltern und Familien sind herzlich eingeladen mitzumachen und gemeinsam in abwechslungsreiche Geschichten einzutauchen. Keine Anmeldung notwendig.",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_MZDZ34LKZH5Z",
+   "source": "kulturdaten",
+   "title": "Canasta Spielen + Lernen",
+   "start": "2027-01-14T16:00",
+   "end": "2027-01-14T18:00",
+   "allDay": false,
+   "venue": "Wolfdietrich-Schnurre-Bibliothek",
+   "address": "Bizetstraße 41, 13088",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Canasta ist ein Kartenspiel aus der Rommé-Familie (meist für 4 Personen in zwei Teams, aber auch zu zweit, dritt oder sechst spielbar), bei dem ihr Karten gleichen Werts sammelt, auslegt und so schnell wie möglich 5.000 Punkte erreicht. Wir spielen und lernen gemeinsam, alle…",
+   "area": "Pankow"
   },
   {
    "id": "kulturdaten:E_RHT9DK3JA7D3",
@@ -32016,6 +33039,25 @@
    "description": "Hosted by LangChain Events"
   },
   {
+   "id": "kulturdaten:E_5SZF917Z7HAC",
+   "source": "kulturdaten",
+   "title": "Deutschlands Wirtschaft und Gesellschaft resilient aufstellen",
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T20:00",
+   "allDay": false,
+   "venue": "Akademie der Konrad-Adenauer-Stiftung",
+   "address": "Tiergartenstraße 35, 10785",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Austausch mit Dänemark Angesichts geopolitischer Vewerfungen stehen Deutschland und Europa vor der Frage, wie sie ihre Wirtschaft und Gesellschaft resilient aufstellen. In der Veranstaltung wird der Resilienz-Begriff aus verschiedenen Perspektiven beleuchtet – mit einer…",
+   "area": "Mitte"
+  },
+  {
    "id": "kulturdaten:E_M4WDQTSLC1WE",
    "source": "kulturdaten",
    "title": "Volleyball IV",
@@ -32315,6 +33357,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_YF8ZZ3SR2YEH",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-15T09:00",
+   "end": "2027-01-15T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_AQ15BN17SWXX",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -32415,6 +33476,25 @@
    "price": "",
    "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_C4TC4DLCT3D2",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-15T10:00",
+   "end": "2027-01-15T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_92LCH2PJ2EJ5",
@@ -32577,6 +33657,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_C576CSC8HFAP",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-15T10:00",
+   "end": "2027-01-15T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_F7LRB9RDLMJ4",
@@ -34478,6 +35578,45 @@
    ]
   },
   {
+   "id": "kulturdaten:E_ZHETMR8JMWXJ",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-16T11:00",
+   "end": "2027-01-16T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_SPDTN962HK7F",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-16T11:00",
+   "end": "2027-01-16T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_SNMKDCZT54K6",
    "source": "kulturdaten",
    "title": "Schach AG in der Bezirkszentralbibliothek Tempelhof",
@@ -34766,6 +35905,25 @@
    "price": "",
    "description": "Programmiere die kleinen Roboter mit Stift und Papier oder einer App und steuere sie durch unsere Landschaften. Im Makerspace der Humboldt-Bibliothek lernst du den kreativen Umgang mit Technik. Wir basteln mit Elektronik, programmieren Roboter, drehen unsere eigenen Trickfilme…",
    "area": "Reinickendorf"
+  },
+  {
+   "id": "kulturdaten:E_SYGRHC7ESPJ5",
+   "source": "kulturdaten",
+   "title": "AWOAktiv-Mobil - Gemeinsam spielend älter werden",
+   "start": "2027-01-16T14:00",
+   "end": "2027-01-16T00:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Das AktivMobil ist eine mobile Begegnungsstätte mit unterschiedlichen Spiel- und Unterhaltungsmaterialien. Sie verbindet Spiel mit aktiver Gesundheitsprävention. Bekannte Gesellschaftsspiele, abwechslungsreiche Geschicklichkeitsübungen, Logik-Spiele und Bewegungsangebotefördern…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_TL3WSAK7N143",
@@ -35613,6 +36771,45 @@
    ]
   },
   {
+   "id": "kulturdaten:E_7GW8H16FFXTN",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-17T11:00",
+   "end": "2027-01-17T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
+   "id": "kulturdaten:E_Q3FZ51JT9RRQ",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-17T11:00",
+   "end": "2027-01-17T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_P4J1KLGNMZ7Z",
    "source": "kulturdaten",
    "title": "Schüler:innenvorspiel der Klavier- und Akkordeonklasse",
@@ -35691,6 +36888,25 @@
    "price": "",
    "description": "Erklimmen Sie die Gebirgslandschaft des Tierparks! Das Himalaya als höchstes Gebirge unseres Planeten ist von unzähligen Sagen und Mythen umgeben. Die dort lebende Tierwelt ist mindestens genauso geheimnisvoll. Im Tierpark Berlin begegnen Sie den Tieren der Himalaya-Region in…",
    "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_RNDTBGSKM8XX",
+   "source": "kulturdaten",
+   "title": "Ausstellung im Frauentreffpunkt Ratswaage",
+   "start": "2027-01-17T14:00",
+   "end": "2027-01-17T00:00",
+   "allDay": false,
+   "venue": "Frauentreffpunkt Ratswaage",
+   "address": "Charlottenstr. 64, 12247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir freuen wir uns auf die Ausstellung “Licht, Farbe, Natur, Atmosphäre” mit Werken in Öl auf Leinwand von der Künstlerin Yan Luo. Die Vernissage findet statt am Sonntag, den 10.01.27 ab 14:00 Uhr. Weitere offene Tage in Anwesenheit der Künstlerin sind am Sonntag, dem 17.01.…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_6L4FH2LY148H",
@@ -35956,6 +37172,25 @@
    ]
   },
   {
+   "id": "kulturdaten:E_NX6F75GF41BM",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-18T09:00",
+   "end": "2027-01-18T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_H7PGQ7WNL3B1",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -36017,6 +37252,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_AKGBXF4MG2T9",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-18T10:00",
+   "end": "2027-01-18T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_HDXGRSQKBQ4P",
@@ -36600,6 +37854,25 @@
    "area": "Tempelhof-Schöneberg"
   },
   {
+   "id": "kulturdaten:E_S9DY524P7ATJ",
+   "source": "kulturdaten",
+   "title": "Mieterberatung",
+   "start": "2027-01-18T15:00",
+   "end": "2027-01-18T17:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir informieren Sie über Ihre Rechte als Mieter:innen und beraten zum Beispiel zu Mieterhöhungen, Mängeln, Modernisierungsankündigungen, Mietpreisbremse sowie zum Erhalt einer finanziellen Unterstützung wie Wohngeld, Mietkostenzuschuss im sozialen Wohnungsbau, § 9 WoFG und WBS.…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_DTCJBHNW4N8Y",
    "source": "kulturdaten",
    "title": "Game Maker Lounge in der Bibliothek am Luisenbad",
@@ -36677,6 +37950,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_TSKYP9MAHRW3",
+   "source": "kulturdaten",
+   "title": "Hilfe! Die KI klaut meinen Job?",
+   "start": "2027-01-18T16:00",
+   "end": "2027-01-18T00:00",
+   "allDay": false,
+   "venue": "Helene-Nathan-Bibliothek",
+   "address": "Karl-Marx-Straße 66, 12043",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Der Jahresbeginn ist perfekt, um sich die eigene berufliche Situation bewusst zu machen und zu handeln. Ist meine derzeitige Tätigkeit von Veränderungen betroffen? Welche Tätigkeiten übernimmt die KI jetzt und zukünftig? Welche Bereiche bleiben? Bin ich zufrieden oder würde ich…",
+   "area": "Neukölln"
+  },
+  {
    "id": "kulturdaten:E_PDS83A2S2AF1",
    "source": "kulturdaten",
    "title": "Kleine Schillerei",
@@ -36732,6 +38024,25 @@
    "price": "",
    "description": "Offene Sprechstunde für alle, die Nachhilfe für Computer, Handy use. brauchen. Kostenfrei und ohne Anmeldung. In der Heinrich-Böll-Bibliothek.",
    "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_P9GP1T9LMPKY",
+   "source": "kulturdaten",
+   "title": "Offener Buch-Club \"Krimi-Kreis\"",
+   "start": "2027-01-18T16:00",
+   "end": "2027-01-18T18:30",
+   "allDay": false,
+   "venue": "Humboldt-Bibliothek Tegel",
+   "address": "Karolinenstraße 19, 13507",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie lesen gerne Krimis und wollen sich mit Gleichgesinnten austauschen? Dann sind Sie im offenen Krimi-Kreis genau richtig! Hier treffen sich Krimi-Fans einmal im Monat in der Humboldt-Bibliothek – unverbindlich und jeden Alters. Ohne vorherige Anmeldung Der offene Krimi-Kreis…",
+   "area": "Reinickendorf"
   },
   {
    "id": "kulturdaten:E_7ZA6BP7QYHDW",
@@ -37141,6 +38452,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_DXXC93MCYWG7",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-19T09:00",
+   "end": "2027-01-19T12:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_ZJA11KN17CMM",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -37202,6 +38532,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_ASQD784BAM5J",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-19T10:00",
+   "end": "2027-01-19T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_9PHQJFDBEQKS",
@@ -37345,6 +38694,25 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_BWZA43HXADTA",
+   "source": "kulturdaten",
+   "title": "Jugend für Europa: Spotlight.ESK: Wirkung von Freiwilligenprojekten stärken",
+   "start": "2027-01-19T10:00",
+   "end": "2027-01-19T11:30",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Online-Fortbildungsreihe zum Europäischen Solidaritätskorps Im Fokus des zehnten Spotlight.ESK steht das Thema: \"Wirkung von Freiwilligenprojekten stärken“ Was verstehen wir unter Wirkungen im ESK-Kontext? Welche Arten von Wirkungen kann ein ESK-Freiwilligenprojekt erreichen?…",
+   "area": "Charlottenburg-Wilmersdorf"
   },
   {
    "id": "kulturdaten:E_4K6N78GEEBZM",
@@ -37805,25 +39173,6 @@
    ]
   },
   {
-   "id": "kulturdaten:E_8NNKRS9HSD5Z",
-   "source": "kulturdaten",
-   "title": "E-Book-Reader Sprechstunde",
-   "start": "2027-01-19T12:00",
-   "end": "2027-01-19T16:00",
-   "allDay": false,
-   "venue": "Mittelpunktbibliothek Wilhelm Liebknecht / Namik Kemal",
-   "address": "Adalbertstraße 2, 10999",
-   "url": "",
-   "image": "",
-   "categories": [
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Hilfe bei Fragen rund um den Tolino und das Herunterladen von E-Books aus dem VÖBB Dienstag 12-16 Uhr * Bitte vorher anmelden unter 030-5058 5225 oder vor Ort",
-   "area": "Friedrichshain-Kreuzberg"
-  },
-  {
    "id": "kulturdaten:E_Z4HZQ2FPKM1J",
    "source": "kulturdaten",
    "title": "Martin Colden: »Notate« – 15. Egmont-Schaefer-Preis für Zeichnung 2026",
@@ -37861,7 +39210,13 @@
    "free": true,
    "price": "",
    "description": "Dienstags und donnerstags von 12 – 14 Uhr sowie mittwochs von 18-20 Uhr lädt die Ingeborg-Bachmann-Bibliothek zum offenen Handarbeitstreff ein. Ob Stricken, Häkeln, Nähen oder Stricken – hier können alle, die gerne kreativ mit Nadel und Faden arbeiten, gemeinsam an ihren…",
-   "area": "Charlottenburg-Wilmersdorf"
+   "area": "Charlottenburg-Wilmersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_85323YS6BJ9C",
@@ -38981,6 +40336,25 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_7HKLZSDWBLNQ",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-20T10:00",
+   "end": "2027-01-20T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_C92CBQJH1WMS",
    "source": "kulturdaten",
    "title": "Die Flanierfreunde – langsam unterwegs in Kaulsdorf",
@@ -39140,6 +40514,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_9FMXM6QBP5YY",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-20T10:00",
+   "end": "2027-01-20T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_SQA6BN8T5TBA",
@@ -39653,6 +41047,25 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
+   "id": "kulturdaten:E_2LFFGX8TGDLL",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-20T13:00",
+   "end": "2027-01-20T19:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_7DEC9TD8F28N",
    "source": "kulturdaten",
    "title": "Kinder Kinder",
@@ -40002,6 +41415,25 @@
    "price": "",
    "description": "h3. Ausstellung vom 05.12.2026 bis 30.01.2027 Das IAK befindet sich in einem Betongebäude mitten im Querumer Forst. Studentische Projekte fragen danach, wie im Institut Räume entstehen können, die nicht aus­schließlich aus menschlicher Perspektive gedacht sind und die somit…",
    "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_591T9JE2WHF7",
+   "source": "kulturdaten",
+   "title": "Digital-Sprechstunde für Senior*innen",
+   "start": "2027-01-20T16:00",
+   "end": "2027-01-20T17:30",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "other"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Stellen Sie Ihre Fragen zu den Themen: Smartphones, Tablets, soziale Medien oder Internetanwendungen Kommen Sie vorbei und entdecken Sie die digitale Welt in einer entspannten Atmosphäre im Konferenzraum, 3. Etage! Freies Angebot | Offene Sprechstunde Termine bauen nicht…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_JAKAXS5WCXHM",
@@ -40569,6 +42001,25 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
+   "id": "kulturdaten:E_MMHMNEBAQQ4T",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_8ATR181B68KJ",
    "source": "kulturdaten",
    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
@@ -40669,6 +42120,45 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_EB7KMNW6C67X",
+   "source": "kulturdaten",
+   "title": "Jugend für Europa: Info- und Antragssprechstunde: Jugendbegegnungen und Fachkräftemobilitäten",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T12:00",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "In Vorbereitung auf die Antragsfrist am 11. Februar 2027 bietet JUGEND für Europa eine digitale Info- und Antragssprechstunde zu den Formaten Jugendbegegnungen (KA152) und Fachkräftemobilitäten (KA153) an. Es werden zunächst die beiden Förderformate vorgestellt und es wird…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_MRN8H6HFDHXL",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-21T10:00",
+   "end": "2027-01-21T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_Y66512K6N75L",
@@ -40875,6 +42365,25 @@
    "free": true,
    "price": "",
    "description": "Beratung 60+ informiert über Themen rund um Ruhestand und Zuverdienst, kostenfreie Angebote und Veranstaltungen in der Nähe sowie über Gruppen und Aktivitäten gegen Einsamkeit. Das Gespräch ist kostenfrei, vertraulich und individuell. Die Beratung 60+ ist ein Projekt des…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "kulturdaten:E_2FNR7X91MKFJ",
+   "source": "kulturdaten",
+   "title": "Gesundheitscafé 55+ | Eine Veranstaltung des donnerstags+",
+   "start": "2027-01-21T10:30",
+   "end": "2027-01-21T00:00",
+   "allDay": false,
+   "venue": "Heinrich-Schulz- Bibliothek",
+   "address": "Otto-Suhr-Allee 98, 10585",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Einmal im Monat treffen wir uns in geselliger Runde zum Austausch über Gesundheitsthemen der zweiten Lebenshälfte. Ins Jahr 2027 starten wir mit dem Thema „Trockene Augen“. Apothekerin Dr. Sabine Knoll-Schütze erklärt, warum die Augen besonders in der Winterzeit trocken sind…",
    "area": "Charlottenburg-Wilmersdorf"
   },
   {
@@ -41326,6 +42835,47 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
+   "id": "kulturdaten:E_WSESWR1RDHXK",
+   "source": "kulturdaten",
+   "title": "Infostand der Mobilen Stadtteilarbeit Fennpfuhl",
+   "start": "2027-01-21T14:00",
+   "end": "2027-01-21T16:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "donnerstags 14-16 Uhr Ort der Begegnung und der Information zu verschiedenen Angeboten und Veranstaltungen im Kiez.",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_RQCAQ683TY2F",
+   "source": "kulturdaten",
+   "title": "Musiktheater: Wir entwickeln ein Müllsical! | Eine Veranstaltung des donnerstags+",
+   "start": "2027-01-21T14:00",
+   "end": "2027-01-21T16:00",
+   "allDay": false,
+   "venue": "Heinrich-Schulz- Bibliothek",
+   "address": "Otto-Suhr-Allee 98, 10585",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music",
+    "stage",
+    "art",
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Zero Waste – Steckt da Musik drin? Na klar! Hier passen Müllvermeidung und Kunst perfekt zusammen. Gemeinsam entwickeln wir in einer fünfteiligen Workshopreihe das Müllsical Charlottenburg-Wilmersdorf. Leiterin Hester Cnossen führt durch den kreativen Prozess. Im Juni 2027…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
    "id": "kulturdaten:E_1A3MLF7GFSGE",
    "source": "kulturdaten",
    "title": "Repair-Café",
@@ -41343,6 +42893,64 @@
    "price": "",
    "description": "Zweimal im Monat trifft sich eine Gruppe handwerklich begabter Nachbarn und rettet, was noch zu retten ist. Bitte melden Sie sich vorab unter Telefon (030) 23 00 50 26 an. Sie erhalten dann einen Termin. Pro Person ist die Reparatur von einem Gegenstand möglich. Ein Angebot des…",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_JE7FK5PTTA1H",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-21T15:00",
+   "end": "2027-01-21T18:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_7BFC622C8ETK",
+   "source": "kulturdaten",
+   "title": "Digitalität im Alltag - Workshops",
+   "start": "2027-01-21T15:00",
+   "end": "2027-01-21T16:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Die Workshops, durchgeführt von digital affinen Studierenden der Studierenden Computerhilfe, vermitteln in einem einstündigen Kurs Grundlagen zu Themen wie Dateien- und Ordnerverwaltung, Virenschutz, Online-Banking, oder Bedienen und Einrichten der Jobcenter-App. In der…",
+   "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_TNLE34Q7NH2X",
+   "source": "kulturdaten",
+   "title": "Jugend für Europa: Inklusionsförderung in Erasmus+ Jugend, Erasmus+ Sport und dem Europäischen Solidaritätskorps: Was ist möglich und was gibt es zu beachten?",
+   "start": "2027-01-21T15:00",
+   "end": "2027-01-21T16:30",
+   "allDay": false,
+   "venue": "Online",
+   "address": "",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Info- und Sprechstunde zur Inklusionsförderung Angebote der europäischen Jugendarbeit sowie des Breitensports sollen allen (jungen) Menschen offenstehen. Für einige Personen ist eine Projektteilnahme jedoch mit höheren Hürden verbunden – zum Beispiel im Zusammenhang mit…",
+   "area": "Charlottenburg-Wilmersdorf"
   },
   {
    "id": "kulturdaten:E_PA4Z6AHAZ3WT",
@@ -41833,6 +43441,25 @@
    "area": "Pankow"
   },
   {
+   "id": "kulturdaten:E_LFBYCGRZZ664",
+   "source": "kulturdaten",
+   "title": "Strom- und Gaspreise und Nebenkostenabrechnung - Haushaltskosten senken mit den Energiespar-Tipps der caritas.",
+   "start": "2027-01-21T16:30",
+   "end": "2027-01-21T00:00",
+   "allDay": false,
+   "venue": "Dietrich-Bonhoeffer-Bibliothek",
+   "address": "Brandenburgische Str. 2, 10713",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wie lassen sich mit einfachen Mittel Energiekosten senken? Die Berater der caritas (bekannt durch den „StromSpar-Check“) stellen zu verschiedenen Themen unkomplizierte Möglichkeiten vor, bares Geld einzusparen! 14.1. „Optimal Heizen, Lüften und Schimmel Ursachen verstehen“…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
    "id": "kulturdaten:E_QT6TCQZQ3CF9",
    "source": "kulturdaten",
    "title": "Vorlesen mit den Stadtteilmüttern auf Türkisch und Arabisch",
@@ -42051,6 +43678,25 @@
    "area": "Neukölln"
   },
   {
+   "id": "kulturdaten:E_S9Z6XS69DNQW",
+   "source": "kulturdaten",
+   "title": "Aufbruch oder Absturz: Welche Zukunft hat die Sozialdemokratie in Europa?",
+   "start": "2027-01-21T18:30",
+   "end": "2027-01-21T20:30",
+   "allDay": false,
+   "venue": "Europäische Akademie Berlin",
+   "address": "Bismarckallee 46/48, 14193",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Aufzeichnung einer Radiosendung Die älteste Partei Deutschlands steckt in der Krise. Die SPD dümpelt landesweit bei Zustimmungswerten zwischen 12 und 16 Prozent. Volkspartei war gestern, so scheint es. Auch der Blick auf Europa zeigt ein ähnliches Bild. In Frankreich ist die…",
+   "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
    "id": "luma:evt-dfeQqkCdrLGPOAq",
    "source": "luma",
    "title": "❄️Open Mic & Creative Night w/ Mobile Pizza🍕",
@@ -42067,7 +43713,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 40
+   "going": 41
   },
   {
    "id": "kulturdaten:E_X12HFYQ4H2Z5",
@@ -42258,6 +43904,25 @@
    "area": "Mitte"
   },
   {
+   "id": "kulturdaten:E_Z7EEWP7G2LG1",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-22T09:00",
+   "end": "2027-01-22T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_7XAQJT1LTZHA",
    "source": "kulturdaten",
    "title": "Symposium: Sichtbarwerden. Josef Kaiser und die Architekturen der DDR",
@@ -42360,6 +44025,25 @@
    "price": "",
    "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_CZTE25GH2ZAZ",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-22T10:00",
+   "end": "2027-01-22T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_51XJYAYBNQNN",
@@ -42503,6 +44187,26 @@
    "free": true,
    "price": "",
    "description": "Der in Berlin und Hongkong lebende Künstler Isaac Chong Wai führt in der kommenden Duo-Ausstellung in der Schwartzschen Villa einen posthumen Dialog mit Käthe Kollwitz, einer der bedeutendsten deutschen Künstlerinnen des 20. Jahrhunderts. Thematisch stehen in der von Christine…"
+  },
+  {
+   "id": "kulturdaten:E_THLES1E9ZCCY",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-22T10:00",
+   "end": "2027-01-22T17:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_9XQ24BSSPP31",
@@ -42941,6 +44645,31 @@
    "price": "",
    "description": "Spiel, Spaß & gute Gespräche! Lust auf einen gemütlichen Nachmittag mit Gesellschaftsspielen? Dann komm vorbei! Ob altbekannte Klassiker oder moderne Brettspiele – bei uns stehen gemeinsames Spielen, nette Begegnungen und eine schöne Zeit im Mittelpunkt. Alle sind herzlich…",
    "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_R1Y2YGLZPQ35",
+   "source": "kulturdaten",
+   "title": "22. Geburtstag des Bürgerhauses Südspitze",
+   "start": "2027-01-22T14:00",
+   "end": "2027-01-22T18:00",
+   "allDay": false,
+   "venue": "BALL e.V. Bürgerhaus Südspitze",
+   "address": "Marchwitzastrasse 24-26, 12681",
+   "url": "",
+   "image": "",
+   "categories": [
+    "music"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Anmeldung bis 18.01.27 über +49305422155 Wie die Zeit fliegt ! Der BALL e.V. schaut gemeinsam mit unseren Besuchern, Weggefährten und geschätzten Gästen gemeinsam zurück auf 22 Jahre Arbeit für das Gemeinwohl und ein warmes Kiez im Bürgerhaus Südspitze – und wir schauen…",
+   "area": "Marzahn-Hellersdorf",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_9Z62HMDGH75E",
@@ -44011,6 +45740,25 @@
    ]
   },
   {
+   "id": "kulturdaten:E_PBMN22RFSPET",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-23T11:00",
+   "end": "2027-01-23T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
+  },
+  {
    "id": "kulturdaten:E_HSKFWRDAGQ9G",
    "source": "kulturdaten",
    "title": "Konzert der Fachgruppe Streichinstrumente",
@@ -44034,6 +45782,26 @@
      "url": ""
     }
    ]
+  },
+  {
+   "id": "kulturdaten:E_QNCTSNXW8FR6",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-23T11:00",
+   "end": "2027-01-23T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_C3XKT8JTJBP5",
@@ -44093,6 +45861,25 @@
    "price": "",
    "description": "Egal, ob ihr Karten tauscht oder Pokémon Go spielt: Tauscht euch aus!",
    "area": "Pankow"
+  },
+  {
+   "id": "kulturdaten:E_7RH6P39TNFEY",
+   "source": "kulturdaten",
+   "title": "Faschingsmasken basteln",
+   "start": "2027-01-23T13:00",
+   "end": "2027-01-23T17:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "social"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Kreativ in die Faschingszeit Ein kostenfreies Angebot der Stadtbibliothek Lichtenberg, ohne Anmeldung. Das Wochenendprogramm der Anna-Seghers-Bibliothek wird im Rahmen des Förderprogramms „Kultur und Bibliotheken im Stadtteil – KUBIST“ umgesetzt.",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_7LF26ETBXHP5",
@@ -44450,26 +46237,6 @@
    "area": "Spandau"
   },
   {
-   "id": "kulturdaten:E_N69DNS6CA3MK",
-   "source": "kulturdaten",
-   "title": "DENKMAL UM. georgia Krawiec",
-   "start": "2027-01-24T10:00",
-   "end": "2027-01-24T17:00",
-   "allDay": false,
-   "venue": "Zitadelle Spandau",
-   "address": "Am Juliusturm 64, 13599",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "talks"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Voraussichtlich bis März 2027 an verschiedenen Orten auf dem Gelände der Zitadelle . *Drei Camera-Obscura-Objekte projizieren Geschichte* Mit dem früheren Laborgebäude, dem heutigen Gerd-Steinmöller-Künstlerhaus, dem ehemaligen Toxikologischen Institut auf der Bastion…",
-   "area": "Spandau"
-  },
-  {
    "id": "kulturdaten:E_WM4XGHXWL68L",
    "source": "kulturdaten",
    "title": "Eine andere Italienische Reise. Der Zweite Weltkrieg in Italien: Orte, Geschichte und Erinnerungen",
@@ -44486,7 +46253,13 @@
    "free": true,
    "price": "",
    "description": "Italien ist für viele ein Sehnsuchtsort. Die Ausstellung Eine andere italienische Reise lädt dazu ein, das Land aus einer anderen Perspektive zu entdecken: als Schauplatz von Faschismus, Krieg, deutscher Besatzung, Widerstand und Erinnerung. Anhand von historischen Orten,…",
-   "area": "Treptow-Köpenick"
+   "area": "Treptow-Köpenick",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "luma:evt-8E09w8MoM6a6idc",
@@ -44527,6 +46300,10 @@
    "description": "Seit 25 Jahren bewahrt, erforscht und ver­mittelt das Museum Pankow die Geschichte(n) eines Bezirks, der so viel­fältig ist wie seine Orts­teile. Die Jubi­läums­aus­stellung lädt Sie dazu ein, auf Ent­deckungs­reise zu gehen – zu Projekten, Erinnerungen und Ko­operationen,…",
    "area": "Pankow",
    "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    },
     {
      "source": "kulturdaten",
      "url": ""
@@ -44609,7 +46386,13 @@
    "free": true,
    "price": "",
    "description": "Um einen vertiefenden Blick auf das Jahresthema Heimsuchungen/Hauntings zu richten ist der Künstler Qusay Awad eingeladen ein künstlerisches Forschungsprojekt umzusetzen. Ziel des Projekts ist es im Hinblick auf das kommende Jubiläumsjahr 2027, die zehnjährige…",
-   "area": "Mitte"
+   "area": "Mitte",
+   "alsoOn": [
+    {
+     "source": "kulturdaten",
+     "url": ""
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_ECSNSPA2JD1R",
@@ -44698,25 +46481,6 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_GTC4BFL5AENR",
-   "source": "kulturdaten",
-   "title": "Sonderausstellung \"Schinkels Bauakademie: Alles noch da?!\"",
-   "start": "2027-01-24T10:00",
-   "end": "2027-01-24T18:00",
-   "allDay": false,
-   "venue": "PETRI Berlin",
-   "address": "Kleine Gertraudenstraße 8, 10178",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art"
-   ],
-   "free": null,
-   "price": "",
-   "description": "Das PETRI Berlin widmet sich ab dem 11. Dezember 2026 erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische…",
-   "area": "Mitte"
-  },
-  {
    "id": "kulturdaten:E_3Z98R61F3EZG",
    "source": "kulturdaten",
    "title": "Von Häusern und Menschen. Wohnen im Wandel",
@@ -44736,26 +46500,6 @@
    "price": "",
    "description": "*Wohnen im Wandel in Prenzlauer Berg* Seit der Friedlichen Revolution 1989 hat sich der Prenzlauer Berg grundlegend verändert. Der Ortsteil steht exemplarisch für viele Entwicklungen und Klischees: Freiräume und Opposition, Kunst und Kreativität, Arbeiterbezirk und…",
    "area": "Pankow"
-  },
-  {
-   "id": "kulturdaten:E_FTPQ5JL4NSPG",
-   "source": "kulturdaten",
-   "title": "Wie erinnern wir? Wie erinnerst du? | Eine Ausstellung über Wandel und Bedeutung von Gedenken",
-   "start": "2027-01-24T10:00",
-   "end": "2027-01-24T18:00",
-   "allDay": false,
-   "venue": "Dokumentationszentrum NS-Zwangsarbeit",
-   "address": "Britzer Straße 5, 12439",
-   "url": "",
-   "image": "",
-   "categories": [
-    "art",
-    "social"
-   ],
-   "free": true,
-   "price": "",
-   "description": "Die Ausstellung lädt dazu ein, Erinnerung als etwas Persönliches und zugleich Gemeinschaftliches zu entdecken. Am historischen Ort des ehemaligen NS-Zwangsarbeitslagers gibt die Ausstellung Einblicke in die Geschichte des Geländes und die Entwicklung zum heutigen…",
-   "area": "Treptow-Köpenick"
   },
   {
    "id": "kulturdaten:E_Z1YTTGG3WZDY",
@@ -44877,7 +46621,7 @@
    "area": "Lichtenberg"
   },
   {
-   "id": "kulturdaten:E_6HD99AN6NYR3",
+   "id": "kulturdaten:E_LAL9ZTABPZFH",
    "source": "kulturdaten",
    "title": "Ausstellung Jürgen Wittdorf und Andreas Fux – Grafiken und Fotos",
    "start": "2027-01-24T11:00",
@@ -44892,7 +46636,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Das Museum Lichtenberg präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST, der sich auf diesem Gebiet ein hervorragendes Renommee erarbeitet hat. Gezeigt werden…",
+   "description": "Das Museum präsentiert künstlerische Positionen zum Thema queeres Leben in Lichtenberg. Kuratiert wird die Ausstellung von Stephan Koal, dem Leiter des Kunstvereins Ost – KVOST. Gezeigt werden Werke von zwei mit Lichtenberg verbundenen Künstler*innen: Jürgen Wittdorf und…",
    "area": "Lichtenberg",
    "alsoOn": [
     {
@@ -44900,6 +46644,25 @@
      "url": ""
     }
    ]
+  },
+  {
+   "id": "kulturdaten:E_5ZJWKQLP37NL",
+   "source": "kulturdaten",
+   "title": "Die Berge Tirols",
+   "start": "2027-01-24T11:00",
+   "end": "2027-01-24T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Tirols Berge wirken vertraut: Die Bilder von schneebedeckten Gipfeln, unberührter Natur und Berghütten prägen heute das Image der Region. Wer genauer hinsieht, entdeckt auch Autobahnen, Staudämme und Skilifte. Dies ist kein Gegensatz, sondern Teil einer Region, deren Berge…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_9WGN2RXT6P4J",
@@ -44920,6 +46683,26 @@
    "price": "",
    "description": "Beim Jazzfest Neukölln begegnet sich das Who is Who der Neuköllner Jazzszene. Das Jazzfest Neukölln ist seit nunmehr 17 Jahren eine feste Institution in der Kulturlandschaft des Bezirkes. Den programmatischen Kern bilden die vielseitigen und hochkarätigen Ensembles der…",
    "area": "Neukölln"
+  },
+  {
+   "id": "kulturdaten:E_EGNF97AW81WF",
+   "source": "kulturdaten",
+   "title": "Kulturkontakte. Leben in Europa",
+   "start": "2027-01-24T11:00",
+   "end": "2027-01-24T18:00",
+   "allDay": false,
+   "venue": "Museum Europäischer Kulturen",
+   "address": "Arnimallee 25, 14195",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Dauerausstellung \"Kulturkontakte. Leben in Europa\" zeigt auf 700 Quadratmetern einen Querschnitt aus den vielfältigen Sammlungen des Museums Europäischer Kulturen. Mit dem thematischen Ansatz greift es Diskussionen über gesellschaftliche Bewegungen und Abgrenzungen auf. Das im…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "kulturdaten:E_GQMYSAKW4Z15",
@@ -45037,6 +46820,25 @@
    "price": "",
    "description": "Erklimmen Sie die Gebirgslandschaft des Tierparks! Das Himalaya als höchstes Gebirge unseres Planeten ist von unzähligen Sagen und Mythen umgeben. Die dort lebende Tierwelt ist mindestens genauso geheimnisvoll. Im Tierpark Berlin begegnen Sie den Tieren der Himalaya-Region in…",
    "area": "Lichtenberg"
+  },
+  {
+   "id": "kulturdaten:E_LHRDP13JRYC3",
+   "source": "kulturdaten",
+   "title": "Ausstellung im Frauentreffpunkt Ratswaage",
+   "start": "2027-01-24T14:00",
+   "end": "2027-01-24T00:00",
+   "allDay": false,
+   "venue": "Frauentreffpunkt Ratswaage",
+   "address": "Charlottenstr. 64, 12247",
+   "url": "",
+   "image": "",
+   "categories": [
+    "art"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir freuen wir uns auf die Ausstellung “Licht, Farbe, Natur, Atmosphäre” mit Werken in Öl auf Leinwand von der Künstlerin Yan Luo. Die Vernissage findet statt am Sonntag, den 10.01.27 ab 14:00 Uhr. Weitere offene Tage in Anwesenheit der Künstlerin sind am Sonntag, dem 17.01.…",
+   "area": "Steglitz-Zehlendorf"
   },
   {
    "id": "luma:evt-P4KvDPd4cvGNNbP",
@@ -45294,6 +47096,25 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
+   "id": "kulturdaten:E_N37AQ6KTZ5QP",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | Für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-25T09:00",
+   "end": "2027-01-25T15:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_4NZD2DB2MEL1",
    "source": "kulturdaten",
    "title": "Ausstellung Furore",
@@ -45355,6 +47176,25 @@
    "price": "",
    "description": "Easter Knights' Festival: March 30 - April 1 Different admission prices and times apply: daily from 10 am - 7 pm. The Commanders' House, the Julius Tower and the Armory remain open. Other museums and exhibition halls as the ZAK are closed. Public guided tours are canceled.…",
    "area": "Spandau"
+  },
+  {
+   "id": "kulturdaten:E_PEPXGEB62WPP",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-25T10:00",
+   "end": "2027-01-25T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_8NYRQ764F3YM",
@@ -45635,14 +47475,14 @@
    "area": "Neukölln"
   },
   {
-   "id": "kulturdaten:E_A4DTYQTX7AP1",
+   "id": "kulturdaten:E_RFNZG7WJXEAF",
    "source": "kulturdaten",
    "title": "Digital-Zebra",
    "start": "2027-01-25T11:00",
-   "end": "2027-01-25T15:00",
+   "end": "2027-01-25T13:00",
    "allDay": false,
-   "venue": "Gertrud-Junge-Bibliothek",
-   "address": "Bat-Yam-Platz 1, 12353",
+   "venue": "Helene-Nathan-Bibliothek",
+   "address": "Karl-Marx-Straße 66, 12043",
    "url": "",
    "image": "",
    "categories": [
@@ -45650,7 +47490,7 @@
    ],
    "free": true,
    "price": "",
-   "description": "Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Wir Digital-Lots:innen der Neuköllner Bibliotheken unterstützen Sie gerne ohne Voranmeldung und kostenfrei. Unsere Servicezeiten: Montag 11-15 Uhr Mittwoch 13-19 Uhr Freitag…",
+   "description": "Probleme mit dem Internet, Smartphone oder digitalen Formularen? Dann kommen Sie zum DIGITAL-ZEBRA! Wir Digital-Lots:innen der Neuköllner Bibliotheken unterstützen Sie gerne ohne Voranmeldung und kostenfrei. Unsere Servicezeiten: Montag 11-13 Uhr Dienstag 11-13 Uhr und 15-19…",
    "area": "Neukölln",
    "alsoOn": [
     {
@@ -45698,11 +47538,11 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_1XWZWD8ZGYC7",
+   "id": "kulturdaten:E_LS1RMCDGSHYK",
    "source": "kulturdaten",
    "title": "Kleidertausch mit der AnziehBar",
    "start": "2027-01-25T12:30",
-   "end": "2027-01-25T17:30",
+   "end": "2027-01-25T18:00",
    "allDay": false,
    "venue": "Bibliothek Tiergarten-Süd",
    "address": "Lützowstr. 27, 10785",
@@ -45784,7 +47624,7 @@
    "area": "Treptow-Köpenick"
   },
   {
-   "id": "kulturdaten:E_PF8EFRA2FM5E",
+   "id": "kulturdaten:E_7NXQ9FSQ4ZH8",
    "source": "kulturdaten",
    "title": "Sprachcafé für Frauen",
    "start": "2027-01-25T13:00",
@@ -45930,6 +47770,25 @@
    "price": "",
    "description": "Die digitale Welt bietet viele Möglichkeiten, kann aber manchmal unübersichtlich wirken. Genau hier setzt das berlinweite Projekt DIGITAL-ZEBRA an: speziell geschultes Bibliothekspersonal – unsere Digital-Lots:innen – unterstützen Sie dabei, sich in der digitalen Welt…",
    "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_AAPZAEKKBA9K",
+   "source": "kulturdaten",
+   "title": "Mieterberatung",
+   "start": "2027-01-25T15:00",
+   "end": "2027-01-25T17:00",
+   "allDay": false,
+   "venue": "Anton-Saefkow-Bibliothek",
+   "address": "Anton-Saefkow-Platz 14, 10369",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Wir informieren Sie über Ihre Rechte als Mieter:innen und beraten zum Beispiel zu Mieterhöhungen, Mängeln, Modernisierungsankündigungen, Mietpreisbremse sowie zum Erhalt einer finanziellen Unterstützung wie Wohngeld, Mietkostenzuschuss im sozialen Wohnungsbau, § 9 WoFG und WBS.…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_EXFZTWYPZQLL",
@@ -46161,7 +48020,7 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
-   "id": "kulturdaten:E_P5B9AXESTHE6",
+   "id": "kulturdaten:E_MTGGG8THCC1P",
    "source": "kulturdaten",
    "title": "Vorlesen und Erzählen mit ehrenamtlichen Vorleser_innen in der Philipp-Schaeffer-Bibliothek",
    "start": "2027-01-25T17:00",
@@ -46355,13 +48214,28 @@
    "free": true,
    "price": "",
    "description": "Hochzeiten aus den Familienalben Eine Nachbarschaft sammelt Erinnerungen Im Stadtteilzentrum Kaulsdorf entsteht eine Ausstellung, die private Erinnerungen sichtbar machen und die Geschichte des Stadtteils lebendig werden lassen soll. Unter dem geplanten Titel „Hochzeiten aus…",
-   "area": "Marzahn-Hellersdorf",
-   "alsoOn": [
-    {
-     "source": "kulturdaten",
-     "url": ""
-    }
-   ]
+   "area": "Marzahn-Hellersdorf"
+  },
+  {
+   "id": "kulturdaten:E_PTTX1DKWQ7EP",
+   "source": "kulturdaten",
+   "title": "Kidsführungen für Kitas und Grundschulen & Buchbare Angebote",
+   "start": "2027-01-26T00:00",
+   "end": "2027-01-26T00:00",
+   "allDay": true,
+   "venue": "Zitadelle Spandau",
+   "address": "Am Juliusturm 64, 13599",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks",
+    "art",
+    "stage"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Dieses Angebot vom Bezirksamt Spandau richtet sich explizit an Kitas und Grundschulen und beinhaltet eine 45-minütige Führung und einen 45-minütigen Workshop, bei dem ein eigenes kleines Zitadellensouvenir gestaltet wird. Insgesamt also 90 Minuten. Jeweils an einem Dienstag…",
+   "area": "Spandau"
   },
   {
    "id": "kulturdaten:E_BWMLAZ2TWLQZ",
@@ -46400,6 +48274,25 @@
    "price": "",
    "description": "Das PETRI Berlin widmet sich ab dem 11. Dezember 2026 erstmals in einer Sonderausstellung der Bauakademie von Karl Friedrich Schinkel. Aus verschiedenen Sammlungen und Archiven zusammengetragen präsentiert die Ausstellung rund 160 Fragmente, Originalbauteile und historische…",
    "area": "Mitte"
+  },
+  {
+   "id": "kulturdaten:E_38694R9Q864N",
+   "source": "kulturdaten",
+   "title": "Soziales Schreibbüro | für Menschen in Lichtenberg, die Hilfe brauchen und Leistungen erhalten",
+   "start": "2027-01-26T09:00",
+   "end": "2027-01-26T12:00",
+   "allDay": false,
+   "venue": "Bodo-Uhse-Bibliothek",
+   "address": "Erich-Kurz-Str. 9, 10319",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Ein Angebot der \"agens Arbeitsmarktservice gGmbH\":https://www.agens-berlin.de/ Unsere Projektteilnehmenden unterstützen bei folgenden Anliegen: * Ausfüllen von Formularen und Anträgen * Schreiben von Briefen * Verstehen von Texten * Erstellung von Bewerbungen * Suche von…",
+   "area": "Lichtenberg"
   },
   {
    "id": "kulturdaten:E_8EZJMPBRFAT5",
@@ -46486,6 +48379,25 @@
    "area": "Spandau"
   },
   {
+   "id": "kulturdaten:E_3YHGPCJEMCTK",
+   "source": "kulturdaten",
+   "title": "Das Digitalzebra - die öfentliche Digitalberatung",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T16:00",
+   "allDay": false,
+   "venue": "Anna-Seghers-Bibliothek im Linden-Center Hohenschönhausen",
+   "address": "Prerower Platz 2, 13051",
+   "url": "",
+   "image": "",
+   "categories": [
+    "talks"
+   ],
+   "free": true,
+   "price": "",
+   "description": "Sie haben Probleme mit dem Smartphone, dem Internet oder mit digitalen Formularen? Dann kommen Sie zum Digitial-Zebra! Hier bekommen Sie zu den Servicezeiten Unterstützung, ob bei der Nutzung digitaler Zugänge zu Bürgerdiensten, Terminbuchungen bei Verwaltungen oder Ärzten,…",
+   "area": "Lichtenberg"
+  },
+  {
    "id": "kulturdaten:E_2HXF25Q6S95A",
    "source": "kulturdaten",
    "title": "DENKMAL UM. georgia Krawiec",
@@ -46544,7 +48456,7 @@
    "area": "Marzahn-Hellersdorf"
   },
   {
-   "id": "kulturdaten:E_MC6FNC4DPK2J",
+   "id": "kulturdaten:E_ZQ8NRCAZJ2KF",
    "source": "kulturdaten",
    "title": "Geschichte(n) vor Ort – 25 Jahre Museum Pankow",
    "start": "2027-01-26T10:00",
@@ -46685,7 +48597,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_77RA2S1BLBXE",
+   "id": "kulturdaten:E_N5H9T9Y3D7DR",
    "source": "kulturdaten",
    "title": "Michael Wesely. Doubleday in Prenzlauer Berg 1887–2026",
    "start": "2027-01-26T10:00",
@@ -47024,7 +48936,7 @@
    "area": "Mitte"
   },
   {
-   "id": "kulturdaten:E_GP9KB3PT44HJ",
+   "id": "kulturdaten:E_T88FWLY464CK",
    "source": "kulturdaten",
    "title": "Beratungsangebot: DIGITAL-ZEBRA – Sicher auf die digitale Seite!",
    "start": "2027-01-26T12:00",
