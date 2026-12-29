@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:03+01:00",
+ "updated": "2026-12-29T22:58+01:00",
  "window": {
   "from": "2026-12-29",
   "to": "2027-01-28"
@@ -11,12 +11,11 @@
   },
   "luma": {
    "ok": true,
-   "count": 30
+   "count": 31
   },
   "kulturdaten": {
-   "ok": false,
-   "count": 2067,
-   "error": "502 Server Error: Bad Gateway for url: https://api-v2.kulturdaten.berlin/api/events?startDate=2026-12-29&endDate=2027-01-28&page=1&pageSize=500"
+   "ok": true,
+   "count": 2328
   },
   "ticketmaster": {
    "ok": true,
@@ -24,7 +23,7 @@
   },
   "resident_advisor": {
    "ok": true,
-   "count": 322
+   "count": 340
   },
   "eventbrite": {
    "ok": false,
@@ -51,7 +50,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ackermann, Augusto Taito, Bloody Mary, BLZS, Camion Bazar, Carmen Electro",
-   "going": 414,
+   "going": 449,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -1594,7 +1593,7 @@
    "source": "resident_advisor",
    "title": "Klubkneipe x Tuesday Ritual - Tarot Readings",
    "start": "2026-12-29T18:00",
-   "end": "2026-12-30T02:00",
+   "end": "2026-12-30T06:00",
    "allDay": false,
    "venue": "Prisma",
    "address": "",
@@ -1607,8 +1606,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Domovnika, KÜRÜF, aqwapi, Saenko",
-   "going": 43
+   "description": "Line-up: Domovnika, KÜRÜF, aqwapi, Saenko, Skarafan, The Shredder",
+   "going": 44
   },
   {
    "id": "luma:evt-JIqCUMzS01hkiuq",
@@ -1628,7 +1627,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by pulpo Bar",
-   "going": 9
+   "going": 8
   },
   {
    "id": "resident_advisor:2592574",
@@ -1648,7 +1647,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 22
+   "going": 32
   },
   {
    "id": "kulturdaten:E_6CMSDWPGQW2P",
@@ -1706,7 +1705,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 44
+   "going": 46
   },
   {
    "id": "kulturdaten:E_L31P49NHNETN",
@@ -1751,7 +1750,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mouse On Mars, MAEDON",
-   "going": 48,
+   "going": 57,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -1873,7 +1872,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: miszo, Nina Noir, Felice",
-   "going": 44
+   "going": 46
   },
   {
    "id": "resident_advisor:2608525",
@@ -1893,7 +1892,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mia Bergmann",
-   "going": 45
+   "going": 48
   },
   {
    "id": "resident_advisor:2603078",
@@ -1913,7 +1912,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Mia Bergmann",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2592035",
@@ -1933,7 +1932,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Pamela Svart, Nycky Estrella, MZR",
-   "going": 42
+   "going": 48
   },
   {
    "id": "resident_advisor:2609303",
@@ -1953,7 +1952,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Cristi Cons, Giuliano Lomonte, Nekes, Sublee, Toguè",
-   "going": 51
+   "going": 53
   },
   {
    "id": "resident_advisor:2590580",
@@ -1973,7 +1972,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: pink-panther, Nahawandi, high.ko, BEJA, Sam Swanx, cell1",
-   "going": 333
+   "going": 486
   },
   {
    "id": "resident_advisor:2558430",
@@ -1993,14 +1992,14 @@
    "free": null,
    "price": "",
    "description": "Line-up: August Kind, jeanska, Deltapeak, bbymeister",
-   "going": 381
+   "going": 829
   },
   {
    "id": "resident_advisor:2575626",
    "source": "resident_advisor",
    "title": "Tresor invites Richie Hawtin: MinusPlus",
    "start": "2026-12-29T23:00",
-   "end": "2026-12-30T06:00",
+   "end": "2026-12-30T12:00",
    "allDay": false,
    "venue": "Tresor / Globus",
    "address": "",
@@ -2013,12 +2012,12 @@
    "free": null,
    "price": "",
    "description": "Line-up: BLZS, Nadia Struiwigh, Reece Pritchard, Salbany, Ackermann, Kristin Velvet",
-   "going": 803
+   "going": 915
   },
   {
    "id": "resident_advisor:2576758",
    "source": "resident_advisor",
-   "title": "✦encore.une.fois✦ / TUESDAY TECHNO RAVE / NYE EDITION / 2 FLOORS",
+   "title": "✦encore.une.fois✦ / TUESDAY TECHNO RAVE / NYE EDITION / 2 FLOORS + OPEN AIR CHILL GARDEN",
    "start": "2026-12-29T23:00",
    "end": "2026-12-30T09:00",
    "allDay": false,
@@ -2033,7 +2032,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Answer Code Request, RIKHTER, CAIVA, Koboyo, Mila Black, Linn Elisabet",
-   "going": 1002
+   "going": 1503
   },
   {
    "id": "kulturdaten:E_QJMY63XZHYQL",
@@ -3360,7 +3359,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 988
+   "going": 1018
   },
   {
    "id": "kulturdaten:E_8S5Y4ZFN9A3J",
@@ -3566,7 +3565,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 7
+   "going": 8
   },
   {
    "id": "kulturdaten:E_FNTS84S6FMAP",
@@ -3607,6 +3606,26 @@
    "area": "Charlottenburg-Wilmersdorf"
   },
   {
+   "id": "resident_advisor:2619435",
+   "source": "resident_advisor",
+   "title": "Andi de Luxe, Oaky & Danny D",
+   "start": "2026-12-30T19:00",
+   "end": "2026-12-31T06:00",
+   "allDay": false,
+   "venue": "Süss War Gestern",
+   "address": "",
+   "url": "https://ra.co/events/2619435",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Andi de Luxe, Oaky",
+   "going": 4
+  },
+  {
    "id": "resident_advisor:2611947",
    "source": "resident_advisor",
    "title": "Berlin Kink",
@@ -3624,7 +3643,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 17
+   "going": 19
   },
   {
    "id": "kulturdaten:E_799N1YP6NFPL",
@@ -3786,7 +3805,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Paraçek, davyboi, Mika Heggemann, DJ DRECKISCH, Cara Elizabeth, Cleopard2000",
-   "going": 3887,
+   "going": 4130,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -3848,7 +3867,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alias Shay, Disco Samir, DumTak, Salma",
-   "going": 43
+   "going": 47
   },
   {
    "id": "resident_advisor:2393223",
@@ -3868,7 +3887,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AEREA, future.666, Serafina, ÜBERKIKZ, BIIA, DJ Hyperdrive",
-   "going": 5215,
+   "going": 5514,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -3924,7 +3943,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: theories, BB. angel, DJ Fiona, OatMilk",
-   "going": 17
+   "going": 21
   },
   {
    "id": "resident_advisor:2591026",
@@ -3944,7 +3963,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bonq, DJ Emerson, Grace Thompson, DJ Jordan",
-   "going": 118
+   "going": 131
   },
   {
    "id": "resident_advisor:2602078",
@@ -3964,7 +3983,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: goddamnmara, WAN.1, Brtinzz, Milena Adamis, Khyodo, KEROSENE (ZA)",
-   "going": 679
+   "going": 817
   },
   {
    "id": "resident_advisor:2587804",
@@ -3984,7 +4003,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Nick Devon",
-   "going": 41
+   "going": 43
   },
   {
    "id": "resident_advisor:2413596",
@@ -4004,7 +4023,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: RECLUSE (2), wilder förster, Nothing Left, D3VAN, F DRAXIS",
-   "going": 36
+   "going": 37
   },
   {
    "id": "resident_advisor:2510425",
@@ -4024,7 +4043,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2HOT2PLAY, KARISH, AREA ØNE, Niotech, BENNETT, Bruno Brero",
-   "going": 1543,
+   "going": 1637,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -4050,14 +4069,14 @@
    "free": null,
    "price": "",
    "description": "Line-up: PETDuo, KunstTechnologe, ALICA RØUGH, aqwapi, Vanity, André Skuda",
-   "going": 419
+   "going": 430
   },
   {
    "id": "resident_advisor:2575628",
    "source": "resident_advisor",
    "title": "Tresor: Final Knall 2026",
    "start": "2026-12-30T23:00",
-   "end": "2026-12-31T06:00",
+   "end": "2026-12-31T12:00",
    "allDay": false,
    "venue": "Tresor / Globus",
    "address": "",
@@ -4070,7 +4089,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Carmen Electro, IMOGEN, Colin Benders, UFO95, VCO, Daniel Avery",
-   "going": 394
+   "going": 482
   },
   {
    "id": "resident_advisor:2585707",
@@ -4090,12 +4109,12 @@
    "free": null,
    "price": "",
    "description": "Line-up: Lay.Dee Strange, unknown.dnb, Will Tempo, IHOPEIEXIST, buktuu, Ida Scheppert",
-   "going": 44
+   "going": 45
   },
   {
    "id": "resident_advisor:2599376",
    "source": "resident_advisor",
-   "title": "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦",
+   "title": "ＬＩＬＩＴＨ ✦ 5€ PRE-SALE ✦ HOUSE/TECHNO",
    "start": "2026-12-30T23:00",
    "end": "2026-12-31T08:00",
    "allDay": false,
@@ -4109,8 +4128,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "",
-   "going": 437
+   "description": "Line-up: Beth Alana, MIKA G, KINTEL, sad.danic",
+   "going": 449
   },
   {
    "id": "kulturdaten:E_PZE8NHQH2CNB",
@@ -4245,7 +4264,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Andi Beat, k.meower, peak2soon, The Shredder",
-   "going": 12
+   "going": 13
   },
   {
    "id": "kulturdaten:E_TFSEXF6MBG41",
@@ -4808,7 +4827,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 60
+   "going": 64
   },
   {
    "id": "kulturdaten:E_K7W9X3YFH9EF",
@@ -5271,7 +5290,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Max Nytram, Phat Beat, dinaLiks, Stampf zum Beat, JaFrei Loufoque",
-   "going": 9
+   "going": 11
   },
   {
    "id": "resident_advisor:2607365",
@@ -5291,7 +5310,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 70
+   "going": 98
   },
   {
    "id": "resident_advisor:2613419",
@@ -5311,7 +5330,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2604783",
@@ -5408,7 +5427,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Khira Li, Andrea Marino, ELLA WAX, Rick.O, Winstan, Sascha Rydell"
+   "description": "Line-up: Khira Li, Andrea Marino, ELLA WAX, Rick.O, Winstan, Sascha Rydell",
+   "going": 1
   },
   {
    "id": "eventbrite:2004693435029",
@@ -5467,7 +5487,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Baerbel, lisa luka, Ciao 3lla, Francis FF, ELIZEN THE EMPEROR, Francesca",
-   "going": 10
+   "going": 13
   },
   {
    "id": "eventbrite:2000256401743",
@@ -5564,7 +5584,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Khôra, LADY $UKA, ANTI ANTI",
-   "going": 4
+   "going": 7
   },
   {
    "id": "resident_advisor:2615231",
@@ -5584,7 +5604,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aslan Venom, _Charmi_, Marcel Bortoni",
-   "going": 30
+   "going": 31
   },
   {
    "id": "resident_advisor:2587812",
@@ -5604,7 +5624,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Monty, Fran-Cee, Epicx",
-   "going": 40
+   "going": 44
   },
   {
    "id": "eventbrite:1994934108621",
@@ -5700,7 +5720,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: VeVeVeW",
-   "going": 5
+   "going": 6
   },
   {
    "id": "resident_advisor:2609530",
@@ -5740,7 +5760,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 4
+   "going": 5
   },
   {
    "id": "resident_advisor:2618048",
@@ -5780,7 +5800,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Onkel Tom, Goa Camino",
-   "going": 16
+   "going": 19
   },
   {
    "id": "eventbrite:1997634721226",
@@ -5899,6 +5919,25 @@
    "description": "Line-up: Anika"
   },
   {
+   "id": "resident_advisor:2612237",
+   "source": "resident_advisor",
+   "title": "A Family Affair - NYE Party - friends & friend of friends",
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T04:00",
+   "allDay": false,
+   "venue": "YSY",
+   "address": "",
+   "url": "https://ra.co/events/2612237",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": ""
+  },
+  {
    "id": "resident_advisor:2577515",
    "source": "resident_advisor",
    "title": "CHICAGO HOUSE New Year's Eve: Robert Owens & KC Wray & Hollis P. Monroe",
@@ -5916,7 +5955,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Robert Owens, KC Wray, Hollis P. Monroe",
-   "going": 88
+   "going": 87
   },
   {
    "id": "resident_advisor:2610079",
@@ -5936,7 +5975,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vio PRG, Eric D. Clark, Discreet Passion, Lu Klein, JULÉZ, ritz",
-   "going": 21
+   "going": 22
   },
   {
    "id": "resident_advisor:2577541",
@@ -5956,7 +5995,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Liquid Soul, Act One",
-   "going": 285
+   "going": 298
   },
   {
    "id": "eventbrite:1991500557778",
@@ -6090,7 +6129,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Karlï, Sarah Wild, Ciao 3lla, Francis FF, Pauli Pocket, Foolik",
-   "going": 46
+   "going": 54
   },
   {
    "id": "resident_advisor:2618195",
@@ -6110,7 +6149,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: futurristic, noirnova.030, DWNE",
-   "going": 24
+   "going": 27
   },
   {
    "id": "resident_advisor:2582788",
@@ -6130,7 +6169,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 34
+   "going": 41
   },
   {
    "id": "eventbrite:2004359141147",
@@ -6191,7 +6230,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Kev Koko, Penglord, DJ KILLING, Hara Katsiki",
-   "going": 281
+   "going": 328
   },
   {
    "id": "eventbrite:2004642758454",
@@ -6230,7 +6269,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Camion Bazar, Fireground, Handmade, Karina Schneider, Marc Schneider, Nicole.",
-   "going": 998
+   "going": 1108
   },
   {
    "id": "resident_advisor:2618504",
@@ -6250,7 +6289,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Goodrug, -XOLO-, MACHINNE",
-   "going": 4
+   "going": 5
   },
   {
    "id": "resident_advisor:2596373",
@@ -6291,7 +6330,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 44
+   "going": 45
   },
   {
    "id": "resident_advisor:2510316",
@@ -6311,7 +6350,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Daora, Lewii (2), Texo, XLYV, Støffwechsel, Kotti D'Azur",
-   "going": 366
+   "going": 378
   },
   {
    "id": "resident_advisor:2595841",
@@ -6331,7 +6370,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 17
+   "going": 19
   },
   {
    "id": "resident_advisor:2546650",
@@ -6351,7 +6390,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Christopher King, Ocean (6)",
-   "going": 58
+   "going": 59
   },
   {
    "id": "eventbrite:2004841115746",
@@ -6418,6 +6457,26 @@
    "going": 2
   },
   {
+   "id": "resident_advisor:2619298",
+   "source": "resident_advisor",
+   "title": "Disco Bizarre, KitKatClub NYE",
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T08:00",
+   "allDay": false,
+   "venue": "KitKatClub",
+   "address": "",
+   "url": "https://ra.co/events/2619298",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Defex, Chris Gavin, Ari Denaro",
+   "going": 4
+  },
+  {
    "id": "eventbrite:2003401491792",
    "source": "eventbrite",
    "title": "Ecstatic Dance & Mantra Concert // New Years Edition(Rippel + Sri & Band)",
@@ -6454,7 +6513,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Aaron Hibell, Dominik Eulberg, Einmusik, Teenage Mutants, Prismode, Solvane",
-   "going": 437
+   "going": 448
   },
   {
    "id": "resident_advisor:2588039",
@@ -6474,7 +6533,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ana Molina, Black Loops, Blame Anthony, Butterhands, André Dancekowski, Giammarco Orsini",
-   "going": 894
+   "going": 929
   },
   {
    "id": "resident_advisor:2606412",
@@ -6514,7 +6573,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: An On Bast, Britta Arnold, Cici, David Dorad, Electrosexual, Esther Silex",
-   "going": 952,
+   "going": 1070,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6544,7 +6603,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 137
+   "going": 144
   },
   {
    "id": "resident_advisor:2599366",
@@ -6564,7 +6623,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ayham, BENZA, D.E.S Fr, DJ SKIN, Equus Belli, K-H1",
-   "going": 1054,
+   "going": 1085,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6590,7 +6649,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 12
+   "going": 11
   },
   {
    "id": "eventbrite:1994933204918",
@@ -6637,7 +6696,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: NONTOX Rabbits, Maschine, NIKO INCRAVALLE, Tom Marten, Ronny Luft, Kaminka Merel",
-   "going": 105
+   "going": 117
   },
   {
    "id": "luma:evt-Yc8WmQYlpWxisQm",
@@ -6675,7 +6734,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hitomi (DE), Richii, Hara Katsiki, Paty Vapor",
-   "going": 48
+   "going": 52
   },
   {
    "id": "resident_advisor:2522767",
@@ -6695,7 +6754,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adam Cooke, AGY3NA, Akollor, Cheriii, Flemish.Fetish, Costanza",
-   "going": 909,
+   "going": 949,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6725,7 +6784,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 11
+   "going": 12
   },
   {
    "id": "resident_advisor:2498052",
@@ -6745,7 +6804,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: AGILY, Amy Dabbs, AAMIROO, Aalia Iraki, alizé.e, ATTA",
-   "going": 1329,
+   "going": 1442,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -6775,7 +6834,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Jakob Sister, Atreo, Sabu!, RaverPik",
-   "going": 142
+   "going": 161
   },
   {
    "id": "resident_advisor:2584304",
@@ -6795,7 +6854,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: HiHat, DJ Fucks Himself, Brauer, Katta Lana, Pavelo Promillo, YASO",
-   "going": 136
+   "going": 142
   },
   {
    "id": "resident_advisor:2609803",
@@ -6815,7 +6874,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stefan Muchte, Karsten Schmidt",
-   "going": 13
+   "going": 15
   },
   {
    "id": "resident_advisor:2612912",
@@ -6835,7 +6894,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Gato.at",
-   "going": 7
+   "going": 9
   },
   {
    "id": "resident_advisor:2616735",
@@ -6855,7 +6914,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: COIDO, Gag Reflex, DJ STRAIGHT GIRL, cowtome, OK Carty",
-   "going": 17
+   "going": 21
   },
   {
    "id": "resident_advisor:2570177",
@@ -6878,6 +6937,26 @@
    "going": 47
   },
   {
+   "id": "resident_advisor:2619566",
+   "source": "resident_advisor",
+   "title": "IGOTWORKINTHEMORNING",
+   "start": "2026-12-31T22:30",
+   "end": "2027-01-01T04:00",
+   "allDay": false,
+   "venue": "Clay",
+   "address": "",
+   "url": "https://ra.co/events/2619566",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Papi da Silva, NanaBcool",
+   "going": 1
+  },
+  {
    "id": "resident_advisor:2607547",
    "source": "resident_advisor",
    "title": "يلا NEW YEAR AGAIN",
@@ -6895,7 +6974,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: saHHar, Omi on Acid",
-   "going": 23
+   "going": 26
   },
   {
    "id": "resident_advisor:2614810",
@@ -6935,7 +7014,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jana Woodstock, Onleash, XZ5000, Anthracene, Nyennea, Seviliya",
-   "going": 422
+   "going": 428
   },
   {
    "id": "resident_advisor:2517950",
@@ -6955,7 +7034,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: auto_timer, Kontronatura, Meg10, N3LYSTAR, SILVASURFER, SZAL",
-   "going": 385
+   "going": 426
   },
   {
    "id": "resident_advisor:2544818",
@@ -6975,7 +7054,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: a:tok, STASIC, Alex.Do, Bailey Ibbs, Daisy Weweh, Dea (6)",
-   "going": 618,
+   "going": 644,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7005,7 +7084,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ VALENTIMES, Nic Krog, Angelo Harmsworth, Eleftheria, Nick Klein",
-   "going": 11
+   "going": 14
   },
   {
    "id": "resident_advisor:2586580",
@@ -7025,7 +7104,27 @@
    "free": null,
    "price": "",
    "description": "Line-up: Otto Forda, CEEE, Kijara, Danny Subsonic",
-   "going": 10
+   "going": 11
+  },
+  {
+   "id": "resident_advisor:2619238",
+   "source": "resident_advisor",
+   "title": "QUEER INTERNATIONAL NEW YEARS EVE",
+   "start": "2026-12-31T23:00",
+   "end": "2027-01-01T04:00",
+   "allDay": false,
+   "venue": "Lido Berlin",
+   "address": "",
+   "url": "https://ra.co/events/2619238",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music",
+    "social"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Alias Shay, Salma"
   },
   {
    "id": "resident_advisor:2613503",
@@ -7066,7 +7165,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hyperbole, Ian Zunich (2), BANNIMALĪ, deafcandance, Frau Kochmann",
-   "going": 15
+   "going": 16
   },
   {
    "id": "resident_advisor:2569469",
@@ -7086,7 +7185,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2588798",
@@ -7106,7 +7205,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Soniq, Aynaet, Upzet, Dirty Plates (2), Ed Shepherd, Shaded Lines",
-   "going": 99
+   "going": 111
   },
   {
    "id": "eventbrite:2003659828484",
@@ -7152,7 +7251,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: D. Tiffany, Jerome Hill, Rhyw, Viénce",
-   "going": 145
+   "going": 153
   },
   {
    "id": "resident_advisor:2480820",
@@ -7172,7 +7271,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 2THEMAX, KEMIK, ADAM MUNNINGS, DJ Petite, ALP (DE), Khloe",
-   "going": 1495,
+   "going": 1575,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7198,7 +7297,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adiel, Akua, Alarico, AMORAL, Daria Kolosova, Disguised",
-   "going": 4760,
+   "going": 4879,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7232,7 +7331,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: rubi*, Phill Prince, Inga, Tripmastaz, SaPu, Ana Molina",
-   "going": 26,
+   "going": 25,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7326,7 +7425,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 18
+   "going": 20
   },
   {
    "id": "resident_advisor:2618878",
@@ -7346,7 +7445,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: juan and only, DJ KILLING, Ilja Franz",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2574684",
@@ -7366,7 +7465,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: abs8lute, Amanda Mussi, BLANKA, Chami, Fiedel, Kangding Ray",
-   "going": 429,
+   "going": 444,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7392,7 +7491,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Andreas Rauscher, Bee Lincoln, Bonnie Ford, Bora, Click | Click, Coco",
-   "going": 272,
+   "going": 296,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -7419,7 +7518,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Felix Reichelt, DJ Emerson, Dr Hobbs, Bass-T Vernunft",
-   "going": 56
+   "going": 61
   },
   {
    "id": "resident_advisor:2600445",
@@ -7439,7 +7538,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: MARCEL db",
-   "going": 14
+   "going": 17
   },
   {
    "id": "kulturdaten:E_FR4AKJL7FA52",
@@ -7775,7 +7874,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Arno aka Einzelkind, Cesar Merveille, Topper, Clovis",
-   "going": 36
+   "going": 53
   },
   {
    "id": "resident_advisor:2611634",
@@ -7795,7 +7894,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Jay Duncan, Lowtec, Kassem Mosse, Nikita T, nadia (npc), Tina (DE)",
-   "going": 40
+   "going": 44
   },
   {
    "id": "kulturdaten:E_92ZPW13NCLFB",
@@ -8152,7 +8251,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 131bpm, Aaron Blau, ADAM MUNNINGS, Aldonna, Andre Zimmer, Andrea Armenti",
-   "going": 3535,
+   "going": 3785,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -8315,6 +8414,32 @@
    "area": "Charlottenburg-Wilmersdorf"
   },
   {
+   "id": "resident_advisor:2563961",
+   "source": "resident_advisor",
+   "title": "Climate 27 hours: Bitter Babe, Konduku b2b Naone, XDB",
+   "start": "2027-01-01T17:00",
+   "end": "2027-01-02T20:00",
+   "allDay": false,
+   "venue": "Backsteinboot",
+   "address": "",
+   "url": "https://ra.co/events/2563961",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Audrey Danza, Kasper Marott, Bitter Babe, Ekkel, Marius Bø, Lola Haro",
+   "going": 1124,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2563961"
+    }
+   ]
+  },
+  {
    "id": "kulturdaten:E_TZKXLNH22QMW",
    "source": "kulturdaten",
    "title": "Stille Stunde",
@@ -8371,7 +8496,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Barbara Preisinger, Dorian Paic, Federico Molinari, Ricardo Villalobos, Richard Akingbehin, SOLANA",
-   "going": 1017
+   "going": 1081
   },
   {
    "id": "resident_advisor:2589190",
@@ -8431,7 +8556,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 2
+   "going": 3
   },
   {
    "id": "resident_advisor:2590584",
@@ -8471,7 +8596,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: KALEA",
-   "going": 47
+   "going": 48
   },
   {
    "id": "resident_advisor:2588717",
@@ -8491,7 +8616,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Amowia, Bella Sarris, Disk Cartel, DJ Petite, Julie Desire, Mika.",
-   "going": 285
+   "going": 313
   },
   {
    "id": "resident_advisor:2595965",
@@ -8511,7 +8636,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Karim Alkhayat, MEEMA, vom Feisten, Annie O, Jaycap, Mømentum",
-   "going": 653
+   "going": 685
   },
   {
    "id": "resident_advisor:2618880",
@@ -8610,7 +8735,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: The Exaltics, heimelektronik, Yoshi (DE), Alessandro Adriani, Giulia",
-   "going": 32
+   "going": 34
   },
   {
    "id": "resident_advisor:2613648",
@@ -8629,8 +8754,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Honschu Lee, Modulatos, Dino S, Upzet, Will Tempo, Kumatai",
-   "going": 101
+   "description": "Line-up: Honschu Lee, Modulatos, Dino S, IHOPEIEXIST, Will Tempo, Kumatai",
+   "going": 112
   },
   {
    "id": "resident_advisor:2604706",
@@ -8650,7 +8775,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 93
+   "going": 95
   },
   {
    "id": "resident_advisor:2613677",
@@ -8677,7 +8802,7 @@
    "source": "resident_advisor",
    "title": "Tresor: New Year's Day 2027",
    "start": "2027-01-01T23:00",
-   "end": "2027-01-02T11:00",
+   "end": "2027-01-02T12:00",
    "allDay": false,
    "venue": "Tresor / Globus",
    "address": "",
@@ -8690,7 +8815,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Justine Perry, Lemarie, Paula Koski, Red Rooms, SXCL, Valeria",
-   "going": 99
+   "going": 107
   },
   {
    "id": "kulturdaten:E_GG5PCR4ZR6QL",
@@ -8749,7 +8874,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Coppola (DE), SONIC (DE), Styffn",
-   "going": 5
+   "going": 6
   },
   {
    "id": "kulturdaten:E_ERJF23FLRNNN",
@@ -9236,7 +9361,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Silent Reading Club",
-   "going": 66
+   "going": 74
   },
   {
    "id": "kulturdaten:E_MJSWS9HFNSZK",
@@ -9533,7 +9658,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Acidic Juice, Forward Sisters, Jimi Handtrix, DJ Desires, Hovercat, KaraKara",
-   "going": 6
+   "going": 7
   },
   {
    "id": "kulturdaten:E_ASMQ28GA3GYE",
@@ -9764,7 +9889,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 20
+   "going": 22
   },
   {
    "id": "resident_advisor:2597107",
@@ -9862,7 +9987,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2606427",
@@ -9979,7 +10104,7 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: Willspliff",
+   "description": "Line-up: Willspliff, Reuse, Valentino 45",
    "going": 6
   },
   {
@@ -10060,6 +10185,25 @@
    "description": "Freut euch auf eine tolle Comedyshow im gemütlichen Wohnzimmer des Mad Monkey Room, präsentiert von GIAN ALBA!"
   },
   {
+   "id": "resident_advisor:2619638",
+   "source": "resident_advisor",
+   "title": "+1 833 246 4622 - United Airlines Georgia Office",
+   "start": "2027-01-02T23:00",
+   "end": "2027-01-03T06:00",
+   "allDay": false,
+   "venue": "Hof 96",
+   "address": "",
+   "url": "https://ra.co/events/2619638",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Georgia, Flight Status, Sydney (SP)"
+  },
+  {
    "id": "resident_advisor:2613684",
    "source": "resident_advisor",
    "title": "Dangerous Drums / ED 2000 / Iconic two 35",
@@ -10097,7 +10241,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Brizze, TEZMA, ELZIRA, dööskopp, Babyboy, LŸRA",
-   "going": 104
+   "going": 109
   },
   {
    "id": "resident_advisor:2604707",
@@ -10117,7 +10261,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 74
+   "going": 75
   },
   {
    "id": "resident_advisor:2552469",
@@ -10137,7 +10281,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Eva Selezneva, Fran LF, Hanna Baertig, Human Resources, Introversion, LAURIX (DE)",
-   "going": 422
+   "going": 430
   },
   {
    "id": "resident_advisor:2617821",
@@ -10196,7 +10340,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Astrid Gnosis, Charleen Herzig, dasstudach, Felix Kröcher, Katy Rough, LILLIVEE",
-   "going": 383
+   "going": 402
   },
   {
    "id": "resident_advisor:2590586",
@@ -10236,7 +10380,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Bloody Mary, Jonas Xenon, Mareena, Regis, The Lady Machine, Josh Caffé",
-   "going": 94
+   "going": 101
   },
   {
    "id": "resident_advisor:2574690",
@@ -10256,13 +10400,33 @@
    "free": null,
    "price": "",
    "description": "Line-up: Altinbas, Amotik, GiGi FM, Phase Fatale, Pink Concrete, Rene Wise",
-   "going": 300,
+   "going": 304,
    "alsoOn": [
     {
      "source": "resident_advisor",
      "url": "https://ra.co/events/2574690"
     }
    ]
+  },
+  {
+   "id": "resident_advisor:2619323",
+   "source": "resident_advisor",
+   "title": "Tzinah",
+   "start": "2027-01-02T23:59",
+   "end": "2027-01-03T16:00",
+   "allDay": false,
+   "venue": "Golden Gate",
+   "address": "",
+   "url": "https://ra.co/events/2619323",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Eveline Fink, Beiger, Primãrie, Utip",
+   "going": 1
   },
   {
    "id": "kulturdaten:E_RJ221STLG1XZ",
@@ -10607,7 +10771,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 52
+   "going": 63
   },
   {
    "id": "kulturdaten:E_B92T537L86RD",
@@ -10972,7 +11136,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: zhart",
-   "going": 7
+   "going": 8
   },
   {
    "id": "resident_advisor:2562192",
@@ -10992,7 +11156,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Gigi",
-   "going": 8
+   "going": 10
   },
   {
    "id": "resident_advisor:2600873",
@@ -11011,8 +11175,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "",
-   "going": 21
+   "description": "Line-up: DJ Taxiteller, Lezza",
+   "going": 26
   },
   {
    "id": "kulturdaten:E_X36QZJQ9R3BC",
@@ -12226,7 +12390,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 18
+   "going": 21
   },
   {
    "id": "kulturdaten:E_1D4NXBA5KL5L",
@@ -12418,7 +12582,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DonTom, Micha Stahl, Frankie Flowerz, Ricardo Rodriguez",
-   "going": 16
+   "going": 18
   },
   {
    "id": "resident_advisor:2615467",
@@ -12438,7 +12602,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Josiane, Koboyo, Leo Roskovec, Linn Elisabet",
-   "going": 74
+   "going": 75
   },
   {
    "id": "kulturdaten:E_52NBKJHA5EN7",
@@ -14032,6 +14196,26 @@
    "description": ""
   },
   {
+   "id": "resident_advisor:2619393",
+   "source": "resident_advisor",
+   "title": "Klubkneipe x Tuesday - Tattoo Flash Day",
+   "start": "2027-01-05T18:00",
+   "end": "2027-01-06T02:00",
+   "allDay": false,
+   "venue": "Prisma",
+   "address": "",
+   "url": "https://ra.co/events/2619393",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: PEACEOFHIT, ROBERT KAMP, Wavy Oasis, ELLA WAX, Valentina Cordido",
+   "going": 2
+  },
+  {
    "id": "resident_advisor:2592580",
    "source": "resident_advisor",
    "title": "Open Decks & Tischtennis",
@@ -14288,7 +14472,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Felix Reichelt, Emìlia Fink",
-   "going": 44
+   "going": 46
   },
   {
    "id": "resident_advisor:2614586",
@@ -14308,7 +14492,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Benjamin Damage, Ultra Instincts, Árni, Berfu",
-   "going": 110
+   "going": 112
   },
   {
    "id": "kulturdaten:E_A12QW4BRD9D8",
@@ -16050,7 +16234,7 @@
    "free": false,
    "price": "from 7 EUR",
    "description": "Hosted by Kulüp",
-   "going": 19
+   "going": 20
   },
   {
    "id": "kulturdaten:E_845CMEEYTP8K",
@@ -16106,7 +16290,8 @@
    ],
    "free": null,
    "price": "",
-   "description": ""
+   "description": "",
+   "going": 1
   },
   {
    "id": "resident_advisor:2602339",
@@ -16126,7 +16311,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 5
+   "going": 6
   },
   {
    "id": "kulturdaten:E_RM6NCWBZBQ5Z",
@@ -16224,7 +16409,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Blame the Booker, DJ.Egoshooter10000, Tom Forelli",
-   "going": 220
+   "going": 222
   },
   {
    "id": "resident_advisor:2581084",
@@ -16264,7 +16449,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Chiral, KaioBarssalos, Maccari, Vxlr",
-   "going": 28
+   "going": 29
   },
   {
    "id": "kulturdaten:E_A8F69MMJCSYE",
@@ -18125,7 +18310,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hi-Lar",
-   "going": 39
+   "going": 42
   },
   {
    "id": "eventbrite:2005860408478",
@@ -18163,7 +18348,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2613923",
@@ -18243,7 +18428,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Linh (2), WAN.1, Vanya Velin",
-   "going": 63
+   "going": 68
   },
   {
    "id": "resident_advisor:2608528",
@@ -18284,6 +18469,26 @@
    "price": "",
    "description": "Line-up: Bisk, Fabian Fischbach, Marvel Gold",
    "going": 5
+  },
+  {
+   "id": "resident_advisor:2619309",
+   "source": "resident_advisor",
+   "title": "Bondage Music",
+   "start": "2027-01-07T23:59",
+   "end": "2027-01-08T12:00",
+   "allDay": false,
+   "venue": "Golden Gate",
+   "address": "",
+   "url": "https://ra.co/events/2619309",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: LEENI, Danilo Kupfernagel, Pornbugs, ANĪC",
+   "going": 1
   },
   {
    "id": "kulturdaten:E_3P1Q61CW7HJ7",
@@ -19812,7 +20017,26 @@
    "free": true,
    "price": "",
    "description": "Hosted by B-Movie Nights",
-   "going": 19
+   "going": 20
+  },
+  {
+   "id": "resident_advisor:2619359",
+   "source": "resident_advisor",
+   "title": "Concert Mutamapago 404Syntax",
+   "start": "2027-01-08T18:30",
+   "end": "2027-01-08T22:30",
+   "allDay": false,
+   "venue": "Café Köpenick",
+   "address": "",
+   "url": "https://ra.co/events/2619359",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": ""
   },
   {
    "id": "eventbrite:2004277758730",
@@ -19870,8 +20094,8 @@
    ],
    "free": null,
    "price": "",
-   "description": "Line-up: kimchi cora, DJ Ferrari (2), PONY",
-   "going": 22
+   "description": "Line-up: kimchi cora, DJ Ferrari (2)",
+   "going": 23
   },
   {
    "id": "eventbrite:2005038602434",
@@ -19987,7 +20211,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: 7038634357",
-   "going": 49
+   "going": 51
   },
   {
    "id": "eventbrite:2002218647874",
@@ -20125,7 +20349,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: HENI, MARRE, M4RY, PyjamaMama",
-   "going": 70
+   "going": 72
   },
   {
    "id": "eventbrite:2005109757260",
@@ -20168,7 +20392,7 @@
   {
    "id": "resident_advisor:2618505",
    "source": "resident_advisor",
-   "title": "Emma Pea's 'barbeatcue' with Phat Beat",
+   "title": "Emma Pea's 'barbeatcue' with Denis Staupenpfuhl & Phat Beat",
    "start": "2027-01-08T21:00",
    "end": "2027-01-09T04:00",
    "allDay": false,
@@ -20183,7 +20407,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Hit Beat, Phat Beat",
-   "going": 1
+   "going": 2
   },
   {
    "id": "resident_advisor:2595171",
@@ -20323,7 +20547,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Feta Felice, Flohmarkt, SASAXX, Julka (2), Obelisk030",
-   "going": 14
+   "going": 31
   },
   {
    "id": "resident_advisor:2587285",
@@ -20343,7 +20567,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Tot Onyx, Mieko Suzuki",
-   "going": 19
+   "going": 20
   },
   {
    "id": "resident_advisor:2603754",
@@ -20402,7 +20626,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Do you know Juno, Triqi, Jana Falcon, LNS",
-   "going": 33
+   "going": 35
   },
   {
    "id": "resident_advisor:2607495",
@@ -20463,7 +20687,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Monty, Fran-Cee",
-   "going": 42
+   "going": 45
   },
   {
    "id": "resident_advisor:2612745",
@@ -20483,7 +20707,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alexis Le-Tan, Wutu, Gropina",
-   "going": 8
+   "going": 9
   },
   {
    "id": "eventbrite:2006701822169",
@@ -20521,7 +20745,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dilby, Frau Kaufmann, Dydaa Forne, vom Feisten, YESSIR, Anna Panilli",
-   "going": 91
+   "going": 96
   },
   {
    "id": "resident_advisor:2573414",
@@ -20561,7 +20785,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Tallboy, DJ Henk, Arman John, 5euroGoldi, 4NOUK, jeanska",
-   "going": 457
+   "going": 465
   },
   {
    "id": "resident_advisor:2605063",
@@ -20581,7 +20805,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Alejandro (2), Keyklau, Part Time Killer, ROW1",
-   "going": 59
+   "going": 60
   },
   {
    "id": "eventbrite:2005093492612",
@@ -20620,7 +20844,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 420
+   "going": 438
   },
   {
    "id": "resident_advisor:2600411",
@@ -20640,7 +20864,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Florian Picasso, Tigerhead",
-   "going": 18
+   "going": 19
   },
   {
    "id": "resident_advisor:2614479",
@@ -20660,7 +20884,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Atree, ALINA (3), Cleymoore, DJ NOB, rubi*",
-   "going": 2
+   "going": 5
   },
   {
    "id": "resident_advisor:2595950",
@@ -20720,7 +20944,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Vince Watson, Cleric, Denise Rabe, Erik Jabari, HGR",
-   "going": 37
+   "going": 40
   },
   {
    "id": "resident_advisor:2617185",
@@ -20760,7 +20984,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Upzet, IHOPEIEXIST, Ivana",
-   "going": 10
+   "going": 11
   },
   {
    "id": "eventbrite:2005093563825",
@@ -20780,6 +21004,32 @@
    "free": null,
    "price": "",
    "description": "Die Indie Pop Party mit deutschen Texten"
+  },
+  {
+   "id": "resident_advisor:2619311",
+   "source": "resident_advisor",
+   "title": "Nightshade Family + Afterhour",
+   "start": "2027-01-08T23:59",
+   "end": "2027-01-09T23:59",
+   "allDay": false,
+   "venue": "Golden Gate",
+   "address": "",
+   "url": "https://ra.co/events/2619311",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: DJ Jauche, Johana Jost, Josefina Tapia, Argenis Brito, Modat, Nils Ohrmann",
+   "going": 2,
+   "alsoOn": [
+    {
+     "source": "resident_advisor",
+     "url": "https://ra.co/events/2619311"
+    }
+   ]
   },
   {
    "id": "kulturdaten:E_5D15LDRHF4XY",
@@ -21955,7 +22205,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 30
+   "going": 31
   },
   {
    "id": "kulturdaten:E_CJY14NPRWCZ8",
@@ -22014,7 +22264,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: SHEVNØ1",
-   "going": 1,
+   "going": 2,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -22041,7 +22291,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by FRIDA - BOBBY - GALERIE",
-   "going": 15
+   "going": 16
   },
   {
    "id": "eventbrite:2005109724161",
@@ -22159,7 +22409,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Philipp Strobel",
-   "going": 18
+   "going": 19
   },
   {
    "id": "eventbrite:2005723384636",
@@ -22257,7 +22507,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Andeel, Slowhouse, Riyoon, Ektoplast",
-   "going": 305
+   "going": 307
   },
   {
    "id": "eventbrite:2005166271295",
@@ -22357,6 +22607,26 @@
    "going": 5
   },
   {
+   "id": "resident_advisor:2619468",
+   "source": "resident_advisor",
+   "title": "Grinsen",
+   "start": "2027-01-09T22:00",
+   "end": "2027-01-10T06:00",
+   "allDay": false,
+   "venue": "Promenaden Eck",
+   "address": "",
+   "url": "https://ra.co/events/2619468",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Bin Okin, Salvo Salvatore",
+   "going": 1
+  },
+  {
    "id": "resident_advisor:2587386",
    "source": "resident_advisor",
    "title": "Klanglos, Mark Dekoda, Danca",
@@ -22434,7 +22704,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: NiKi K, I. JORDAN, Kava (GE), Sabine Hoffmann, Tinko, Carluschka",
-   "going": 25
+   "going": 28
   },
   {
    "id": "resident_advisor:2606818",
@@ -22591,7 +22861,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Stinny Stone, CLTX, Lmlø, Slim Soledad, Cobb Douglas, KLING&KLANG",
-   "going": 60
+   "going": 65
   },
   {
    "id": "resident_advisor:2609224",
@@ -22731,7 +23001,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Casual Treatment, DJ Bone, Mischa (2), Mohajer, Kat Davids, Shira Kela",
-   "going": 22
+   "going": 26
   },
   {
    "id": "resident_advisor:2529615",
@@ -22751,7 +23021,27 @@
    "free": null,
    "price": "",
    "description": "Line-up: Shishee, Aniza (DE), DJ JUANSOHN, S.Court, RichBeat, DJ Taxiteller",
-   "going": 247
+   "going": 248
+  },
+  {
+   "id": "resident_advisor:2619312",
+   "source": "resident_advisor",
+   "title": "black.round.twelve",
+   "start": "2027-01-09T23:59",
+   "end": "2027-01-10T16:00",
+   "allDay": false,
+   "venue": "Golden Gate",
+   "address": "",
+   "url": "https://ra.co/events/2619312",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: ONDULAR, Joe BRT, Manolito",
+   "going": 1
   },
   {
    "id": "resident_advisor:2601423",
@@ -22771,7 +23061,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Adlas, Connor Wall, Danya (DE), Juri Heidemann, Laura van Hal, Nørbak",
-   "going": 73,
+   "going": 75,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -22797,7 +23087,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: ASEC, HAMY, Hemka, Ina Kacz, Marcel Fengler, P.E.A.R.L.",
-   "going": 52,
+   "going": 55,
    "alsoOn": [
     {
      "source": "resident_advisor",
@@ -23578,7 +23868,7 @@
    "free": null,
    "price": "",
    "description": "",
-   "going": 11
+   "going": 15
   },
   {
    "id": "kulturdaten:E_61E7XDB7K4Y6",
@@ -23715,7 +24005,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: maniac&me, Roy Mansur",
-   "going": 31
+   "going": 32
   },
   {
    "id": "kulturdaten:E_JG8Z3QZYANJS",
@@ -24992,6 +25282,26 @@
    "area": "Friedrichshain-Kreuzberg"
   },
   {
+   "id": "resident_advisor:2619538",
+   "source": "resident_advisor",
+   "title": "BRAIN WAVES",
+   "start": "2027-01-11T18:00",
+   "end": "2027-01-11T21:00",
+   "allDay": false,
+   "venue": "Tea & Vinyl",
+   "address": "",
+   "url": "https://ra.co/events/2619538",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music"
+   ],
+   "free": null,
+   "price": "",
+   "description": "",
+   "going": 1
+  },
+  {
    "id": "resident_advisor:2572551",
    "source": "resident_advisor",
    "title": "Manic.Monday with Deacon Frost Jr",
@@ -25227,7 +25537,8 @@
    ],
    "free": null,
    "price": "",
-   "description": ""
+   "description": "",
+   "going": 1
   },
   {
    "id": "resident_advisor:2616559",
@@ -26905,7 +27216,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Ben Pavlidis",
-   "going": 4
+   "going": 5
   },
   {
    "id": "kulturdaten:E_HFRHYW66LZHL",
@@ -26946,6 +27257,26 @@
    "price": "",
    "description": "",
    "going": 4
+  },
+  {
+   "id": "resident_advisor:2619406",
+   "source": "resident_advisor",
+   "title": "Klubkneipe x Tuesday Ritual - Jojo Workshop",
+   "start": "2027-01-12T18:00",
+   "end": "2027-01-13T02:00",
+   "allDay": false,
+   "venue": "Prisma",
+   "address": "",
+   "url": "https://ra.co/events/2619406",
+   "image": "",
+   "categories": [
+    "nightlife",
+    "music",
+    "talks"
+   ],
+   "free": null,
+   "price": "",
+   "description": "Line-up: Lara Elfara, Agustin Mendez, Pitzz, MATIAS SAURI, David George"
   },
   {
    "id": "resident_advisor:2592581",
@@ -27147,7 +27478,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Dicso_Muzek",
-   "going": 2
+   "going": 3
   },
   {
    "id": "kulturdaten:E_8NCXFZD1ZSJ5",
@@ -27224,7 +27555,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: DJ Keyframe, Johnny Allwess",
-   "going": 16
+   "going": 21
   },
   {
    "id": "resident_advisor:2614590",
@@ -27244,7 +27575,7 @@
    "free": null,
    "price": "",
    "description": "Line-up: Parallx, Lucinee, LUISELLE, TAKT130",
-   "going": 65
+   "going": 66
   },
   {
    "id": "kulturdaten:E_QNBZDMY3SS48",
@@ -34834,7 +35165,7 @@
    "free": false,
    "price": "from 12 EUR",
    "description": "Hosted by Queer Running Club Berlin",
-   "going": 10
+   "going": 11
   },
   {
    "id": "kulturdaten:E_7LTL3SGW1XGS",
@@ -37838,7 +38169,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 86
+   "going": 88
   },
   {
    "id": "kulturdaten:E_LSNSTWKTEFDS",
@@ -41558,7 +41889,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 45
+   "going": 46
   },
   {
    "id": "kulturdaten:E_X12HFYQ4H2Z5",
@@ -44137,7 +44468,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 105
+   "going": 107
   },
   {
    "id": "kulturdaten:E_GK374PWA7EA1",
@@ -44487,7 +44818,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by RUN-N-RAVE",
-   "going": 5
+   "going": 8
   },
   {
    "id": "kulturdaten:E_5MZRJ4N4612M",
@@ -47557,7 +47888,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 143
+   "going": 149
   },
   {
    "id": "kulturdaten:E_BQAYL5KQ69WH",
@@ -50650,7 +50981,7 @@
    "free": true,
    "price": "",
    "description": "Hosted by Personal",
-   "going": 128
+   "going": 129
   },
   {
    "id": "kulturdaten:E_MGDWEEPTRCJ8",
@@ -50710,6 +51041,25 @@
    "price": "",
    "description": "Zahlreiche Autor:innen, die das kulturelle Leben ihrer Zeit mitgeprägt haben, haben Jahre ihres Lebens in den Berliner Stadtteilen Wilmersdorf und Charlottenburg verbracht. In Zusammenarbeit mit dem Leibniz-Zentrum für Literatur- und Kulturforschung und dem Studiengang…",
    "area": "Charlottenburg-Wilmersdorf"
+  },
+  {
+   "id": "luma:evt-LZaUAOzcUNsXTBC",
+   "source": "luma",
+   "title": "XRP Community Night Berlin",
+   "start": "2027-01-28T18:30",
+   "end": "2027-01-28T21:30",
+   "allDay": false,
+   "venue": "",
+   "address": "",
+   "url": "https://luma.com/xrp-community-night-berlin",
+   "image": "https://images.lumacdn.com/uploads/ax/c83a6110-a0f9-4957-a415-aaa68b928e2d.png",
+   "categories": [
+    "social"
+   ],
+   "free": false,
+   "price": "from 15 EUR",
+   "description": "Hosted by XRPL Commons",
+   "going": 44
   },
   {
    "id": "kulturdaten:E_LKJH88YTRD1G",
